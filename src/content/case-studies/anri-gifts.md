@@ -88,7 +88,7 @@ None of this work was unskilled. It simply left the team with little time for th
 
 ## What did Human Horizon implement?
 
-Human Horizon co-founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. The aim was not to add another tool. It was to rebuild the work itself around the people who do it.
+Human Horizon founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. The aim was not to add another tool. It was to rebuild the work itself around the people who do it.
 
 Together they mapped where the time went in each of the three workflows, then built each [AI workflow](/insights/glossary/workflow-automation) around Claude and the tools the business already used. [AI agents](/insights/glossary/ai-agent) now run sourcing, catalogue work and image preparation automatically, and an AI sales assistant prepares quotations and replies. Custom CRM and database software, built with the team, connects the workflows so information no longer has to be copied from one place to another.
 

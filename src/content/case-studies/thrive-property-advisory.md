@@ -61,7 +61,7 @@ The founder's brief was clear: if AI could prepare ready-made market reports, pr
 
 ## What did Human Horizon implement?
 
-Human Horizon co-founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. Together they built an [AI workflow](/insights/glossary/workflow-automation) around Claude.
+Human Horizon founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. Together they built an [AI workflow](/insights/glossary/workflow-automation) around Claude.
 
 It turns the latest HDB, data.gov.sg and URA records into a two-page property market report for any estate, project or home type, built to keep confirmed sales apart from estimates so one exceptional sale is never read as the trend. It comes out in Thrive's own design as a PDF and as pages ready to share on WhatsApp.
 

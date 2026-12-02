@@ -1,5 +1,5 @@
 ---
-// The two founders with portraits. A portrait shows once its file is in public/founders.
+// The founder with a portrait. The portrait shows once its file is in public/founders.
 import { existsSync } from 'node:fs';
 import { people } from '../data/home';
 
@@ -17,7 +17,7 @@ const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, impor
       {people.founders.map((f) => (
         <figure>
           {hasPhoto(f.photo)
-            ? <img src={f.photo} alt={`${f.name}, co-founder of Human Horizon`} width="1200" height="1200" loading="lazy" />
+            ? <img src={f.photo} alt={`${f.name}, founder of Human Horizon`} width="1200" height="1200" loading="lazy" />
             : <div class="photo" aria-hidden="true"></div>}
           <figcaption>
             <h3 class="h3">{f.name}</h3>
@@ -33,11 +33,10 @@ const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, impor
 <style>
   .people { padding: calc(var(--section) * 1.3) 0; }
   .people-head { margin-bottom: var(--s5); }
-  .founders { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); }
-  /* Portrait beside the bio, so both founders sit in one row without a full-screen photo each. */
-  .founders figure { margin: 0; display: grid; grid-template-columns: clamp(140px, 14vw, 200px) 1fr; gap: var(--s3); align-items: center; }
+  /* Portrait beside the bio, so the section stays one short row. */
+  .founders { max-width: 760px; }
+  .founders figure { margin: 0; display: grid; grid-template-columns: clamp(140px, 18vw, 240px) 1fr; gap: var(--s3); align-items: center; }
   .founders img, .photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center; border-radius: 12px; background: var(--dusk); }
   .founders figcaption { display: grid; gap: 8px; }
-  @media (max-width: 900px) { .founders { grid-template-columns: 1fr; } }
   @media (max-width: 480px) { .founders figure { grid-template-columns: 110px 1fr; gap: var(--s2); } }
 </style>

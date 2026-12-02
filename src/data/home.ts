@@ -6,7 +6,7 @@ export const hero = {
   kicker: 'AI consultancy in Singapore for workflows, agents and training',
   title: 'Go beyond the prompt',
   sub: 'Most teams use ChatGPT or Claude one prompt at a time. We build AI workflows and agents that run the repeat work from start to finish, and train the team to use them.',
-  credibility: 'Founded by leaders who have built at Gojek, Alibaba and Meta.',
+  credibility: 'Founded by a leader who has built at Gojek, Alibaba and moomoo.',
 };
 
 // The PACT: used by /how-we-work and the short method strip. Bullets always run P, A, C, T.
@@ -73,11 +73,10 @@ export const work = {
 };
 
 export const people = {
-  title: 'Founded by people who have built from zero',
-  sub: '18 years’ combined experience at the frontier of technology. We started Human Horizon so whole teams move with AI, not just the keen few.',
+  title: 'Founded by someone who has built from zero',
+  sub: 'Human Horizon was started so whole teams move with AI, not just the keen few.',
   founders: [
     { name: 'Jaye Wang', photo: '/founders/jaye.jpg', bio: 'Built and led marketing teams across APAC, from first hire to head of the team.', past: 'Gojek, Alibaba, moomoo' },
-    { name: 'Wei Lin', photo: '/founders/weiheng.jpg', bio: 'Set up measurement for global teams across four regions, tied to clear returns.', past: 'Meta, foodpanda, Alibaba' },
   ],
 };
 

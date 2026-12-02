@@ -23,7 +23,7 @@ const schema = [
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: f.name,
-    jobTitle: 'Co-founder',
+    jobTitle: 'Founder',
     worksFor: { '@type': 'ProfessionalService', name: site.name, url: site.url },
     image: `${site.url}${f.photo}`,
     description: f.bio,
@@ -41,7 +41,7 @@ const schema = [
 <Base title={about.seoTitle} description={about.description} schema={schema}>
   <nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">About</span></nav>
 
-  <PageHero kicker={about.kicker} title={about.title} lead={about.lead} secondary={{ label: 'Meet the founders', href: '#founders' }} note={hero.credibility} />
+  <PageHero kicker={about.kicker} title={about.title} lead={about.lead} secondary={{ label: 'Meet the founder', href: '#founders' }} note={hero.credibility} />
 
   <section class="section story" id="why">
     <div class="wrap two">
