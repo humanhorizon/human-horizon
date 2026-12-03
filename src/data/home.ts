@@ -76,7 +76,7 @@ export const people = {
   title: 'Founded by people who have built from zero',
   sub: '18 years’ combined experience at the frontier of technology. We started Human Horizon so whole teams move with AI, not just the keen few.',
   founders: [
-    { name: 'Jaye Wang', photo: '/founders/jaye.jpg', bio: 'Built and led marketing teams across APAC, from first hire to head of the team.', past: 'Gojek, Alibaba, moomoo' },
+    { name: 'Jaye Wang', role: 'Co-founder', photo: '/founders/jaye.jpg', bio: 'Built and led marketing teams across APAC, from first hire to head of the team.', past: 'Gojek, Alibaba, moomoo' },
   ],
 };
 

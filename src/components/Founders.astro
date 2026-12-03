@@ -3,8 +3,8 @@
 import { existsSync } from 'node:fs';
 import { people } from '../data/home';
 
-interface Props { title?: string; sub?: string; link?: boolean; tone?: 'white' | 'morning' }
-const { title = people.title, sub = people.sub, link = true, tone = 'white' } = Astro.props;
+interface Props { title?: string; sub?: string; link?: boolean; tone?: 'white' | 'morning'; showRole?: boolean }
+const { title = people.title, sub = people.sub, link = true, tone = 'white', showRole = false } = Astro.props;
 const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, import.meta.url));
 ---
 <section class:list={['people', { 'bg-morning': tone === 'morning' }]} id="founders">
@@ -21,6 +21,7 @@ const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, impor
             : <div class="photo" aria-hidden="true"></div>}
           <figcaption>
             <h3 class="h3">{f.name}</h3>
+            {showRole && f.role && <p class="role">{f.role}, Human Horizon</p>}
             <p class="muted">{f.bio}</p>
             <p class="cap">{f.past}</p>
           </figcaption>
@@ -38,5 +39,6 @@ const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, impor
   .founders figure { margin: 0; display: grid; grid-template-columns: clamp(140px, 18vw, 240px) 1fr; gap: var(--s3); align-items: center; }
   .founders img, .photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center; border-radius: 12px; background: var(--dusk); }
   .founders figcaption { display: grid; gap: 8px; }
+  .role { margin-top: -4px; font-size: 15px; font-weight: 600; color: var(--sunrise-text); }
   @media (max-width: 480px) { .founders figure { grid-template-columns: 110px 1fr; gap: var(--s2); } }
 </style>
