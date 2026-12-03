@@ -6,14 +6,14 @@ import termsSections from './legal/terms.json';
 
 export const about = {
   seoTitle: 'About Human Horizon | AI workflows, agents and training',
-  description: 'Human Horizon is a Singapore AI consultancy founded by Jaye Wang. We build AI workflows and agents into everyday work and train staff to run them.',
+  description: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We build AI workflows and agents into everyday work and train staff to run them.',
   kicker: 'About Human Horizon',
   title: 'AI should lift people, not leave them behind',
-  lead: 'Human Horizon is a Singapore AI consultancy founded by Jaye Wang. We work alongside each team on the work they already do, train them on it and help it stick, so people come through the change more capable and still in charge.',
+  lead: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We work alongside each team on the work they already do, train them on it and help it stick, so people come through the change more capable and still in charge.',
   story: {
-    title: 'Why Human Horizon started',
+    title: 'Why we started Human Horizon',
     paras: [
-      'Human Horizon’s founder, Jaye Wang, has built and led teams at Gojek, Alibaba and moomoo. Working at the frontier of technology, we have watched AI move from experiment to everyday work, and the pace keeps rising. We expect it to reach every role.',
+      'Between us, we have spent 18 years building teams and measuring results at companies such as Gojek, Alibaba and Meta. Working at the frontier of technology, we have watched AI move from experiment to everyday work, and the pace keeps rising. We expect it to reach every role.',
       'We have also seen how that change usually lands. New tools arrive, a few early adopters run with them and everyone else waits, unsure what it means for their job. The gap widens, and the people on the wrong side of it lose ground. We do not think that is acceptable, for the people or for the businesses that rely on them.',
       'So we started Human Horizon to make AI part of how the whole team works, not a pursuit for the keen few. Every engagement follows three steps, Implement, Train and Adopt, on a method that keeps people using what we build, so the change lasts.',
     ],
@@ -25,8 +25,8 @@ export const about = {
     { title: 'Show the change', body: 'Founders deserve to see what changed. The ROI Transformation Report shows the hours saved, valued at the firm’s own rates.' },
   ],
   founders: {
-    title: 'The person behind Human Horizon',
-    sub: 'AI that lasts needs someone who has built and led the teams that use it.',
+    title: 'The people behind Human Horizon',
+    sub: 'One has built and led teams, the other has measured what they deliver. AI that lasts needs both.',
   },
   people: {
     title: 'We hold ourselves to the PACT.',

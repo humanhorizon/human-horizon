@@ -1,5 +1,5 @@
 ---
-// The founder with a portrait. The portrait shows once its file is in public/founders.
+// The front-facing co-founder with a portrait. The portrait shows once its file is in public/founders.
 import { existsSync } from 'node:fs';
 import { people } from '../data/home';
 
@@ -17,7 +17,7 @@ const hasPhoto = (src: string) => existsSync(new URL(`../../public${src}`, impor
       {people.founders.map((f) => (
         <figure>
           {hasPhoto(f.photo)
-            ? <img src={f.photo} alt={`${f.name}, founder of Human Horizon`} width="1200" height="1200" loading="lazy" />
+            ? <img src={f.photo} alt={`${f.name}, co-founder of Human Horizon`} width="1200" height="1200" loading="lazy" />
             : <div class="photo" aria-hidden="true"></div>}
           <figcaption>
             <h3 class="h3">{f.name}</h3>
