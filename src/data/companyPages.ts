@@ -9,7 +9,7 @@ export const about = {
   description: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We build AI workflows and agents into everyday work and train staff to run them.',
   kicker: 'About Human Horizon',
   title: 'Behind AI, it’s always human',
-  lead: 'Human Horizon is a Singapore AI consultancy with one mission: to bring every business, and everyone in it, to the frontier of AI, together.',
+  lead: 'Human Horizon is a Singapore AI consultancy with one mission: to bring every business and all its people to the frontier of AI, together.',
   // Vision and mission locked by YJ, 4 Dec 2026. Single source: Master Context File.
   vision: {
     eyebrow: 'Our vision',
