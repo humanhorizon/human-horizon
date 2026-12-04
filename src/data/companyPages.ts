@@ -8,7 +8,7 @@ export const about = {
   seoTitle: 'About Human Horizon | AI workflows, agents and training',
   description: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We build AI workflows and agents into everyday work and train staff to run them.',
   kicker: 'About Human Horizon',
-  title: 'AI does the work, but it takes people to make it work',
+  title: 'Behind AI, it’s always human',
   lead: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We work alongside each team on the work they already do, train them on it and help it stick, so people come through the change more capable and still in charge.',
   story: {
     title: 'Why we started Human Horizon',
