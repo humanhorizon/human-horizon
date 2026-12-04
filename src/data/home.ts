@@ -59,7 +59,7 @@ export const whatWeDo = {
   title: 'What we do',
   lead: 'We build the AI workflows and agents, train the team to run them and support the team until the workflows are part of the routine. Every engagement starts from how the work runs today.',
   discovery: { name: 'Discovery Session', line: 'We get to know how you and your team work today, which workflows to build and customise first, and what success should look like.' },
-  report: { name: 'ROI Transformation Report', line: 'Find out how much time value you and your team get back from integrating AI.' },
+  report: { name: 'ROI Transformation Report', line: 'Find out how many hours you and your team get back with AI, and what they’re worth.' },
 };
 
 export const work = {
