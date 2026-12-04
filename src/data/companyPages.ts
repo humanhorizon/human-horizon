@@ -45,7 +45,7 @@ export const contact = {
   description: 'Book a 30-minute discovery session with Human Horizon. Tell us what slows the team down and where AI could take over the busywork first.',
   kicker: 'Contact Human Horizon',
   title: 'Tell us what slows the team down',
-  lead: 'Share a task or workflow for AI to take on, and we will set up a 30-minute discovery call. No sales pitch.',
+  lead: 'Share a task or workflow for AI to take on, and we will set up a 30-minute discovery call.',
   emailTitle: 'Email us',
   emailNote: 'Prefer email? Write to us directly.',
   form: {
