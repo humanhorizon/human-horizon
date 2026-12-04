@@ -10,7 +10,7 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
 ---
 <section class="section ladder" id="prompt-to-agent" data-ladder data-level={first}>
   <div class="wrap">
-    <div class="two lhead">
+    <div class="lhead">
       <h2 class="d h2">{ladder.title}</h2>
       <p class="lead muted">{ladder.lead}</p>
     </div>
@@ -74,7 +74,7 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
 </script>
 
 <style>
-  .lhead { margin-bottom: var(--s4); }
+  .lhead { display: grid; gap: var(--s2); max-width: 760px; margin-bottom: var(--s4); }
   .lgrid { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: var(--s4); align-items: start; }
 
   .levels { display: grid; gap: var(--s1); }

@@ -37,7 +37,7 @@ export const ladder = {
     },
     {
       key: 'agent',
-      name: 'Automated',
+      name: 'Automated with AI',
       line: 'AI runs the steps, a person approves.',
     },
   ],
