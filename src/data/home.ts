@@ -105,7 +105,7 @@ export const faq = [
 ];
 
 export const close = {
-  title: 'Reclaim the week for work that matters',
+  title: 'Let’s create room to grow',
   // No sub line (YJ, 4 Dec 2026). The button books the call directly.
   cta: { label: 'Book a 30-min discovery session', href: '/contact#form' },
 };
