@@ -58,7 +58,7 @@ export const ladder = {
 export const whatWeDo = {
   title: 'What we do',
   lead: 'We build the AI workflows and agents, train the team to run them and support the team until the workflows are part of the routine. Every engagement starts from how the work runs today.',
-  discovery: { name: 'Discovery and Customisation Mapping', line: 'A review of how each team works today, which workflows to build first and what success should look like.' },
+  discovery: { name: 'Discovery Session', line: 'We get to know how you and your team work today, which workflows to build and customise first, and what success should look like.' },
   report: { name: 'ROI Transformation Report', line: 'The hours the team saves, valued at the firm’s own rates.' },
 };
 
@@ -94,7 +94,7 @@ export const start = {
 
 export const faq = [
   { q: 'What is the difference between a prompt, an AI workflow and an AI agent?', a: 'A prompt is one question to an AI tool, and a person does every step around it. An AI workflow runs a set sequence of steps on its own each time, such as reading a request and drafting the reply. An AI agent works out the next step itself, using the business’s tools. In both, a person checks the result before anything goes out.', links: [{ label: 'What is an AI agent?', href: '/insights/glossary/ai-agent' }] },
-  { q: 'What does an AI consultancy do?', a: 'An AI consultancy helps a business decide where AI fits, then puts it to work. We start with Discovery and Customisation Mapping, build custom AI workflows and agents, train staff hands-on and support adoption until the new ways of working become routine.', links: [{ label: 'What we do', href: '/what-we-do' }] },
+  { q: 'What does an AI consultancy do?', a: 'An AI consultancy helps a business decide where AI fits, then puts it to work. We start with a Discovery Session, build custom AI workflows and agents, train staff hands-on and support adoption until the new ways of working become routine.', links: [{ label: 'What we do', href: '/what-we-do' }] },
   { q: 'Is this an AI course?', a: 'No. We build custom workflows into the team’s real work, train the people who do it and measure the change. Training runs on the team’s own tasks, in a few focused sessions, with no homework.', links: [{ label: 'Compare an AI course with our training', href: '/ai-course-singapore' }] },
   { q: 'We already pay for ChatGPT or Copilot. Why is nobody using it?', a: 'Licences alone rarely change how work gets done, and many teams stop at the prompt. We build workflows and agents around the real tasks, train people on them and support them while the habit forms, using the AI tools the business has approved.' },
   { q: 'Will AI replace our staff?', a: 'That is a decision for the business, not for AI. We start with a clear commitment on what AI means for every role, and staff help shape the workflows they will use.', links: [{ label: 'Our training methodology', href: '/how-we-work' }] },

@@ -130,7 +130,7 @@ export const howWeWork = {
   stepsTitle: 'How an engagement runs',
   stepsLead: 'The PACT runs inside every step, not as a separate phase.',
   steps: [
-    { name: 'Discovery and Customisation Mapping', body: 'How each team works today, which workflows to build first and what success should look like.' },
+    { name: 'Discovery Session', body: 'How each team works today, which workflows to build first and what success should look like.' },
     { name: 'Implement', href: '/what-we-do/implement', body: 'Custom AI workflows and agents built with the team, with clear rules on client data.' },
     { name: 'Train', href: '/what-we-do/train', body: 'Hands-on sessions on the team’s own tasks, so everyone can run the workflows, not just the keen few.' },
     { name: 'Adopt', href: '/what-we-do/adopt', body: 'Support, playbooks and refreshers until the workflows are part of the routine.' },
