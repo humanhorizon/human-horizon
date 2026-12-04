@@ -62,7 +62,7 @@ export const whatWeDo = {
 };
 
 export const work = {
-  title: 'Built around the work teams already do',
+  title: 'Customised around the work teams already do',
   sub: 'Pick an industry or a team to see what changes.',
   featured: 'logistics-freight',
   icons: {
