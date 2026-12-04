@@ -27,7 +27,7 @@ export const pact = {
 // automated view brackets the AI steps with what they run on in that firm. Illustrative, no numbers.
 export const ladder = {
   title: 'The same task, minus the busywork',
-  lead: 'A customer asks for a quote. By hand, every step falls to a person. With AI, the work runs on the firm’s own prices and templates, and only the approval is left.',
+  lead: 'A customer asks for a quote. Today, every step is manual and falls to a person. With AI, the work runs on the firm’s own prices and templates, and only the approval is left.',
   task: 'A customer emails to ask for a quotation.',
   levels: [
     {
