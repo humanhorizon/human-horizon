@@ -9,13 +9,19 @@ export const about = {
   description: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We build AI workflows and agents into everyday work and train staff to run them.',
   kicker: 'About Human Horizon',
   title: 'Behind AI, it’s always human',
-  lead: 'Human Horizon is a Singapore AI consultancy co-founded by Jaye Wang. We work alongside each team on the work they already do, train them on it and help it stick, so people come through the change more capable and still in charge.',
+  lead: 'Human Horizon is a Singapore AI consultancy with one mission: to bring every business, and everyone in it, to the frontier of AI, together.',
+  // Vision and mission locked by YJ, 4 Dec 2026. Single source: Master Context File.
+  vision: {
+    eyebrow: 'Our vision',
+    title: 'A more human world in the age of machines',
+    body: 'As AI takes on more of the work, we see a future in which no one fears being replaced and no one is left behind. Founders grow their businesses with AI as a lasting advantage, teams step into the next generation of work, and people are given back the time to do what they do best, which is to connect with one another.',
+  },
   story: {
     title: 'Why we started Human Horizon',
     paras: [
-      'Between us, we have spent 18 years building teams and measuring results at companies such as Gojek, Alibaba and Meta. Working at the frontier of technology, we have watched AI move from experiment to everyday work, and the pace keeps rising. We expect it to reach every role.',
-      'We have also seen how that change usually lands. New tools arrive, a few early adopters run with them and everyone else waits, unsure what it means for their job. The gap widens, and the people on the wrong side of it lose ground. We do not think that is acceptable, for the people or for the businesses that rely on them.',
-      'So we started Human Horizon to make AI part of how the whole team works, not a pursuit for the keen few. Every engagement follows three steps, Implement, Train and Adopt, on a method that keeps people using what we build, so the change lasts.',
+      'Between us, we have spent 18 years at the frontier of technology, building teams at companies such as Gojek, Alibaba and Meta. Over that time we have learned to recognise a meaningful shift early, and this one felt different. It is a far larger wave than any before it, and it will reach every part of how we live and work.',
+      'We have also seen where businesses get stuck. Many founders can see what AI makes possible, yet find it hard to bring their teams with them, and many teams have not yet seen what this moment means for their own future. Firms that keep working the way they always have will fall further behind each year, and it is their people who will feel it most.',
+      'We began by bringing the people around us to the frontier of AI, and found it the most fulfilling work we had ever done. Human Horizon is how we now do it for every business, by building AI into the work, training the people who run it and staying until the change becomes part of how everyone operates.',
     ],
   },
   beliefsTitle: 'What we believe',
@@ -29,7 +35,7 @@ export const about = {
     sub: 'One has built and led teams, the other has measured what they deliver. AI that lasts needs both.',
   },
   people: {
-    title: 'We hold ourselves to the PACT.',
+    title: 'We hold ourselves to the PACT',
     body: 'Four commitments shape every engagement, so people know where they stand and help shape the change instead of waiting to see what happens to them.',
   },
 };

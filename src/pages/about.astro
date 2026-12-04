@@ -43,6 +43,14 @@ const schema = [
 
   <PageHero kicker={about.kicker} title={about.title} lead={about.lead} secondary={{ label: 'Meet the co-founder', href: '#founders' }} note={hero.credibility} />
 
+  <section class="section vision bg-morning" aria-labelledby="vision-h">
+    <div class="wrap vgrid">
+      <p class="veb">{about.vision.eyebrow}</p>
+      <h2 class="d vh" id="vision-h">{about.vision.title}</h2>
+      <p class="lead vb">{about.vision.body}</p>
+    </div>
+  </section>
+
   <section class="section story" id="why">
     <div class="wrap two">
       <h2 class="d h2">{about.story.title}</h2>
@@ -82,6 +90,10 @@ const schema = [
 <style>
   .crumbs { padding-top: var(--s3); font-size: 14px; color: var(--slate); }
   .crumbs a { color: var(--slate); }
+  .vgrid { display: grid; gap: var(--s3); max-width: 900px; }
+  .veb { margin: 0; font-size: 15px; font-weight: 600; color: var(--sunrise-text); }
+  .vh { margin: 0; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+  .vb { margin: 0; max-width: 720px; }
   .sec-h { margin-bottom: var(--s5); }
   .story .stack { gap: var(--s3); max-width: 640px; }
   .story .two, .story.two, .story > .two { align-items: start; }
