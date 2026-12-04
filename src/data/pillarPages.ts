@@ -10,7 +10,7 @@ export const whatWeDoHub = {
   seoTitle: 'AI implementation, training and adoption | Human Horizon',
   description: 'AI workflows, agents and training for Singapore businesses: we build AI into the team’s real work, train staff to run it and support adoption.',
   kicker: 'AI implementation, training and adoption in Singapore',
-  title: 'AI workflows, agents and the training to run them',
+  title: 'Custom AI workflows, agents and the training for business growth',
   lead: 'Most teams stop at the prompt. We build AI workflows and agents into the work the team already does, train the people to run them and stay with them until it is simply how the team works.',
   pillarsTitle: 'Implement, train, adopt',
   pillarsLead: 'Three parts of one change, each shaped around the business. The ROI Transformation Report shows the hours it gives back.',

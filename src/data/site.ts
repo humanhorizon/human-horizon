@@ -1,11 +1,12 @@
 // Site-wide structure. Workflow copy is illustrative, outcome only: never the method.
 
-// Two buttons only. "Take AI beyond the prompt" is the generic one (most visitors have prompted ChatGPT but not yet got the most from it); it is what both ways to start lead to,
+// One call to action (YJ, 4 Dec 2026): "Book a 30-min discovery session" everywhere; `win` and `call` now carry the same label.
+// History: "Take AI beyond the prompt" was the generic one until 4 Dec 2026; it is what both ways to start lead to,
 // and it closes every page. "Book a 30-min discovery session" (YJ, 4 Dec 2026) leads where a visitor is close to deciding
 // (header, service pages, case studies, About). Learning and exploring pages lead with the win.
 export const ctas = {
   call: { label: 'Book a 30-min discovery session', href: '/contact#form' },
-  win: { label: 'Take AI beyond the prompt', href: '/contact#form' },
+  win: { label: 'Book a 30-min discovery session', href: '/contact#form' },
 };
 export type Stage = 'learn' | 'explore' | 'decide';
 export const stages: Record<Stage, { label: string; href: string }> = {
