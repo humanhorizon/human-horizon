@@ -41,7 +41,6 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
         {ladder.levels.map((l) => (
           <div class="panel" role="tabpanel" id={`pan-${l.key}`} aria-labelledby={`lvl-${l.key}`}>
             <p class="tally"><b>{count(l.key)} of {ladder.steps.length}</b> steps done by a person</p>
-            <p class="body">{l.body}</p>
             <ol class="sr-only">{ladder.steps.map((s) => <li>{s.label}: {who[whoAt(s, l.key)]}</li>)}</ol>
           </div>
         ))}
@@ -116,7 +115,6 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
   .panel[hidden] { display: none; }
   .tally { font-size: 15px; color: var(--slate); }
   .tally b { color: var(--ink); }
-  .body { font-size: 17px; line-height: 1.6; max-width: 64ch; }
 
   /* Motion answers the reader's choice: the colour change runs left to right along the map. */
   @media (prefers-reduced-motion: no-preference) {

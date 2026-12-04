@@ -34,13 +34,11 @@ export const ladder = {
       key: 'prompt',
       name: 'Today',
       line: 'A person does the steps.',
-      body: 'Someone reads the email, checks the price list, copies figures into a template and chases missing details. Every quotation starts from zero, and the busywork stays on people’s desks.',
     },
     {
       key: 'agent',
       name: 'Automated',
       line: 'AI runs the steps, a person approves.',
-      body: 'The email starts the work on its own. AI asks about missing details, checks the firm’s own stock and prices and drafts the quotation in its own template. A person approves before anything goes out.',
     },
   ],
   // Who does each step: person, ai, or trigger (starts on its own).
