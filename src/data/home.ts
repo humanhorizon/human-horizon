@@ -1,11 +1,11 @@
 // Homepage copy. Goes through the hh-marketing-content-editor gate before it is shown to YJ.
-// Since 22 Nov 2026 the page leads with "Go beyond the prompt" and what gets built (AI workflows, agents,
-// training). People first (the PACT) is the method: one short block plus a link to /how-we-work.
+// Since 4 Dec 2026 the hero leads with "Your busywork, now automated by AI" (YJ's wording; the one place "your"
+// is allowed) over custom AI implementation and training. "Go beyond the prompt" moved to the Train page. People first (the PACT) is the method: one short block plus a link to /how-we-work.
 
 export const hero = {
-  kicker: 'AI consultancy in Singapore for workflows, agents and training',
-  title: 'Go beyond the prompt',
-  sub: 'Most teams use ChatGPT or Claude one prompt at a time. We build AI workflows and agents that run the repeat work from start to finish, and train the team to use them.',
+  kicker: 'Custom AI implementation and training in Singapore',
+  title: 'Your busywork, now automated by AI',
+  sub: 'Custom AI workflows and agents built for each business, with hands-on training for the people who run them.',
   credibility: 'Founded by leaders who have built at Gojek, Alibaba and Meta.',
 };
 

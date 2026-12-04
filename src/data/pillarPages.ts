@@ -95,8 +95,8 @@ export const pillarPages: Record<string, PillarPage> = {
     seoTitle: 'AI training for teams in Singapore | Human Horizon',
     description: 'Hands-on AI training for Singapore teams, on the workflows they run. People learn alongside the tasks they already know, so it sticks.',
     kicker: 'Hands-on AI training for teams in Singapore',
-    title: 'Teams that go from wary to confident with AI',
-    lead: 'AI courses teach in general terms, so the impact is never felt in day-to-day work. We customise the training to the tasks the team already knows, so what they learn changes how the work gets done.',
+    title: 'Go beyond the prompt',
+    lead: 'Most teams stop at the prompt, and general AI courses rarely change that. We customise the training to the tasks the team already knows, so what they learn changes how the work gets done.',
     painsTitle: 'Why existing AI courses do not stick',
     pains: [
       { title: 'Too general to use', body: 'Courses stay at a high level, so people leave unsure how any of it applies to their own job.' },
