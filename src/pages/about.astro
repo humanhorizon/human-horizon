@@ -9,6 +9,8 @@ import { close, hero, people } from '../data/home';
 import { about, caseStudiesHub } from '../data/companyPages';
 import CaseStudyCard from '../components/CaseStudyCard.astro';
 import { getFeatured } from '../lib/caseStudies';
+import { photo } from '../lib/photo';
+const visionImg = photo('about-vision.jpg');
 const featured = await getFeatured();
 
 const schema = [
@@ -44,10 +46,13 @@ const schema = [
   <PageHero kicker={about.kicker} title={about.title} lead={about.lead} secondary={{ label: 'Meet the co-founder', href: '#founders' }} note={hero.credibility} />
 
   <section class="section vision bg-morning" aria-labelledby="vision-h">
-    <div class="wrap vgrid">
-      <p class="veb">{about.vision.eyebrow}</p>
-      <h2 class="d vh" id="vision-h">{about.vision.title}</h2>
-      <p class="lead vb">{about.vision.body}</p>
+    <div class:list={['wrap vwrap', { 'has-img': visionImg }]}>
+      <div class="vgrid">
+        <p class="veb">{about.vision.eyebrow}</p>
+        <h2 class="d vh" id="vision-h">{about.vision.title}</h2>
+        <p class="lead vb">{about.vision.body}</p>
+      </div>
+      {visionImg && <img class="vimg" src={visionImg} alt="A team laughing together around a table in warm afternoon light, laptops closed" loading="lazy" decoding="async" width="1456" height="1092" />}
     </div>
   </section>
 
@@ -90,6 +95,10 @@ const schema = [
 <style>
   .crumbs { padding-top: var(--s3); font-size: 14px; color: var(--slate); }
   .crumbs a { color: var(--slate); }
+  .vwrap { display: grid; gap: var(--s5); align-items: center; }
+  .vwrap.has-img { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
+  .vimg { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; filter: var(--photo-grade); }
+  @media (max-width: 1000px) { .vwrap.has-img { grid-template-columns: 1fr; } }
   .vgrid { display: grid; gap: var(--s3); max-width: 900px; }
   .veb { margin: 0; font-size: 15px; font-weight: 600; color: var(--sunrise-text); }
   .vh { margin: 0; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }

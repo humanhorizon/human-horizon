@@ -67,7 +67,7 @@ export const contact = {
     seoTitle: 'Message sent | Human Horizon',
     description: 'Message received by Human Horizon. Thank you for the note about the team and its work.',
     title: 'Message received, thank you',
-    body: 'Thank you for the details about the team. Email works too, if that is easier.',
+    body: 'Thank you for the details. We’re excited to learn more. The team will get in touch shortly to schedule a discovery session to understand your business.',
   },
   stepsTitle: 'What happens next',
   steps: [
