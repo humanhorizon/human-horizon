@@ -1,3 +1,4 @@
+import { ctas } from './site';
 // Homepage copy. Goes through the hh-marketing-content-editor gate before it is shown to YJ.
 // Since 4 Dec 2026 the hero leads with "Your busywork, now automated by AI" (YJ's wording; the one place "your"
 // is allowed) over custom AI implementation and training. "Go beyond the prompt" moved to the Train page. People first (the PACT) is the method: one short block plus a link to /how-we-work.
@@ -83,7 +84,7 @@ export const people = {
 
 export const start = {
   title: 'Start with one workflow, or the whole firm',
-  link: { label: 'Book a 30-minute discovery', href: '/contact#form' },
+  link: ctas.call,
   options: [
     { name: 'First Win', fit: 'Teams of 5 to 10', change: 'One AI workflow running in the team.', includes: ['One custom AI workflow', 'Hands-on team training', 'Lite ROI Transformation Report'] },
     { name: 'Accelerator', fit: 'Teams of 5 to 50', change: 'A team or department working the new way, with the numbers to prove it.', includes: ['Three custom AI workflows', 'Hands-on team training', 'ROI Transformation Report'] },
@@ -107,5 +108,5 @@ export const faq = [
 export const close = {
   title: 'Let’s create room to grow',
   // No sub line (YJ, 4 Dec 2026). The button books the call directly.
-  cta: { label: 'Book a 30-min discovery session', href: '/contact#form' },
+  cta: ctas.call,
 };

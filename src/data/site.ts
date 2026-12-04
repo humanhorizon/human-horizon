@@ -1,10 +1,10 @@
 // Site-wide structure. Workflow copy is illustrative, outcome only: never the method.
 
 // Two buttons only. "Take AI beyond the prompt" is the generic one (most visitors have prompted ChatGPT but not yet got the most from it); it is what both ways to start lead to,
-// and it closes every page. "Book a 30-minute discovery" leads where a visitor is close to deciding
+// and it closes every page. "Book a 30-min discovery session" (YJ, 4 Dec 2026) leads where a visitor is close to deciding
 // (header, service pages, case studies, About). Learning and exploring pages lead with the win.
 export const ctas = {
-  call: { label: 'Book a 30-minute discovery', href: '/contact#form' },
+  call: { label: 'Book a 30-min discovery session', href: '/contact#form' },
   win: { label: 'Take AI beyond the prompt', href: '/contact#form' },
 };
 export type Stage = 'learn' | 'explore' | 'decide';
