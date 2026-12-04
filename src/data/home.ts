@@ -106,7 +106,7 @@ export const faq = [
 ];
 
 export const close = {
-  title: 'Let’s create room to grow',
+  title: 'Let’s create room for your business to grow in the age of AI',
   // No sub line (YJ, 4 Dec 2026). The button books the call directly.
   cta: ctas.call,
 };
