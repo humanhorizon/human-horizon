@@ -105,7 +105,7 @@ export const faq = [
 ];
 
 export const close = {
-  title: 'Start with one workflow the team repeats every week',
+  title: 'Reclaim the week for work that matters',
   // No sub line (YJ, 4 Dec 2026). The button books the call directly.
   cta: { label: 'Book a 30-min discovery session', href: '/contact#form' },
 };
