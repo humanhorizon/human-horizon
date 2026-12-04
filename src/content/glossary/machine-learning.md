@@ -37,4 +37,4 @@ Imagine a distribution firm with a small finance team. It trains a model on two 
 
 ## Where this fits
 
-If your team repeats a task that follows a pattern, the useful question is which one to start with. Human Horizon's First Win is one custom AI workflow built around a task your team already does, with your team involved from day one. [Book a 30-minute discovery call](/contact#form).
+If your team repeats a task that follows a pattern, the useful question is which one to start with. Human Horizon's First Win is one custom AI workflow built around a task your team already does, with your team involved from day one. [Book a 30-minute discovery session](/contact#form).

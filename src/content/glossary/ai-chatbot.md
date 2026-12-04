@@ -36,4 +36,4 @@ A 12-person physiotherapy clinic puts a chatbot on its website. It answers quest
 
 ## Where this fits
 
-That weekly review is where a chatbot gets better, and it starts with one question your team answers again and again. First Win is one custom workflow, built around a task your team already does, with your team involved from day one. [Book a 30-minute discovery call](/contact#form).
+That weekly review is where a chatbot gets better, and it starts with one question your team answers again and again. First Win is one custom workflow, built around a task your team already does, with your team involved from day one. [Book a 30-minute discovery session](/contact#form).

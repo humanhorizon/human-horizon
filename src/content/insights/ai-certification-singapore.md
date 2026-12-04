@@ -57,4 +57,4 @@ A certificate for your own record or CV is a fine thing to take. For whoever is 
 
 ## What to do next
 
-Once you have answers to those four questions, the next step is seeing how they look on your own team's work. Human Horizon runs hands-on training built on your people's real tasks, with AI adoption tracking and the ROI Transformation Report to show whether it held. To talk through which tasks to start with, [book a 30-minute discovery call](/contact#form).
+Once you have answers to those four questions, the next step is seeing how they look on your own team's work. Human Horizon runs hands-on training built on your people's real tasks, with AI adoption tracking and the ROI Transformation Report to show whether it held. To talk through which tasks to start with, [book a 30-minute discovery session](/contact#form).
