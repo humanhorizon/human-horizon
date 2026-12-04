@@ -4,7 +4,7 @@ import Supergraphic from './Supergraphic.astro';
 import { ctas } from '../data/site';
 
 // Every page closes on the one generic call to action.
-interface Props { title: string; sub: string; cta?: { label: string; href: string }; secondary?: { label: string; href: string } }
+interface Props { title: string; sub?: string; cta?: { label: string; href: string }; secondary?: { label: string; href: string } }
 const { title, sub, cta = ctas.win, secondary } = Astro.props;
 ---
 <section class="close bg-ink">
@@ -15,7 +15,7 @@ const { title, sub, cta = ctas.win, secondary } = Astro.props;
       <a class="btn btn-sun" href={cta.href}>{cta.label}</a>
       {secondary && <a class="btn btn-ghost" href={secondary.href}>{secondary.label}</a>}
     </div>
-    <p class="muted clear">{sub}</p>
+    {sub && <p class="muted clear">{sub}</p>}
   </div>
 </section>
 

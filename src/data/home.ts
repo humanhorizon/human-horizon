@@ -106,5 +106,6 @@ export const faq = [
 
 export const close = {
   title: 'Start with one workflow the team repeats every week',
-  sub: 'A 30-minute conversation about the work that slows the team down, and where AI could help first.',
+  // No sub line (YJ, 4 Dec 2026). The button books the call directly.
+  cta: { label: 'Book a 30-min discovery session', href: '/contact#form' },
 };
