@@ -58,6 +58,6 @@ export const courseGuide = {
   ],
   close: {
     title: 'Share this page with a manager, and we can take it forward together',
-    sub: 'Whoever signs off on training can then book a 30-minute discovery call. We start with the work that slows the team down.',
+    sub: 'Whoever signs off on training can then book a 30-minute discovery session. We start with the work that slows the team down.',
   },
 };
