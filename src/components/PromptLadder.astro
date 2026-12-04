@@ -1,6 +1,6 @@
 ---
-// From prompt to agent: one everyday task, before and after. The map of steps stays put; switching level
-// recolours each step by who does it, so the shift of work from person to AI is the only thing that moves.
+// The same task, minus the busywork: one everyday task, today and automated. The map of steps stays put; switching
+// recolours each step by who does it, and the automated view tags each step with what it is built from in the firm.
 // Without JavaScript the prompt map shows, with both descriptions underneath.
 import { ladder } from '../data/home';
 const who = { person: 'A person', ai: 'AI', trigger: 'Starts on its own' } as Record<string, string>;
@@ -16,7 +16,7 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
     </div>
 
     <div class="lgrid">
-      <div class="levels" role="tablist" aria-label="Level of AI use">
+      <div class="levels" role="tablist" aria-label="Today or automated">
         {ladder.levels.map((l, i) => (
           <button type="button" role="tab" class="lvl" id={`lvl-${l.key}`} aria-controls={`pan-${l.key}`} data-key={l.key} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>
             <span class="lvl-n">{l.name}</span>
@@ -31,11 +31,12 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
             <li class="node" data-prompt={s.prompt} data-agent={s.agent} style={`--i:${i}`}>
               <span class="who"><span class="w-prompt">{who[s.prompt]}</span><span class="w-agent">{who[s.agent]}</span></span>
               <span class="what">{s.label}</span>
+              <span class="fit">{s.fit}</span>
             </li>
           ))}
         </ol>
         <ul class="key" aria-hidden="true">
-          <li><i class="sw person"></i>A person</li><li><i class="sw ai"></i>AI</li><li><i class="sw trigger"></i>Starts on its own</li>
+          <li><i class="sw person"></i>A person</li><li><i class="sw ai"></i>AI</li><li><i class="sw trigger"></i>Starts on its own</li><li class="k-fit"><i class="sw fitk"></i>Built from the firm’s own</li>
         </ul>
         {ladder.levels.map((l) => (
           <div class="panel" role="tabpanel" id={`pan-${l.key}`} aria-labelledby={`lvl-${l.key}`}>
@@ -93,6 +94,12 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
   .node:not(:last-child)::after { content: ''; position: absolute; top: 50%; right: -12px; width: 10px; height: 2px; background: var(--slate); opacity: .5; }
   .who { font-size: 14px; font-weight: 600; color: var(--who); }
   .what { font-size: 15px; font-weight: 600; line-height: 1.3; }
+  /* Custom angle: in the automated view each step shows what it is built from in this firm. */
+  .fit { display: none; justify-self: start; margin-top: 6px; font-size: 13px; font-weight: 600; line-height: 1.2; padding: 4px 9px; border-radius: 8px; background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+  [data-level='agent'] .fit { display: inline-block; }
+  .k-fit { display: none !important; }
+  [data-level='agent'] .k-fit { display: flex !important; }
+  .sw.fitk { border-radius: 99px; width: 22px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
   .w-agent { display: none; }
   [data-level='agent'] .w-prompt { display: none; }
   [data-level='agent'] .w-agent { display: inline; }
@@ -114,6 +121,7 @@ const count = (key: string) => ladder.steps.filter((s) => whoAt(s, key) === 'per
   /* Motion answers the reader's choice: the colour change runs left to right along the map. */
   @media (prefers-reduced-motion: no-preference) {
     .js .node { transition: background-color .35s ease, box-shadow .35s ease; transition-delay: calc(var(--i) * 70ms); }
+    .js[data-level='agent'] .fit { animation: hh-fade .4s ease-out both; animation-delay: calc(var(--i) * 70ms + 150ms); }
     .js .panel:not([hidden]) { animation: hh-fade .4s ease-out both; }
   }
   @keyframes hh-fade { from { opacity: 0; } }
