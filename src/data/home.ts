@@ -24,7 +24,7 @@ export const pact = {
 
 // The same task, minus the busywork: one everyday task, today and automated. The steps stay the same; what changes
 // is who does each one, so the map changes colour rather than redrawing. The custom angle: when automated, each
-// step shows what it is built from in that firm (its price lists, template, approver). Illustrative, no numbers.
+// automated view brackets the AI steps with what they run on in that firm. Illustrative, no numbers.
 export const ladder = {
   title: 'The same task, minus the busywork',
   lead: 'A customer asks for a quotation. Today a person does every step by hand. Automated, AI runs them on the firm’s own price lists, templates and rules, and a person only approves.',
@@ -43,15 +43,17 @@ export const ladder = {
       body: 'The email starts the work on its own. AI asks about missing details, checks the firm’s own stock and prices and drafts the quotation in its own template. A person approves before anything goes out.',
     },
   ],
-  // Who does each step: person, ai, or trigger (starts on its own). fit: what the step is built from in this firm.
+  // Who does each step: person, ai, or trigger (starts on its own).
   steps: [
-    { label: 'Spot the request', prompt: 'person', agent: 'trigger', fit: 'Its sales inbox' },
-    { label: 'Read the request', prompt: 'person', agent: 'ai', fit: 'Its product names' },
-    { label: 'Ask about missing details', prompt: 'person', agent: 'ai', fit: 'Its usual questions' },
-    { label: 'Look up stock and prices', prompt: 'person', agent: 'ai', fit: 'Its price lists' },
-    { label: 'Draft the quotation and reply', prompt: 'person', agent: 'ai', fit: 'Its template and tone' },
-    { label: 'Check and send', prompt: 'person', agent: 'person', fit: 'Its approver' },
-  ] as { label: string; prompt: string; agent: string; fit: string }[],
+    { label: 'Spot the request', prompt: 'person', agent: 'trigger' },
+    { label: 'Read the request', prompt: 'person', agent: 'ai' },
+    { label: 'Ask about missing details', prompt: 'person', agent: 'ai' },
+    { label: 'Look up stock and prices', prompt: 'person', agent: 'ai' },
+    { label: 'Draft the quotation and reply', prompt: 'person', agent: 'ai' },
+    { label: 'Check and send', prompt: 'person', agent: 'person' },
+  ] as { label: string; prompt: string; agent: string }[],
+  // Bracket caption under the AI steps in the automated view: the custom angle.
+  fitLine: 'Runs on the firm’s own price lists, templates and rules',
 };
 
 export const whatWeDo = {
