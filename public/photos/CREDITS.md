@@ -29,3 +29,4 @@ Rules: no invented numbers, statistics, client names or brands on any screen; th
 | industries/property-agencies.jpg | Industry page panel | HH collection (AI-generated, Canva) | 2026-12-04 |
 | industries/recruitment.jpg | Industry page panel | HH collection (AI-generated, Canva) | 2026-12-04 |
 | industries/trading-distribution.jpg | Industry page panel | HH collection (AI-generated, Canva) | 2026-12-04 |
+| hero.jpg | Homepage hero floating card | HH reference image (AI-generated, YJ) | 2026-12-04 |
