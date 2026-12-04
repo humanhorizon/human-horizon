@@ -13,7 +13,7 @@ export const hero = {
 // The PACT: used by /how-we-work and the short method strip. Bullets always run P, A, C, T.
 export const pact = {
   eyebrow: 'Our training methodology: the PACT',
-  title: 'AI does the work, but it takes people to make it work',
+  title: 'Why the results last',
   lead: 'Tools alone rarely change how a team works. Every engagement runs on a change management method built for AI, so the new workflows stay in daily use.',
   steps: [
     { letter: 'P', title: 'Promise', body: 'A clear commitment on what AI means for every role, made before anything changes.' },
