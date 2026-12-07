@@ -1,12 +1,12 @@
 # Photo credits
 
-Since 4 Dec 2026 every photo on the site is from the Human Horizon collection: images generated with AI in Canva for Human Horizon, styled on the brand reference image (YJ). Masters live in Google Drive: HUMAN HORIZON / 01 Brand / Photos / HH collection.
+Since 4 Dec 2026 photos of people on the site are from the Human Horizon collection; the three service cards use warm architecture photos from Unsplash (YJ, 7 Dec 2026): images generated with AI in Canva for Human Horizon, styled on the brand reference image (YJ). Masters live in Google Drive: HUMAN HORIZON / 01 Brand / Photos / HH collection.
 Rules: no invented numbers, statistics, client names or brands on any screen; the Human Horizon logo only appears where Human Horizon is the one in the room (coaching, training), never on a client's wall or uniform.
 
 | File | Slot | Source | Added |
 | --- | --- | --- | --- |
 | implement.jpg | Service card: AI workflows and agents | https://unsplash.com/photos/6hvnSzBSNyI (Alexander Nariswari, Unsplash License) | 2026-12-07 |
-| train.jpg | Service card: AI training | HH collection (AI-generated, Canva) | 2026-12-04 |
+| train.jpg | Service card: AI training | https://unsplash.com/photos/GsonNDSTGE0 (Vadim Morozov, Unsplash License) | 2026-12-07 |
 | adopt.jpg | Service card: Adoption support | https://unsplash.com/photos/tk7bmlH-c-8 (Ryunosuke Kikuno, Unsplash License) | 2026-12-07 |
 | pact.jpg | PACT method band | HH collection (AI-generated, Canva) | 2026-12-04 |
 | about-vision.jpg | About page: vision section | HH collection (AI-generated, Canva) | 2026-12-04 |
