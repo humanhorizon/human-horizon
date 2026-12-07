@@ -5,7 +5,7 @@ import { ctas } from './site';
 // The hero is the one place "you/your" is allowed. People first (the PACT) is the method: one short block plus a link to /how-we-work.
 
 export const hero = {
-  kicker: 'Custom AI workflows for Singapore businesses',
+  kicker: 'AI implementation & training studio',
   lead: 'No time to',
   verbs: ['build', 'customise', 'integrate', 'train', 'refine', 'roll out'],
   tail: 'AI?',

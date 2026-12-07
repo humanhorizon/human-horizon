@@ -139,8 +139,8 @@ const faqSchema = {
       void next.offsetWidth;
       next.classList.add('is-on');
       fit();
-      setTimeout(() => out.classList.remove('is-out'), 600);
-    }, 2200);
+      setTimeout(() => out.classList.remove('is-out'), 480);
+    }, 1600);
   }
   const pick = document.querySelector('[data-pick]');
   if (pick) {
@@ -173,8 +173,8 @@ const faqSchema = {
   .hl { display: block; }
   .hl1, .hl2 { display: block; }
   .nw { white-space: nowrap; }
-  .rot { display: inline-grid; vertical-align: bottom; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; justify-items: start; color: var(--sunrise-text); transition: width .55s cubic-bezier(.2, .7, .2, 1); }
-  .rw { grid-area: 1 / 1; white-space: nowrap; transform: translateY(105%); opacity: 0; transition: transform .55s cubic-bezier(.2, .7, .2, 1), opacity .4s; }
+  .rot { display: inline-grid; vertical-align: bottom; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; justify-items: start; color: var(--sunrise-text); transition: width .45s cubic-bezier(.2, .7, .2, 1); }
+  .rw { grid-area: 1 / 1; white-space: nowrap; transform: translateY(105%); opacity: 0; transition: transform .45s cubic-bezier(.2, .7, .2, 1), opacity .32s; }
   .rw.is-on { transform: none; opacity: 1; }
   .rw.is-out { transform: translateY(-105%); opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .rot, .rw { transition: none; } }
