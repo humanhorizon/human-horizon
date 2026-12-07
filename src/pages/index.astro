@@ -14,7 +14,7 @@ import { photo } from '../lib/photo';
 const heroImg = photo('hero.jpg');
 import { pillars, industries, teams, ctas } from '../data/site';
 import { industryPages, teamPages } from '../data/segmentPages';
-import { hero, whatWeDo, work, start, faq, close } from '../data/home';
+import { hero, whatWeDo, work, faq, close } from '../data/home';
 
 const featured = await getFeatured();
 
@@ -31,7 +31,16 @@ const faqSchema = {
 <Base title="AI consultancy in Singapore for AI workflows | Human Horizon" schema={[faqSchema]}>
 
   <section class="hero home-hero">
-    <div class="wrap"><h1 class="d hero-h clear"><span class="kicker">{hero.kicker} </span>{hero.title}</h1></div>
+    <div class="wrap">
+      <h1 class="d hero-h clear">
+        <span class="kicker">{hero.kicker} </span>
+        <span class="sr-only">{hero.title}</span>
+        <span class="hl" aria-hidden="true">
+          <span class="hl1">{hero.lead} <span class="nw"><span class="rot" data-rot>{hero.verbs.map((v, i) => <span class:list={['rw', { 'is-on': i === 0 }]}>{v}</span>)}</span> {hero.tail}</span></span>
+          <span class="hl2">{hero.answer}</span>
+        </span>
+      </h1>
+    </div>
     <Supergraphic rise />
     <div class="wrap hero-low">
       <p class="lead muted clear">{hero.sub}</p>
@@ -106,29 +115,33 @@ const faqSchema = {
 
   <Founders />
 
-  <section class="section bg-morning" id="start">
-    <div class="wrap">
-      <div class="row-head"><h2 class="d h2">{start.title}</h2><a class="btn btn-ghost" href={start.link.href}>{start.link.label}</a></div>
-      <ul class="opts">
-        {start.options.map((o, i) => (
-          <li class:list={[{ lead: i === 0 }]}>
-            {i === 0 && <p class="tag">A good first step</p>}
-            <h3 class="d h3d">{o.name}</h3>
-            <p class="fit">{o.fit}</p>
-            <p class="change">{o.change}</p>
-            <ul class="incl">{o.includes.map((it) => <li>{it}</li>)}</ul>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-
   <Faq title="Common questions" items={faq} />
 
   <CloseCta title={close.title} cta={close.cta} />
 </Base>
 
 <script>
+  // Hero verb rotator: one word at a time, width eases to fit, paused for reduced motion and hidden tabs.
+  const rot = document.querySelector('[data-rot]');
+  if (rot && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const words = [...rot.querySelectorAll('.rw')];
+    let i = 0;
+    const fit = () => { rot.style.width = words[i].scrollWidth + 'px'; };
+    fit();
+    addEventListener('resize', fit);
+    setInterval(() => {
+      if (document.hidden) return;
+      const out = words[i];
+      out.classList.remove('is-on'); out.classList.add('is-out');
+      i = (i + 1) % words.length;
+      const next = words[i];
+      next.classList.remove('is-out');
+      void next.offsetWidth;
+      next.classList.add('is-on');
+      fit();
+      setTimeout(() => out.classList.remove('is-out'), 600);
+    }, 2200);
+  }
   const pick = document.querySelector('[data-pick]');
   if (pick) {
     const show = (chip) => {
@@ -155,7 +168,16 @@ const faqSchema = {
   .hero-h { margin-bottom: 28px; position: relative; z-index: 1; text-wrap: balance; }
   .kicker { display: block; margin-bottom: var(--s3); font: 600 15px/1.4 var(--body); letter-spacing: 0; color: var(--sunrise-text); }
   /* Hierarchy: the four-word headline carries the hero; kicker, lead, buttons and proof step down from it. */
-  .hero-h { font-size: clamp(42px, 5.2vw, 84px); line-height: 1; letter-spacing: -0.03em; }
+  .hero-h { font-size: clamp(40px, 5vw, 80px); line-height: 1.04; letter-spacing: -0.03em; }
+  /* "No time to [verb] AI? / We do": the verb slot scrolls through what Human Horizon takes on. */
+  .hl { display: block; }
+  .hl1, .hl2 { display: block; }
+  .nw { white-space: nowrap; }
+  .rot { display: inline-grid; vertical-align: bottom; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; justify-items: start; color: var(--sunrise-text); transition: width .55s cubic-bezier(.2, .7, .2, 1); }
+  .rw { grid-area: 1 / 1; white-space: nowrap; transform: translateY(105%); opacity: 0; transition: transform .55s cubic-bezier(.2, .7, .2, 1), opacity .4s; }
+  .rw.is-on { transform: none; opacity: 1; }
+  .rw.is-out { transform: translateY(-105%); opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .rot, .rw { transition: none; } }
   .hero-low .lead { font-size: clamp(18px, 1.4vw, 21px); color: var(--ink); opacity: .78; }
   .trust { display: grid; gap: 6px; padding-top: var(--s2); border-top: 1px solid var(--line); }
   .cs-grid { display: grid; gap: var(--s3); }
@@ -204,16 +226,6 @@ const faqSchema = {
 
 
 
-  /* Ways to start: four columns to compare side by side, no prices. */
-  .opts { list-style: none; margin: var(--s3) 0 var(--s6); padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s5); }
-  .opts > li { display: grid; gap: var(--s2); align-content: start; padding-top: var(--s3); border-top: 2px solid var(--ink); }
-  .opts > li.lead { padding: var(--s3); border-top-color: var(--sunrise); border-radius: 0 0 20px 20px; background: var(--first-light); }
-  .tag { font-size: 14px; font-weight: 600; color: #9A3412; }
-  .lead .fit { background: #fff; }
-  .fit { justify-self: start; font-size: 14px; font-weight: 600; line-height: 1.4; padding: 6px 14px; border-radius: 14px; background: var(--first-light); color: #9A3412; }
-  .change { font: 300 22px/1.3 var(--display); }
-  .incl { margin: 0; padding: var(--s2) 0 0 18px; border-top: 1px solid var(--line); display: grid; gap: 6px; font-size: 16px; }
-  .incl li::marker { color: var(--sunrise); }
 
 
 
@@ -227,7 +239,7 @@ const faqSchema = {
     .clear, .hero-low .clear { max-width: 100%; }
     .hero-h { margin-bottom: calc(var(--S) * 0.38 + 16px); }
     .hero-low { padding-top: calc(var(--S) * 0.38 + 16px); }
-      .grid4, .opts { grid-template-columns: 1fr; }
+      .grid4 { grid-template-columns: 1fr; }
         .chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scrollbar-width: none; }
     .chip { flex: none; }
   }

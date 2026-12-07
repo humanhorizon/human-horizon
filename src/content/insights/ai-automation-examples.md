@@ -60,4 +60,4 @@ Start with one task. A single workflow your team actually uses is worth more tha
 
 ## What to do next
 
-Once you have picked the task and written down its steps, the open question is who builds it with you. Human Horizon's First Win is one custom AI workflow, built around a task your team already does, with your team involved from day one so it stays in use. [Book a 30-minute discovery session](/contact#form).
+Once you have picked the task and written down its steps, the open question is who builds it with you. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one so it stays in use. [Book a 30-minute discovery session](/contact#form).

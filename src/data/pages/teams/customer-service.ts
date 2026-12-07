@@ -25,7 +25,7 @@ const page: SegmentPage = {
   ],
   start: {
     title: 'A good first step for a customer service team',
-    body: 'Start with one workflow for a team of 5 to 10 people. The team tries it on its own work, so leaders can judge the change before going further.',
+    body: 'Start with one workflow the team already runs. The team tries it on its own work, so leaders can judge the change before going further.',
   },
   faqTitle: 'Questions customer service leaders ask',
   faq: [

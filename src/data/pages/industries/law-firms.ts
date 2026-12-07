@@ -15,7 +15,7 @@ const page: SegmentPage = {
   ],
   start: {
     title: 'A good first step for a law firm',
-    body: 'Start with one workflow for a team of 5 to 10 people. The team tries it on its own work, so the firm can judge the change before going further.',
+    body: 'Start with one workflow the team already runs. The team tries it on its own work, so the firm can judge the change before going further.',
   },
   people: {
     title: 'The judgement stays with the lawyers.',

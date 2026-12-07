@@ -81,4 +81,4 @@ Write down one task your team repeats, how long it takes and who does it. If a c
 
 ## What to do next
 
-Once you have written down the task your team repeats, you can see whether it needs a course or a changed way of working. First Win is one custom AI workflow, built around a task your team already does, with your team involved from day one. The call covers your task and which route suits it. To start, [book a 30-minute discovery session](/contact#form).
+Once you have written down the task your team repeats, you can see whether it needs a course or a changed way of working. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. The call covers your task and which route suits it. To start, [book a 30-minute discovery session](/contact#form).

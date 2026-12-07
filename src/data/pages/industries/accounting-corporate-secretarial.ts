@@ -15,7 +15,7 @@ const page: SegmentPage = {
   ],
   start: {
     title: 'A good first step for an accounting firm',
-    body: 'Start with one workflow for a team of 5 to 10 people. The team tries it on its own work, so the firm can judge the change before going further.',
+    body: 'Start with one workflow the team already runs. The team tries it on its own work, so the firm can judge the change before going further.',
   },
   people: {
     title: 'Professional judgement stays with the firm’s team.',

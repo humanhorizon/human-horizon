@@ -1,12 +1,18 @@
 import { ctas } from './site';
 // Homepage copy. Goes through the hh-marketing-content-editor gate before it is shown to YJ.
-// Since 4 Dec 2026 the hero leads with "Your busywork, now automated by AI" (YJ's wording; the one place "your"
-// is allowed) over custom AI implementation and training. "Go beyond the prompt" moved to the Train page. People first (the PACT) is the method: one short block plus a link to /how-we-work.
+// Since 7 Dec 2026 the hero tackles the no-time pain (YJ): "No time to [verb] AI? We do", the verb rotating
+// through what Human Horizon takes on. Voice follows the capacity ad set: "Your team doesn't have the hours for AI. We do."
+// The hero is the one place "you/your" is allowed. People first (the PACT) is the method: one short block plus a link to /how-we-work.
 
 export const hero = {
-  kicker: 'Custom AI implementation and training in Singapore',
-  title: 'Your busywork, now automated by AI',
-  sub: 'Custom AI workflows and agents built for each business, with hands-on training for the people who run them.',
+  kicker: 'Custom AI workflows for Singapore businesses',
+  lead: 'No time to',
+  verbs: ['build', 'customise', 'integrate', 'train', 'refine', 'roll out'],
+  tail: 'AI?',
+  answer: 'We do',
+  // Read by screen readers and search engines in place of the animation.
+  title: 'No time to build, customise, integrate, train, refine or roll out AI? We do',
+  sub: 'You know where AI fits. We bring the hours to automate the workflows in the tools you already use, and train your team without pulling them off the day job.',
   credibility: 'Founded by leaders who have built at Gojek, Alibaba and Meta.',
 };
 
@@ -79,16 +85,6 @@ export const people = {
   sub: '18 years’ combined experience at the frontier of technology. We started Human Horizon so whole teams move with AI, not just the keen few.',
   founders: [
     { name: 'Jaye Wang', role: 'Co-founder', photo: '/founders/jaye.jpg', bio: 'Built and led marketing teams across APAC, from first hire to head of the team.', past: 'Gojek, Alibaba, moomoo' },
-  ],
-};
-
-export const start = {
-  title: 'Start with one workflow, or the whole firm',
-  link: ctas.call,
-  options: [
-    { name: 'First Win', fit: 'Teams of 5 to 10', change: 'One AI workflow running in the team.', includes: ['One custom AI workflow', 'Hands-on team training', 'Lite ROI Transformation Report'] },
-    { name: 'Accelerator', fit: 'Teams of 5 to 50', change: 'A team or department working the new way, with the numbers to prove it.', includes: ['Three custom AI workflows', 'Hands-on team training', 'ROI Transformation Report'] },
-    { name: 'Enterprise', fit: 'Companies of 20 or more', change: 'The whole company using AI with confidence, under clear rules.', includes: ['Custom AI workflows', 'Role-based training for everyone', 'AI toolkit and governance', 'ROI Transformation Report per department'] },
   ],
 };
 
