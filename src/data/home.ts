@@ -9,9 +9,9 @@ export const hero = {
   lead: 'No time to',
   verbs: ['build', 'customise', 'integrate', 'train', 'refine', 'roll out'],
   tail: 'AI?',
-  answer: 'We do',
+  answer: 'We do.',
   // Read by screen readers and search engines in place of the animation.
-  title: 'No time to build, customise, integrate, train, refine or roll out AI? We do',
+  title: 'No time to build, customise, integrate, train, refine or roll out AI? We do.',
   sub: 'You know where AI fits. We bring the hours to automate the workflows in the tools you already use, and train your team without pulling them off the day job.',
   credibility: 'Founded by leaders who have built at Gojek, Alibaba and Meta.',
 };
