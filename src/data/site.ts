@@ -20,9 +20,9 @@ export const site = {
   url: 'https://humanhorizon.io',
   email: 'team@humanhorizon.io',
   description:
-    'Singapore AI consultancy that goes beyond the prompt: we build AI workflows and agents into the work teams already do, and train staff to run them.',
+    'Singapore AI consultancy that goes beyond the prompt: we automate the workflows teams already run with custom AI agents, and train staff to run them.',
   // Footer boilerplate: what we build first (Implement, Train, Adopt), then why it lasts. The method lives on /how-we-work.
-  boilerplate: 'AI consultancy based in Singapore. We build AI workflows and agents into each team’s work, train the people who run them and support adoption, so the results last.',
+  boilerplate: 'AI consultancy based in Singapore. We automate each team’s workflows with custom AI agents, train the people who run them and support adoption, so the results last.',
   cta: ctas.call,
 };
 

@@ -4,7 +4,7 @@
 export const categories = [
   { name: 'AI basics', slug: 'ai-basics', blurb: 'Plain explanations of the ideas and words behind AI at work.' },
   { name: 'AI training', slug: 'ai-training', blurb: 'Helping teams learn AI on their own work, and checking that it lasts.' },
-  { name: 'AI implementation', slug: 'ai-implementation', blurb: 'Building workflows with AI in the middle and a person checking the result.' },
+  { name: 'AI implementation', slug: 'ai-implementation', blurb: 'Automating workflows with AI in the middle and a person checking the result.' },
   { name: 'AI adoption', slug: 'ai-adoption', blurb: 'Keeping new ways of working in use after the first month.' },
   { name: 'AI governance', slug: 'ai-governance', blurb: 'Rules for data, tools and accountability, written for Singapore businesses.' },
   { name: 'AI tools', slug: 'ai-tools', blurb: 'Choosing and rolling out Copilot, ChatGPT, Gemini and other tools.' },

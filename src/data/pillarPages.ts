@@ -11,7 +11,7 @@ export const whatWeDoHub = {
   description: 'AI workflows, agents and training for Singapore businesses: we build AI into the team’s real work, train staff to run it and support adoption.',
   kicker: 'AI implementation, training and adoption in Singapore',
   title: 'Custom AI workflows, agents and the training for business growth',
-  lead: 'Most teams stop at the prompt. We build AI workflows and agents into the work the team already does, train the people to run them and stay with them until it is simply how the team works.',
+  lead: 'Most teams stop at the prompt. We automate the workflows the team already runs with custom AI agents, train the people to run them and stay with them until it is simply how the team works.',
   pillarsTitle: 'Implement, train, adopt',
   pillarsLead: 'Three parts of one change, each shaped around the business. The ROI Transformation Report shows the hours it gives back.',
   people: {
@@ -52,7 +52,7 @@ export const pillarPages: Record<string, PillarPage> = {
     description: 'AI implementation for Singapore businesses. Custom AI workflows and AI agents built into the team’s real work, with clear rules.',
     kicker: 'AI implementation for Singapore businesses',
     title: 'AI built into the work, not bolted on',
-    lead: 'Buying licences is easy. Getting AI to do real work inside the business is not. We find the work worth changing, build custom workflows and AI agents around it with the team, and set clear rules so everyone knows what is allowed.',
+    lead: 'Buying licences is easy. Getting AI to do real work inside the business is not. We find the work worth changing, automate the workflows around it with the team using custom AI agents, and set clear rules so everyone knows what is allowed.',
     painsTitle: 'Why AI adoption stalls after the licences',
     pains: [
       { title: 'Licences are just tools', body: 'Everyone has access to AI tools, but nothing in the way work actually gets done has changed.' },
@@ -80,7 +80,7 @@ export const pillarPages: Record<string, PillarPage> = {
     },
     faqTitle: 'Questions about AI implementation',
     faq: [
-      { q: 'Do we need technical staff?', a: 'No. We build the workflows with the team, in approved tools, and hand them over so staff can run them day to day.' },
+      { q: 'Do we need technical staff?', a: 'No. We automate the workflows with the team, in approved tools, and hand them over so staff can run them day to day.' },
       { q: 'Is our client data safe?', a: 'We agree clear rules with the business on which tools to use, what client data can go into them and what a person checks before anything leaves the business. Those rules are part of what we implement.' },
       { q: 'Which AI tools does Human Horizon use?', a: 'We start from the tools the team already has and recommend new ones only where they fit the work. We are not tied to any one vendor.' },
       pricingFaq,

@@ -5,9 +5,9 @@ Rules: no invented numbers, statistics, client names or brands on any screen; th
 
 | File | Slot | Source | Added |
 | --- | --- | --- | --- |
-| implement.jpg | Service card: AI workflows and agents | HH collection (AI-generated, Canva) | 2026-12-04 |
+| implement.jpg | Service card: AI workflows and agents | https://unsplash.com/photos/6hvnSzBSNyI (Alexander Nariswari, Unsplash License) | 2026-12-07 |
 | train.jpg | Service card: AI training | HH collection (AI-generated, Canva) | 2026-12-04 |
-| adopt.jpg | Service card: Adoption support | HH collection (AI-generated, Canva) | 2026-12-04 |
+| adopt.jpg | Service card: Adoption support | https://unsplash.com/photos/tk7bmlH-c-8 (Ryunosuke Kikuno, Unsplash License) | 2026-12-07 |
 | pact.jpg | PACT method band | HH collection (AI-generated, Canva) | 2026-12-04 |
 | about-vision.jpg | About page: vision section | HH collection (AI-generated, Canva) | 2026-12-04 |
 | teams/sales.jpg | Team page panel | HH collection (AI-generated, Canva) | 2026-12-04 |

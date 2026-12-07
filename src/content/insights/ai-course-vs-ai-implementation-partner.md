@@ -18,7 +18,7 @@ Choose an AI course if one or a few people want to build their own skills. Choos
 |  | AI course | AI training and implementation partner |
 | --- | --- | --- |
 | Best for | Individuals | A repeated task and culture of AI adoption across a team |
-| You get | Skills each person applies alone | A built and highly customised workflow, a trained team and a before-and-after measure for improved collaboration |
+| You get | Skills each person applies alone | An automated and highly customised workflow, a trained team and a before-and-after measure for improved collaboration |
 | Wins when | The need is general and people have time | Work must change and nobody has time to build it |
 | Usually costs | Less | More (our expectation, not a quoted price) |
 
@@ -45,7 +45,7 @@ A good course is a sensible way to learn. Our guide to [choosing an AI course in
 - Nobody inside has the time to build and test the new way, to make AI adoption a culture.
 - You want proof afterwards of whether it saved time, in hours and dollars.
 
-A partner does the building with you. They find the tasks worth changing, build the workflow with AI in the middle and a person checking the result, train the people who will use it, and check whether it held. The training is part of the work, not a separate event.
+A partner does the building with you. They find the tasks worth changing, automate the workflow with AI in the middle and a person checking the result, train the people who will use it, and check whether it held. The training is part of the work, not a separate event.
 
 ## Five questions that point to the right choice
 
@@ -61,7 +61,7 @@ A recruitment agency with 25 staff spends hours each week writing candidate summ
 
 Option one: three consultants attend a course separately. They come back knowing how to write good prompts. Each tries something on their own, in their own style, when they have a quiet hour. The summaries are still written by hand most weeks.
 
-Option two: a partner takes the team's last month of summaries and builds one workflow. AI drafts the summary from the CV and notes, and the consultant edits it before it goes to the client. All the consultants are trained on that workflow, using their own real candidates. The team times a summary before and after. Because client details are involved, they also agree which data may go into which tools first.
+Option two: a partner takes the team's last month of summaries and automates one workflow. AI drafts the summary from the CV and notes, and the consultant edits it before it goes to the client. All the consultants are trained on that workflow, using their own real candidates. The team times a summary before and after. Because client details are involved, they also agree which data may go into which tools first.
 
 Both are reasonable. Which one fits depends on whether the agency wants three people to learn something or all the consultants to work differently.
 

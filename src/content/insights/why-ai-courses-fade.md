@@ -57,7 +57,7 @@ Check which workflows are still in use, fix the ones that slipped and refresh pe
 
 A small logistics team prepares shipping quotes by copying rates from several emails into a spreadsheet, then into a template. A general AI course would show them how to write prompts. They might try it once.
 
-Training built on their work looks different. In the session, the team takes three real quote requests from last week and builds a workflow together: AI pulls the rates and route details into a draft quote, and a team member checks the figures before it goes out. By the end of the session, the draft already lands in the template they use. The next quote request goes through the new way because that is now simply how quotes are done.
+Training built on their work looks different. In the session, the team takes three real quote requests from last week and automates a workflow together: AI pulls the rates and route details into a draft quote, and a team member checks the figures before it goes out. By the end of the session, the draft already lands in the template they use. The next quote request goes through the new way because that is now simply how quotes are done.
 
 ## If you have been asked to look into AI training
 
