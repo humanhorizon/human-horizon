@@ -15,6 +15,13 @@ services: [implement, train, adopt]
 industry: food-beverage
 teams: [operations, hr-people]
 highlights: []
+customised:
+  title: "Built around Xiao Chi Dian’s hours, shifts and team"
+  points:
+    - "Rosters follow the stall’s opening hours, 8am to 9pm, and the cover each shift needs."
+    - "Drafts start from each staff member’s availability and the leave already approved."
+    - "Leave is checked against each person’s annual leave balance, set by the owner."
+    - "Swaps are checked against the colleague’s shifts and leave, and every change shows on the same roster."
 workflows:
   - team: operations
     name: Weekly staff roster

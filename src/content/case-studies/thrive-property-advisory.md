@@ -21,6 +21,13 @@ highlights:
   - { figure: "26", label: "branded reports automated, one for every HDB town" }
   - { figure: "S$59.4K", label: "of property agent time back a year" }
 teams: [sales]
+customised:
+  title: "Built around Thrive’s own reports, data and advice"
+  points:
+    - "Reports come out in Thrive’s own design, as a PDF and as pages ready to share on WhatsApp."
+    - "They run on the official HDB, data.gov.sg and URA records Thrive’s property agents already use."
+    - "Confirmed sales are kept apart from estimates, using the benchmarks Thrive’s property agents trust."
+    - "Each property agent checks every figure and adds their seller advice before anything reaches a client."
 workflows:
   - team: sales
     name: Property market reports

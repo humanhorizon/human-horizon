@@ -18,6 +18,13 @@ highlights:
   - { figure: "97.9%", label: "less time on quotations: 5 minutes a day, down from 4 hours" }
   - { figure: "S$37.6K", label: "of sales time back a year" }
 teams: [operations, marketing, sales]
+customised:
+  title: "Built around Anri Gifts’ own products, suppliers and sales process"
+  points:
+    - "Sourcing checks competitor catalogues every week and fills the gaps in Anri Gifts’ range."
+    - "Custom CRM and database software, built with the team, connects sourcing, the catalogue and sales."
+    - "Product and pack images are prepared for Anri Gifts’ catalogue and product pages, and approved by procurement."
+    - "Quotations draw on Anri Gifts’ products and prices, with email and WhatsApp replies drafted for the sales team to check."
 workflows:
   - team: operations
     name: Product sourcing and catalogue management

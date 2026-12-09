@@ -89,6 +89,16 @@ const schema = [
     </aside>
   </header>
 
+  {d.customised && (
+    <section class="wrap custom" aria-labelledby="custom-h">
+      <div class="cbox">
+        <p class="ceb">Highly customised</p>
+        <h2 class="d c-h" id="custom-h">{d.customised.title}</h2>
+        <ul class="cpts">{d.customised.points.map((pt) => <li>{pt}</li>)}</ul>
+      </div>
+    </section>
+  )}
+
   <section class="section flows" aria-labelledby="flows-h" id="workflows">
     <div class="wrap">
       <h2 class="d h2 sec-h" id="flows-h">{d.workflows.length === 1 ? 'How the workflow changed' : 'How each workflow changed'}</h2>
@@ -334,4 +344,13 @@ const schema = [
     .wf-pct { grid-column: 1; grid-row: 2; text-align: left; }
     .team-staff, .team-ai { grid-template-columns: 1fr; }
   }
+  /* Highly customised: what was built around this client's own work. One warm container, never a full-section fill. */
+  .custom { margin-top: var(--s5); }
+  .cbox { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--s2) var(--s5); padding: clamp(24px, 3.2vw, 44px); border-radius: 24px; background: var(--first-light); }
+  .ceb { grid-column: 1 / -1; margin: 0; font-size: 14px; font-weight: 600; color: var(--sunrise-text); }
+  .c-h { margin: 0; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; text-wrap: balance; }
+  .cpts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .cpts li { position: relative; padding-left: 26px; font-size: 16px; line-height: 1.5; }
+  .cpts li::before { content: ''; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; border-radius: 50%; background: var(--sunrise); }
+  @media (max-width: 860px) { .cbox { grid-template-columns: 1fr; } }
 </style>

@@ -61,6 +61,8 @@ const caseStudies = defineCollection({
     services: z.array(z.enum(['implement', 'train', 'adopt'])).default([]),
     industry: z.string(),
     teams: z.array(z.string()).default([]),
+    // What was built around this client's own work, shown as the "Highly customised" block under the hero (YJ, 9 Dec 2026).
+    customised: z.object({ title: z.string(), points: z.array(z.string()).min(2) }).optional(),
     // Headline figures for the homepage card, in the order shown. Empty: the card falls back to each workflow's %.
     highlights: z.array(z.object({ figure: z.string(), label: z.string() })).default([]),
     workflows: z.array(z.object({
