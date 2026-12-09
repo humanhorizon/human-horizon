@@ -4,8 +4,8 @@ client: Thrive Property Advisory
 logo: /case-studies/thrive-property-advisory-logo.png
 about: "A Singapore property advisory team at PropNex Realty that uses AI and data to help clients make better property decisions."
 title: "26 branded market reports in 20 minutes, where one estate used to take a working day"
-seoTitle: "AI case study: Thrive Property Advisory | Human Horizon"
-description: "AI case study: property advisory Thrive builds branded market reports for all 26 HDB towns in 20 minutes, where one estate took a working day."
+seoTitle: "AI transformation case study: Thrive | Human Horizon"
+description: "AI transformation case study: an AI workflow and two AI agents build market reports for all 26 HDB towns in 20 minutes, where one estate took a working day."
 summary: "AI now turns the latest HDB resale data into customised, branded market reports for all 26 HDB towns in 20 minutes, so property agents spend their time advising clients."
 subtitle: "Automated market reports built from official HDB and URA data, ready for property agents to check and send to clients."
 tools: [Claude]
@@ -61,7 +61,7 @@ The founder's brief was clear: if AI could prepare ready-made market reports, pr
 
 ## What did Human Horizon implement?
 
-Human Horizon co-founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. Together they built an [AI workflow](/insights/glossary/workflow-automation) around Claude.
+Human Horizon co-founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. Together they built an [AI workflow](/insights/glossary/workflow-automation) around Claude, with two [AI agents](/insights/glossary/ai-agent) sharing the work: one gathers the market data and one builds the report. It is [AI automation](/insights/glossary/automation) with the property agent in charge.
 
 It turns the latest HDB, data.gov.sg and URA records into a two-page property market report for any estate, project or home type, built to keep confirmed sales apart from estimates so one exceptional sale is never read as the trend. It comes out in Thrive's own design as a PDF and as pages ready to share on WhatsApp.
 

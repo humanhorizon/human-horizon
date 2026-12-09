@@ -105,9 +105,9 @@ export const terms = {
 };
 
 export const caseStudiesHub = {
-  seoTitle: 'AI case studies: real work before and after | Human Horizon',
-  description: 'AI case studies from Human Horizon: the workflows before and after, how each team was trained, and the results that stuck once AI became part of daily work.',
-  kicker: 'AI implementation and training case studies',
+  seoTitle: 'AI transformation case studies | Human Horizon',
+  description: 'AI transformation case studies from Human Horizon: AI automation, AI workflows and AI agents in real Singapore businesses, before and after, and the results.',
+  kicker: 'AI transformation case studies',
   title: 'What changes when a whole team works with AI',
   lead: 'Each case study shows the work before and after, how the team learned it and what has stuck since. People review every output and make the calls that matter.',
   filterTitle: 'Filter by industry and team',
@@ -142,7 +142,7 @@ export const howWeWork = {
     { name: 'Adopt', href: '/what-we-do/adopt', body: 'Support, playbooks and refreshers until the workflows are part of the routine.' },
     { name: 'ROI Transformation Report', body: 'The hours saved on each workflow, valued at the firm’s own rates.' },
   ],
-  proof: { label: 'See the PACT at work in the Anri Gifts case study', href: '/case-studies/anri-gifts' },
+  proof: { label: 'See the PACT at work in the Anri Gifts AI transformation case study', href: '/case-studies/anri-gifts' },
   faq: [
     { q: 'What is the PACT?', a: 'The PACT is Human Horizon’s people-first AI training methodology: four commitments to the people who do the work. Promise, so every role knows what AI means for it. Ask and involve, so the team shapes its own workflows. Coach, so people learn on real tasks. Track and reinforce, so the change holds.' },
     { q: 'Why does change management matter for AI adoption?', a: 'In our experience, AI tools go unused when people are unsure what is allowed, worried about their role or never shown how AI fits their own work. A workflow the team helped build, and was trained on, is one it keeps using.' },

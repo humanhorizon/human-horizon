@@ -5,8 +5,8 @@ logo: /case-studies/anri-gifts-logo.png
 logoStacked: /case-studies/anri-gifts-logo-stacked.png
 about: A Singapore business selling customised corporate gifts and wedding favours.
 title: New products listed in 8 minutes, and half the sales day back, with the same two people
-seoTitle: "AI case study: Anri Gifts, Singapore gifting | Human Horizon"
-description: "AI case study: two staff at Singapore gifting business Anri Gifts get a product listed in 8 minutes and spend 5 minutes a day on quotations, reviewing every output."
+seoTitle: "AI transformation case study: Anri Gifts | Human Horizon"
+description: "AI transformation case study: AI workflows and AI agents help two staff at gifting business Anri Gifts list a product in 8 minutes and quote in 5 minutes a day."
 summary: Each member of staff now reviews what AI prepares across sourcing, catalogue work, product images and quotations, and spends the time gained on suppliers and new clients.
 subtitle: "Sourcing, product images and quotations automated, ready for staff to approve and send."
 tools: [Claude]
@@ -90,7 +90,7 @@ None of this work was unskilled. It simply left the team with little time for th
 
 Human Horizon co-founder Jaye Wang led the [AI implementation](/what-we-do/implement) with the founder and team. The aim was not to add another tool. It was to rebuild the work itself around the people who do it.
 
-Together they mapped where the time went in each of the three workflows, then built each [AI workflow](/insights/glossary/workflow-automation) around Claude and the tools the business already used. [AI agents](/insights/glossary/ai-agent) now run sourcing, catalogue work and image preparation automatically, and an AI sales assistant prepares quotations and replies. Custom CRM and database software, built with the team, connects the workflows so information no longer has to be copied from one place to another.
+Together they mapped where the time went in each of the three workflows, then turned each one into an [AI workflow](/insights/glossary/workflow-automation) around Claude and the tools the business already used, so the routine steps run as [AI automation](/insights/glossary/automation). [AI agents](/insights/glossary/ai-agent) now run sourcing, catalogue work and image preparation automatically, and an AI sales assistant prepares quotations and replies. Custom CRM and database software, built with the team, connects the workflows so information no longer has to be copied from one place to another.
 
 Every workflow was designed with a person at the point of decision. Nothing reaches the sales team, the website or a client until a member of staff has checked it.
 

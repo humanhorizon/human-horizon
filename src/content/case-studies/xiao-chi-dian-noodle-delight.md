@@ -2,11 +2,12 @@
 # Draft with estimates (YJ, 9 Dec 2026). Times and team size are Human Horizon estimates for the client to confirm.
 # Headline "Weekly staff roster in 3 minutes" is YJ's (9 Dec 2026). Stays publish false until the Notion row has
 # Client approved and Approve to publish ticked.
+# Published 9 Dec 2026 on YJ's instruction ("go live with the case study"); estimates still for the client to confirm.
 client: Xiao Chi Dian Noodle Delight
 about: "A noodle and hawker stall run by W & T Foodstuffs Pte. Ltd. in the Koufu food court at Thomson Plaza, Singapore, open from 8am to 9pm."
 title: "Weekly staff roster in 3 minutes"
-seoTitle: "AI case study: Xiao Chi Dian Noodle Delight | Human Horizon"
-description: "AI case study: a Koufu hawker stall at Thomson Plaza cuts its weekly staff roster from about 3 hours to 3 minutes, with leave and shift swaps in one dashboard."
+seoTitle: "AI transformation case study: Xiao Chi Dian | Human Horizon"
+description: "AI transformation case study: AI automation cuts a Koufu hawker stall's weekly roster from about 3 hours to 3 minutes, and an AI agent checks leave and swaps."
 summary: "One dashboard now drafts the weekly roster for a stall open 13 hours a day, shows every staff member the latest version and lets staff swap shifts themselves, so the owner no longer calls the team one by one."
 subtitle: "An AI staff dashboard for a hawker stall: the weekly roster, staff, leave and shift swaps in one place, with every change visible to the whole team."
 tools: []
@@ -54,7 +55,7 @@ team:
     - { name: "AI roster assistant", does: "Drafts the weekly roster from availability, opening hours, shift cover and approved leave, and flags any gaps.", reportsTo: "Stall owner" }
     - { name: "AI leave and swap assistant", does: "Checks leave against each annual balance and checks every staff-led swap before updating the roster.", reportsTo: "Stall owner" }
 date: 2026-12-09
-publish: false
+publish: true
 featured: false
 notionPage: https://app.notion.com/p/431d0a6f047e81cd835fd0ede72344ee
 ---
@@ -71,9 +72,9 @@ The brief was simple: one place to manage the whole team, so the roster, the lea
 
 Human Horizon led the [AI implementation](/what-we-do/implement) with the owner, starting from how the stall actually runs: its opening hours, the cover each shift needs and how the team plans its week today.
 
-The result is one AI staff dashboard. The owner adds or removes staff and sets each person's annual leave. An [AI assistant](/insights/glossary/ai-assistant) drafts the weekly roster from everyone's availability and the approved leave, and flags any shift that is short. Once the owner publishes it, every staff member looks at the same dashboard for the latest roster, so the phone calls stop.
+The result is one AI staff dashboard that brings [AI automation](/insights/glossary/automation) to the stall through two [AI workflows](/insights/glossary/workflow-automation), each run by its own [AI agent](/insights/glossary/ai-agent). The owner adds or removes staff and sets each person's annual leave. The AI roster assistant drafts the weekly roster from everyone's availability and the approved leave, and flags any shift that is short. Once the owner publishes it, every staff member looks at the same dashboard for the latest roster, so the phone calls stop.
 
-Staff now start shift swaps themselves. The assistant checks that the colleague taking the shift is free that day and not on leave, and the roster updates on its own for everyone to see. Leave requests are checked against each person's balance before the owner approves them.
+Staff now start shift swaps themselves. The AI leave and swap assistant checks that the colleague taking the shift is free that day and not on leave, and the roster updates on its own for everyone to see. Leave requests are checked against each person's balance before the owner approves them.
 
 ## How was the team trained?
 
