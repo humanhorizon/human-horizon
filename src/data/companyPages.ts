@@ -166,8 +166,7 @@ export const academy = {
   whyTitle: 'Why our events',
   why: [
     { title: 'Start where you are', body: 'Each series meets people at their level, whether they are new to AI or ready to build with it. No technical background is needed, and every question is a good one.' },
-    { title: 'Hands-on from the first minute', body: 'Laptops open, hands on keyboards. Each session is built around doing, with a trainer on hand to help each person get it working.' },
-    { title: 'Leave with results, not notes', body: 'Participants bring a task from their own week and work on it in the session, so they go back to work with a result they can use.' },
+    { title: 'Small groups, real work', body: 'Groups are kept small, so the trainer can sit with each person and work through a real task from their own day-to-day. Instead of a course full of theory, participants leave with a result they can put to use.' },
   ],
   seriesTitle: 'Find the right starting point',
   seriesLead: 'Pick a level to see where to start.',

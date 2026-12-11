@@ -176,8 +176,8 @@ const schema = [
   .sec-h { margin-bottom: var(--s5); }
   .sec-top { display: grid; gap: var(--s2); max-width: 720px; margin-bottom: var(--s5); }
 
-  /* Why our events: three steps in the order a participant meets them, each under a rule with its number. */
-  .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s5); }
+  /* Why our events: two points in the order a participant meets them, each under a rule with its number. */
+  .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); max-width: 980px; }
   .why li { display: grid; gap: 12px; align-content: start; padding-top: var(--s3); border-top: 2px solid var(--ink); }
   .n { font-size: clamp(40px, 3.4vw, 56px); line-height: 1; color: var(--sunrise-text); }
 
