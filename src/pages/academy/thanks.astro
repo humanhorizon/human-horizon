@@ -1,0 +1,18 @@
+---
+// Event request sent: the Netlify form on /academy posts here.
+import Base from '../../layouts/Base.astro';
+import { academy } from '../../data/companyPages';
+const t = academy.thanks;
+---
+<Base title={t.seoTitle} description={t.description} noindex>
+  <section class="section">
+    <div class="wrap thx">
+      <h1 class="d h1">{t.title}</h1>
+      <p class="lead muted">{t.body}</p>
+      <a class="lnk" href="/academy">Back to the Academy</a>
+    </div>
+  </section>
+</Base>
+<style>
+  .thx { display: grid; gap: var(--s3); justify-items: start; max-width: 760px; padding-top: var(--s5); }
+</style>

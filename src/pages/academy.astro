@@ -1,12 +1,13 @@
 ---
-// Human Horizon Academy: B2C workshops and events. The live Luma calendar is the centre of the page;
-// a team bridge sends people who can bring their firms to the discovery session.
+// Human Horizon Academy: B2C workshops and events. Why our events (hands-on first), the series to start from,
+// the live Luma calendar, and an event request form for teams and communities.
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Faq from '../components/Faq.astro';
 import CloseCta from '../components/CloseCta.astro';
-import { ctas, site } from '../data/site';
+import { site } from '../data/site';
 import { academy as page } from '../data/companyPages';
+const r = page.request;
 
 const schema = [
   {
@@ -29,13 +30,38 @@ const schema = [
 
   <PageHero kicker={page.kicker} title={page.title} lead={page.lead} primary={page.primary} secondary={page.secondary} />
 
-  <section class="section cal-sec" id="calendar" aria-labelledby="cal-h">
+  <section class="section why-sec" aria-labelledby="why-h">
+    <div class="wrap">
+      <h2 class="d h2 sec-h" id="why-h">{page.whyTitle}</h2>
+      <ul class="why">
+        {page.why.map((w, i) => <li class:list={[{ lead: i === 0 }]}><h3 class="h3">{w.title}</h3><p class="muted">{w.body}</p></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section bg-morning" id="series" aria-labelledby="series-h">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 class="d h2" id="series-h">{page.seriesTitle}</h2>
+        <p class="lead muted">{page.seriesLead}</p>
+      </div>
+      <ol class="series">
+        {page.series.map((s) => (
+          <li>
+            <p class="lvl">{s.level}</p>
+            <h3 class="d s-name">{s.name}</h3>
+            <p class="muted">{s.line}</p>
+            <p class="ends"><span>Ends with</span>{s.endsWith}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="calendar" aria-labelledby="cal-h">
     <div class="wrap">
       <div class="cal">
-        <div class="cal-text">
-          <h2 class="d h2" id="cal-h">{page.calendar.title}</h2>
-          <p class="muted">{page.calendar.body}</p>
-        </div>
+        <h2 class="d h2" id="cal-h">{page.calendar.title}</h2>
         <div class="cal-frame">
           <iframe src={page.calendar.src} title="Human Horizon Academy events calendar" loading="lazy" allowfullscreen></iframe>
         </div>
@@ -43,75 +69,119 @@ const schema = [
     </div>
   </section>
 
-  <section class="section">
+  <section class="section pt0" id="request" aria-labelledby="req-h">
     <div class="wrap">
-      <h2 class="d h2 sec-h">{page.stepsTitle}</h2>
-      <ol class="steps">
-        {page.steps.map((s, i) => (
-          <li>
-            <span class="d n" aria-hidden="true">{i + 1}</span>
-            <h3 class="h3">{s.name}</h3>
-            <p class="muted">{s.body}</p>
-          </li>
-        ))}
-      </ol>
-    </div>
-  </section>
+      <div class="req">
+        <div class="req-text">
+          <h2 class="d h2" id="req-h">{r.title}</h2>
+          <p class="muted">{r.body}</p>
+          <p class="cap">{r.note} <a class="lnk" href={r.noteLink.href}>{r.noteLink.label}</a>.</p>
+        </div>
 
-  <section class="section bg-morning">
-    <div class="wrap">
-      <h2 class="d h2 sec-h">{page.forTitle}</h2>
-      <ul class="who">
-        {page.for.map((w) => <li><h3 class="h3">{w.title}</h3><p class="muted">{w.body}</p></li>)}
-      </ul>
-    </div>
-  </section>
-
-  <section class="section bg-ink team">
-    <div class="wrap team-in">
-      <div class="team-text">
-        <h2 class="d h2">{page.team.title}</h2>
-        <p class="lead muted">{page.team.body}</p>
+        <!-- Netlify Forms: detected at deploy from this static HTML. Spam layers: honeypot, Netlify's filter, link check. -->
+        <form class="cform" name="event-request" method="POST" action="/academy/thanks/" data-netlify="true" netlify-honeypot="website" data-req-form>
+          <input type="hidden" name="form-name" value="event-request" />
+          <p class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="row2">
+            <label class="fld"><span>Name</span><input name="name" required autocomplete="name" maxlength="120" /></label>
+            <label class="fld"><span>Email</span><input type="email" name="email" required autocomplete="email" maxlength="160" /></label>
+          </div>
+          <div class="row2">
+            <label class="fld"><span>Organisation</span><input name="organisation" required autocomplete="organization" maxlength="160" /></label>
+            <label class="fld"><span>Group size</span>
+              <select name="group-size" required><option value="" disabled selected>Choose one</option>{r.sizes.map((x) => <option>{x}</option>)}</select>
+            </label>
+          </div>
+          <div class="row2">
+            <label class="fld"><span>Type of event</span>
+              <select name="event-type" required><option value="" disabled selected>Choose one</option>{r.kinds.map((x) => <option>{x}</option>)}</select>
+            </label>
+            <label class="fld"><span>Series</span>
+              <select name="series" required><option value="" disabled selected>Choose one</option>{r.seriesOptions.map((x) => <option>{x}</option>)}</select>
+            </label>
+          </div>
+          <label class="fld"><span>{r.messageLabel}</span>
+            <textarea name="message" required minlength="20" maxlength="3000" rows="4" placeholder={r.messageHint}></textarea>
+          </label>
+          <label class="fld"><span>{r.datesLabel} <em class="opt-tag">{r.optional}</em></span>
+            <input name="dates" maxlength="300" placeholder={r.datesHint} />
+          </label>
+          <p class="err" role="alert" hidden data-err>{r.linkError}</p>
+          <div class="send">
+            <button class="btn btn-ink" type="submit">{r.submit}</button>
+            <p class="cap">{r.consent} See our <a href="/privacy">privacy notice</a>.</p>
+          </div>
+        </form>
       </div>
-      <div class="btn-row">
-        <a class="btn btn-sun" href={ctas.call.href}>{ctas.call.label}</a>
-        <a class="lnk" href={page.team.link.href}>{page.team.link.label}</a>
-      </div>
     </div>
   </section>
 
-  <Faq title="Questions about the workshops" items={page.faq} />
+  <Faq title="Questions about the workshops" items={page.faq} tone="morning" />
 
   <CloseCta title={page.close.title} cta={page.close.cta} />
 </Base>
 
+<script>
+  // Stop requests stuffed with links, a common spam pattern, before they are sent.
+  const form = document.querySelector<HTMLFormElement>('[data-req-form]');
+  if (form) {
+    const err = form.querySelector<HTMLElement>('[data-err]');
+    form.addEventListener('submit', (e) => {
+      const msg = (form.elements.namedItem('message') as HTMLTextAreaElement).value;
+      if ((msg.match(/https?:\/\/|www\./gi) || []).length > 2) { e.preventDefault(); if (err) err.hidden = false; }
+    });
+  }
+</script>
+
 <style>
   .crumbs { padding-top: var(--s3); font-size: 14px; color: var(--slate); }
   .crumbs a { color: var(--slate); }
+  .pt0 { padding-top: 0; }
   .sec-h { margin-bottom: var(--s5); }
+  .sec-top { display: grid; gap: var(--s2); max-width: 720px; margin-bottom: var(--s5); }
 
-  /* The calendar is the page's one stand-out element: a warm container holding the live Luma feed. */
-  .cal { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--s5); align-items: start; padding: clamp(24px, 3.6vw, 56px); border-radius: 28px; background: var(--first-light); }
-  .cal-text { display: grid; gap: var(--s2); position: sticky; top: var(--s5); }
+  /* Why our events: hands-on leads, set larger on the ink tile; the rest sit quietly beside it. */
+  .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); }
+  .why li { display: grid; gap: 10px; align-content: start; padding: var(--s4) var(--s3); border-radius: 20px; background: var(--morning); }
+  .why li.lead { align-content: end; background: var(--ink); color: #fff; }
+  .why li.lead .h3 { font-size: clamp(26px, 2.4vw, 34px); }
+  .why li.lead .muted { color: rgba(255, 255, 255, .78); font-size: 17px; }
+
+  /* Series: a ladder from first steps to leaders, each with what it ends with. */
+  .series { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s2); }
+  .series li { display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; padding: var(--s3); border-radius: 20px; background: #fff; }
+  .lvl { justify-self: start; margin: 0; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 99px; background: var(--first-light); color: #9A3412; }
+  .s-name { margin: 0; font-size: clamp(22px, 1.8vw, 26px); line-height: 1.15; }
+  .ends { margin: 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.45; display: grid; gap: 4px; }
+  .ends span { font-size: 13px; font-weight: 600; color: var(--sunrise-text); }
+
+  .cal { display: grid; gap: var(--s3); padding: clamp(24px, 3.6vw, 56px); border-radius: 28px; background: var(--first-light); }
   .cal-frame { border-radius: 18px; overflow: hidden; background: #fff; border: 1.5px solid rgba(26, 35, 64, .08); }
   .cal-frame iframe { display: block; width: 100%; height: 560px; border: 0; }
 
-  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s5); counter-reset: none; }
-  .steps li { display: grid; gap: 12px; align-content: start; padding-top: var(--s3); border-top: 2px solid var(--ink); }
-  .n { font-size: clamp(40px, 3.4vw, 56px); line-height: 1; color: var(--sunrise-text); }
+  #request { scroll-margin-top: 64px; }
+  .req { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(32px, 5vw, 72px); align-items: start; padding: clamp(24px, 4vw, 56px); border-radius: 28px; background: var(--ink); color: #fff; }
+  .req-text { display: grid; gap: var(--s2); }
+  .req-text .muted, .req-text .cap { color: rgba(255, 255, 255, .78); }
+  .req .lnk { color: #fff; }
+  .cform { display: grid; gap: var(--s2); background: #fff; color: var(--ink); border-radius: 16px; padding: clamp(20px, 3vw, 32px); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+  .fld { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+  .fld input, .fld select, .fld textarea { font: 400 16px/1.4 var(--text); color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 12px; width: 100%; }
+  .fld textarea { resize: vertical; min-height: 110px; }
+  .fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--first-light); }
+  .opt-tag { font-style: normal; font-weight: 400; color: var(--slate); }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .err { color: #B3261E; font-size: 14px; }
+  .send { display: grid; gap: 10px; justify-items: start; }
 
-  .who { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); }
-  .who li { display: grid; gap: 10px; align-content: start; padding: var(--s4) var(--s3); border-radius: 20px; background: #fff; }
-
-  .team-in { display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: var(--s5); align-items: center; }
-  .team-text { display: grid; gap: var(--s2); max-width: 640px; }
-  .team .lnk { color: #fff; }
-  .team .btn-row { display: flex; gap: var(--s3); align-items: center; flex-wrap: wrap; }
-
+  @media (max-width: 1180px) { .series { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 1000px) {
-    .cal, .team-in { grid-template-columns: 1fr; }
-    .cal-text { position: static; }
-    .steps, .who { grid-template-columns: 1fr; gap: var(--s3); }
+    .why { grid-template-columns: 1fr 1fr; }
+    .req { grid-template-columns: 1fr; }
   }
-  @media (max-width: 560px) { .cal-frame iframe { height: 520px; } }
+  @media (max-width: 640px) {
+    .why, .series, .row2 { grid-template-columns: 1fr; }
+    .cal-frame iframe { height: 520px; }
+  }
 </style>
