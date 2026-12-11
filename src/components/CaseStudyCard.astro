@@ -14,7 +14,7 @@ const H = heading;
   </span>
   <span class="csc-body">
     <span class="csc-meta">
-      {industry && <span class="csc-ind">{industry.name}</span>}
+      {(industry?.name ?? d.industryName) && <span class="csc-ind">{industry?.name ?? d.industryName}</span>}
       {!d.publish && <span class="csc-draft">Draft</span>}
     </span>
     <H class="csc-h">{d.client}</H>

@@ -60,6 +60,8 @@ const caseStudies = defineCollection({
     tools: z.array(z.string()).default([]),
     services: z.array(z.enum(['implement', 'train', 'adopt'])).default([]),
     industry: z.string(),
+    // Shown when the industry has no page of its own on the site yet (e.g. food and beverage).
+    industryName: z.string().optional(),
     teams: z.array(z.string()).default([]),
     // What was built around this client's own work, shown as the "Highly customised" block under the hero (YJ, 9 Dec 2026).
     customised: z.object({ title: z.string(), points: z.array(z.string()).min(2) }).optional(),

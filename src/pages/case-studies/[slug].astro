@@ -80,7 +80,9 @@ const schema = [
       {d.logo ? <img class="client-logo" src={d.logo} alt={d.client} /> : <p class="d client-name">{d.client}</p>}
       <p class="client-about">{d.about}</p>
       <dl class="client-facts">
-        {industry && <div><dt>Industry</dt><dd><a href={`/industries/${industry.slug}`}>{industry.name}</a></dd></div>}
+        {industry
+          ? <div><dt>Industry</dt><dd><a href={`/industries/${industry.slug}`}>{industry.name}</a></dd></div>
+          : d.industryName && <div><dt>Industry</dt><dd>{d.industryName}</dd></div>}
         {caseTeams.length > 0 && <div><dt>Teams</dt><dd>{caseTeams.map((t, i) => <>{i > 0 && ', '}<a href={`/teams/${t.slug}`}>{t.name}</a></>)}</dd></div>}
         {d.services.length > 0 && <div><dt>What we did</dt><dd>{d.services.map((sv, i) => <>{i > 0 && ', '}<a href={`/what-we-do/${sv}`}>{serviceNames[sv]}</a></>)}</dd></div>}
         {d.tools.length > 0 && <div><dt>AI tools</dt><dd>{d.tools.join(', ')}</dd></div>}
@@ -346,6 +348,8 @@ const schema = [
   }
   /* Highly customised: what was built around this client's own work. One warm container, never a full-section fill. */
   .custom { margin-top: var(--s5); }
+  /* With the customised box above, the workflows section needs its own top space. */
+  .custom + .flows { padding-top: var(--section); }
   .cbox { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--s2) var(--s5); padding: clamp(24px, 3.2vw, 44px); border-radius: 24px; background: var(--first-light); }
   .ceb { grid-column: 1 / -1; margin: 0; font-size: 14px; font-weight: 600; color: var(--sunrise-text); }
   .c-h { margin: 0; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; text-wrap: balance; }

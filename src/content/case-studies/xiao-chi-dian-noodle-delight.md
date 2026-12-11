@@ -13,6 +13,7 @@ subtitle: "An AI staff dashboard for a hawker stall: the weekly roster, staff, l
 tools: []
 services: [implement, train, adopt]
 industry: food-beverage
+industryName: Food and beverage
 teams: [operations, hr-people]
 highlights: []
 customised:
