@@ -178,7 +178,7 @@ export const academy = {
     { name: 'AI at work', level: 'Beginner and up', tags: ['Beginner', 'Intermediate'], line: 'Writing, summarising, research and meeting notes, handled with a set of go-to prompts instead of starting from a blank page.' },
     { name: 'Automate a weekly task, no code needed', level: 'Intermediate', tags: ['Intermediate'], line: 'Pick one task that comes round every week and turn it into an AI workflow that runs itself, with a person checking the result.' },
     { name: 'Build a first AI agent', level: 'Advanced', tags: ['Advanced'], line: 'Set up an assistant that takes steps on its own, and decide which steps still need a human sign-off.' },
-    { name: 'An AI plan for the business', level: 'Leaders', tags: ['Leaders'], line: 'Where AI fits, what to automate first and how to bring the whole team along.' },
+    { name: 'The AI playbook for leaders', level: 'Leaders', tags: ['Leaders'], line: 'Where AI fits, what to automate first and how to bring the whole team along.' },
   ],
   calendar: {
     title: 'Upcoming workshops and events',
@@ -193,7 +193,7 @@ export const academy = {
     note: 'For a wider change across a company, start with',
     noteLink: { label: 'customised AI training for teams', href: '/what-we-do/train' },
     kinds: ['A place for myself at the next session', 'A private workshop for a team', 'A series for a team', 'A talk or keynote', 'A community or partner event', 'Something else'],
-    seriesOptions: ['AI 101', 'AI at work', 'Automate a weekly task, no code needed', 'Build a first AI agent', 'An AI plan for the business', 'Not sure yet'],
+    seriesOptions: ['AI 101', 'AI at work', 'Automate a weekly task, no code needed', 'Build a first AI agent', 'The AI playbook for leaders', 'Not sure yet'],
     sizes: ['Just me', 'Fewer than 15', '15 to 30', '31 to 60', 'More than 60'],
     messageLabel: 'About the request',
     messageHint: 'Who will attend, what they do and what they hope to get out of it.',
