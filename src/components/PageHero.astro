@@ -3,9 +3,10 @@
 import Supergraphic from './Supergraphic.astro';
 import { stages, type Stage } from '../data/site';
 
-interface Props { kicker: string; title: string; lead: string; secondary?: { label: string; href: string }; note?: string; stage?: Stage; noCta?: boolean }
-const { kicker, title, lead, secondary, note, stage = 'decide', noCta = false } = Astro.props;
-const cta = stages[stage];
+interface Props { kicker: string; title: string; lead: string; primary?: { label: string; href: string }; secondary?: { label: string; href: string }; note?: string; stage?: Stage; noCta?: boolean }
+const { kicker, title, lead, primary, secondary, note, stage = 'decide', noCta = false } = Astro.props;
+// primary overrides the stage CTA, for pages whose main action is not the discovery session (the Academy).
+const cta = primary ?? stages[stage];
 ---
 <section class="phero">
   <div class="wrap"><h1 class="d h1 phero-h clear"><span class="kicker">{kicker} </span>{title}</h1></div>

@@ -149,3 +149,45 @@ export const howWeWork = {
     { q: 'Is the PACT a separate project?', a: 'No. The four commitments run inside the work itself: the briefing, the build, the training and the measurement.' },
   ],
 };
+
+// Academy (YJ, 12 Dec 2026): B2C workshops and events, booked through Luma. A lead magnet for individuals that
+// also brings in people who can open doors to their firms. "Academy", not "courses": the site argues against
+// generic courses, and Academy can later hold accredited programmes. No funding or accreditation claims until real.
+export const academy = {
+  seoTitle: 'AI workshops in Singapore | Human Horizon Academy',
+  description: 'Hands-on AI workshops and events in Singapore from Human Horizon Academy. Bring a real task and work on it with AI, guided by the team that builds AI workflows.',
+  kicker: 'Human Horizon Academy',
+  title: 'Hands-on AI workshops for the people who do the work',
+  lead: 'Hands-on workshops and events in Singapore, led by the team that builds customised AI workflows for businesses. Participants bring a real task and work on it with AI.',
+  primary: { label: 'See upcoming workshops', href: '#calendar' },
+  secondary: { label: 'Training for a whole team', href: '/what-we-do/train' },
+  calendar: {
+    title: 'Upcoming workshops and events',
+    body: 'Each session lists its date, place and details. Places are booked through Luma.',
+    src: 'https://luma.com/embed/calendar/cal-IbXNP4t9nqzw0RT/events?lt=light',
+  },
+  stepsTitle: 'How a workshop runs',
+  steps: [
+    { name: 'Bring a real task', body: 'Every participant brings one piece of work they repeat, such as a weekly report, a client reply or a quotation.' },
+    { name: 'Build it with AI', body: 'Each person works on that task with AI, with a trainer on hand to help it fit how they work.' },
+    { name: 'Take it back to work', body: 'Participants go back to work with an AI workflow started on their own task and a clearer idea of how to keep improving it.' },
+  ],
+  forTitle: 'Who the workshops are for',
+  for: [
+    { title: 'Professionals', body: 'People who use AI for the odd question and want it to take on real, repeat work.' },
+    { title: 'Founders and managers', body: 'Leaders who want to try AI on their own work before deciding how far to take it in the business.' },
+    { title: 'HR and L&D teams', body: 'People choosing AI training for their company who want to see a hands-on approach first.' },
+  ],
+  team: {
+    title: 'Want this for a whole team?',
+    body: 'The same hands-on approach runs as private workshops and customised AI training for companies, built around the team’s own workflows and tools.',
+    link: { label: 'How team training works', href: '/what-we-do/train' },
+  },
+  faq: [
+    { q: 'Do participants need a technical background?', a: 'No. Workshops are in plain English and built around everyday work tasks.' },
+    { q: 'What should participants bring?', a: 'One real task from their own work. Each booking page lists anything else to bring.' },
+    { q: 'How much does a workshop cost?', a: 'Each session shows its price and what is included on its booking page.' },
+    { q: 'Can a company book a private workshop?', a: 'Yes. A team can book a private session built around its own workflows. It starts with a 30-minute discovery session.' },
+  ],
+  close: { title: 'Start with one workshop', cta: { label: 'See upcoming workshops', href: '#calendar' } },
+};
