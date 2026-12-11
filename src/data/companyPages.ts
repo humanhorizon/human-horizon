@@ -157,7 +157,7 @@ export const howWeWork = {
 // Series outcomes are what each session is designed to end with; YJ confirms them before launch.
 export const academy = {
   seoTitle: 'AI workshops in Singapore | Human Horizon Academy',
-  description: 'Hands-on AI workshops in Singapore, from first steps to building AI workflows and agents. Bring real work and leave with something that runs.',
+  description: 'Hands-on AI workshops in Singapore, from AI 101 to building AI workflows and agents. Bring real work and leave with something that runs.',
   kicker: 'Human Horizon Academy',
   title: 'Make AI work for the day job, one real task at a time',
   lead: 'Hands-on AI workshops and events in Singapore, designed for every level, from first steps to building AI workflows and agents. See what AI does on real work, and leave with something that takes work off the plate.',
@@ -175,8 +175,8 @@ export const academy = {
   levels: ['Beginner', 'Intermediate', 'Advanced', 'Leaders'],
   seriesRequest: 'Request this series',
   series: [
-    { name: 'Getting started with AI', level: 'Beginner', tags: ['Beginner'], line: 'No jargon, no pressure. A first hands-on session for anyone who has barely tried AI, or tried it and given up.' },
-    { name: 'Faster emails, documents and meetings', level: 'Beginner and up', tags: ['Beginner', 'Intermediate'], line: 'Writing, summarising, research and meeting notes, handled with a set of go-to prompts instead of starting from a blank page.' },
+    { name: 'AI 101', level: 'Beginner', tags: ['Beginner'], line: 'No jargon, no pressure. A first hands-on session for anyone who has barely tried AI, or tried it and given up.' },
+    { name: 'AI at work', level: 'Beginner and up', tags: ['Beginner', 'Intermediate'], line: 'Writing, summarising, research and meeting notes, handled with a set of go-to prompts instead of starting from a blank page.' },
     { name: 'Automate a weekly task, no code needed', level: 'Intermediate', tags: ['Intermediate'], line: 'Pick one task that comes round every week and turn it into an AI workflow that runs itself, with a person checking the result.' },
     { name: 'Build a first AI agent', level: 'Advanced', tags: ['Advanced'], line: 'Set up an assistant that takes steps on its own, and decide which steps still need a human sign-off.' },
     { name: 'An AI plan for the business', level: 'Leaders', tags: ['Leaders'], line: 'Where AI fits, what to automate first and how to bring the whole team along.' },
@@ -194,7 +194,7 @@ export const academy = {
     note: 'For a wider change across a company, start with',
     noteLink: { label: 'customised AI training for teams', href: '/what-we-do/train' },
     kinds: ['A place for myself at the next session', 'A private workshop for a team', 'A series for a team', 'A talk or keynote', 'A community or partner event', 'Something else'],
-    seriesOptions: ['Getting started with AI', 'Faster emails, documents and meetings', 'Automate a weekly task, no code needed', 'Build a first AI agent', 'An AI plan for the business', 'Not sure yet'],
+    seriesOptions: ['AI 101', 'AI at work', 'Automate a weekly task, no code needed', 'Build a first AI agent', 'An AI plan for the business', 'Not sure yet'],
     sizes: ['Just me', 'Fewer than 15', '15 to 30', '31 to 60', 'More than 60'],
     messageLabel: 'About the request',
     messageHint: 'Who will attend, what they do and what they hope to get out of it.',
@@ -206,8 +206,8 @@ export const academy = {
     linkError: 'Please keep links to two or fewer, so the request reaches us.',
   },
   faq: [
-    { q: 'Do participants need a technical background?', a: 'No. Workshops are in plain English and built around everyday work tasks. Getting started with AI is made for people starting from zero.' },
-    { q: 'Which series should someone start with?', a: 'Anyone new to AI, or who tried it and stopped, should start with Getting started with AI. People already using AI every week can join Faster emails, documents and meetings, or Automate a weekly task, no code needed.' },
+    { q: 'Do participants need a technical background?', a: 'No. Workshops are in plain English and built around everyday work tasks. AI 101 is made for people starting from zero.' },
+    { q: 'Which series should someone start with?', a: 'Anyone new to AI, or who tried it and stopped, should start with AI 101. People already using AI every week can join AI at work or Automate a weekly task, no code needed.' },
     { q: 'What should participants bring?', a: 'One real task from their own work. Each booking page lists anything else to bring.' },
     { q: 'How much does a workshop cost?', a: 'Each session shows its price and what is included on its booking page.' },
     { q: 'Can a company book a private workshop?', a: 'Yes. Use the event request form on this page, and the team will plan a session around the group’s own work.' },
