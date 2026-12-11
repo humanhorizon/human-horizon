@@ -166,7 +166,8 @@ export const academy = {
   whyTitle: 'Why our events',
   why: [
     { title: 'Start where you are', body: 'Each series meets people at their level, whether they are new to AI or ready to build with it. No technical background is needed, and every question is a good one.' },
-    { title: 'Small groups, real work', body: 'Groups are kept small, so the trainer can sit with each person and work through a real task from their own day-to-day. Instead of a course full of theory, participants leave with a result they can put to use.' },
+    { title: 'Small groups, close support', body: 'Groups are kept small, so the trainer can sit with each person and work through each step together, rather than lecture on theory from the front of the room.' },
+    { title: 'Leave with results, not notes', body: 'Participants bring a real task from their own day-to-day and work on it in the session, so they leave with a result they can put to use, not a page of notes.' },
   ],
   seriesTitle: 'Find the right starting point',
   seriesLead: 'Pick a level to see where to start.',
@@ -184,7 +185,7 @@ export const academy = {
     title: 'Upcoming workshops and events',
     body: 'Follow Human Horizon on Luma to hear about new workshops and events as they are announced.',
     follow: { label: 'Follow on Luma', href: 'https://luma.com/humanhorizon' },
-    request: { label: 'Request a workshop', href: '#request' },
+    request: { title: 'Not seeing the right series or date?', body: 'Ask for a place when a series next runs, or a private session for a team or community. The team will follow up with the next date or help plan one that fits.', label: 'Request a workshop', href: '#request' },
     src: 'https://luma.com/embed/calendar/cal-IbXNP4t9nqzw0RT/events?lt=light',
   },
   request: {

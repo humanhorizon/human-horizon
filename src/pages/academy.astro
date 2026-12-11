@@ -76,13 +76,17 @@ const schema = [
             <h2 class="d h2" id="cal-h">{page.calendar.title}</h2>
             <p class="muted">{page.calendar.body}</p>
           </div>
-          <div class="btn-row cal-btns">
-            <a class="btn btn-ink" href={page.calendar.follow.href} target="_blank" rel="noopener">{page.calendar.follow.label}</a>
-            <a class="btn btn-ghost" href={page.calendar.request.href}>{page.calendar.request.label}</a>
-          </div>
+          <a class="btn btn-ink" href={page.calendar.follow.href} target="_blank" rel="noopener">{page.calendar.follow.label}</a>
         </div>
         <div class="cal-frame">
           <iframe src={page.calendar.src} title="Human Horizon Academy events calendar" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="cal-req">
+          <div class="cal-req-text">
+            <h3 class="h3">{page.calendar.request.title}</h3>
+            <p class="muted">{page.calendar.request.body}</p>
+          </div>
+          <a class="btn btn-ghost" href={page.calendar.request.href}>{page.calendar.request.label}</a>
         </div>
       </div>
     </div>
@@ -176,8 +180,8 @@ const schema = [
   .sec-h { margin-bottom: var(--s5); }
   .sec-top { display: grid; gap: var(--s2); max-width: 720px; margin-bottom: var(--s5); }
 
-  /* Why our events: two points in the order a participant meets them, each under a rule with its number. */
-  .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); max-width: 980px; }
+  /* Why our events: three points in the order a participant meets them, each under a rule with its number. */
+  .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
   .why li { display: grid; gap: 12px; align-content: start; padding-top: var(--s3); border-top: 2px solid var(--ink); }
   .n { font-size: clamp(40px, 3.4vw, 56px); line-height: 1; color: var(--sunrise-text); }
 
@@ -195,7 +199,8 @@ const schema = [
   .s-req { justify-self: start; margin-top: 6px; font: 600 15px var(--body); color: var(--ink); text-decoration: underline; text-decoration-color: var(--sunrise); text-decoration-thickness: 2px; text-underline-offset: 5px; padding: 6px 0; }
   .s-req:hover { text-decoration-color: var(--ink); }
   .s-req:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 3px; border-radius: 4px; }
-  .cal-btns { margin: 0; }
+  .cal-req { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s3); padding-top: var(--s3); border-top: 1px solid rgba(20, 24, 51, .15); }
+  .cal-req-text { display: grid; gap: 6px; max-width: 620px; }
   .cal-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--s3); }
   .cal-text { display: grid; gap: var(--s1); max-width: 620px; }
   .cal { display: grid; gap: var(--s3); padding: clamp(24px, 3.6vw, 56px); border-radius: 28px; background: var(--first-light); }
