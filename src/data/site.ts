@@ -95,10 +95,23 @@ export const teams: Segment[] = [
   { slug: 'customer-service', name: 'Customer service', workflow: { name: 'Customer enquiries', before: 'Staff answer the same questions across WhatsApp, email and phone, and complex cases wait behind simple ones.', after: 'Customers get accurate answers promptly, and the team gives its time to the cases that need a person.', outcome: 'Every customer answered promptly' } },
 ];
 
-export const nav = [
-  { label: 'What we do', href: '/what-we-do', children: pillars.map((p) => ({ label: p.title, href: `/what-we-do/${p.slug}` })) },
-  { label: 'Industries', href: '/industries', children: industries.map((s) => ({ label: s.name, href: `/industries/${s.slug}` })) },
-  { label: 'Teams', href: '/teams', children: teams.map((s) => ({ label: s.name, href: `/teams/${s.slug}` })) },
+// Main menu (YJ, 12 Dec 2026): five items. Industries and Teams fold into What we do as grouped columns;
+// Academy (B2C workshops and events) gets its own place in the top bar.
+export type NavLink = { label: string; href: string };
+export type NavGroup = { title: string; href: string; all: string; items: NavLink[] };
+export type NavItem = NavLink & { children?: NavLink[]; groups?: NavGroup[] };
+export const nav: NavItem[] = [
+  {
+    label: 'What we do',
+    href: '/what-we-do',
+    groups: [
+      { title: 'Services', href: '/what-we-do', all: 'All services', items: pillars.map((p) => ({ label: p.title, href: `/what-we-do/${p.slug}` })) },
+      { title: 'By industry', href: '/industries', all: 'All industries', items: industries.map((s) => ({ label: s.name, href: `/industries/${s.slug}` })) },
+      { title: 'By team', href: '/teams', all: 'All teams', items: teams.map((s) => ({ label: s.name, href: `/teams/${s.slug}` })) },
+    ],
+  },
+  { label: 'Case studies', href: '/case-studies' },
+  { label: 'Academy', href: '/academy' },
   { label: 'About', href: '/about', children: [{ label: 'About us', href: '/about' }, { label: 'Training methodology', href: '/how-we-work' }] },
   { label: 'Insights', href: '/insights' },
 ];

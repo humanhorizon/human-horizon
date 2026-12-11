@@ -1,11 +1,7 @@
 ---
 import Logo from './Logo.astro';
-import { nav as baseNav, site } from '../data/site';
-import { getCaseStudies } from '../lib/caseStudies';
-// Case studies join the menu, after Teams, once at least one is published.
-const nav = (await getCaseStudies()).length
-  ? baseNav.flatMap((i) => (i.href === '/teams' ? [i, { label: 'Case studies', href: '/case-studies' }] : [i]))
-  : baseNav;
+import { nav, site } from '../data/site';
+// Five top items. What we do opens one grouped panel (services, by industry, by team); About has a short list.
 ---
 <header class="hdr">
   <div class="wrap hdr-in">
@@ -13,10 +9,23 @@ const nav = (await getCaseStudies()).length
     <nav class="desk" aria-label="Main">
       <ul>
         {nav.map((item) => (
-          <li class={item.children ? 'has-menu' : ''}>
+          <li class:list={[{ 'has-menu': item.children || item.groups, wide: item.groups }]}>
             <a href={item.href}>{item.label}</a>
+            {item.groups && (
+              <div class="menu mega">
+                {item.groups.map((g) => (
+                  <div class="grp">
+                    <a class="grp-h" href={g.href}>{g.title}</a>
+                    <ul class:list={['grp-l', { cols2: g.items.length > 7 }]}>
+                      {g.items.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
+                    </ul>
+                    <a class="grp-all" href={g.href}>{g.all}</a>
+                  </div>
+                ))}
+              </div>
+            )}
             {item.children && (
-              <ul class={`menu ${item.children.length > 6 ? 'cols' : ''}`}>
+              <ul class="menu">
                 {item.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
               </ul>
             )}
@@ -28,15 +37,20 @@ const nav = (await getCaseStudies()).length
     <details class="mob">
       <summary aria-label="Open menu"><span></span><span></span></summary>
       <nav aria-label="Main mobile">
-        {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+        {nav.map((item) => (
+          <>
+            <a href={item.href}>{item.label}</a>
+            {item.groups && item.groups.slice(1).map((g) => <a class="sub" href={g.href}>{g.title}</a>)}
+          </>
+        ))}
         <a class="btn btn-ink" href={site.cta.href}>{site.cta.label}</a>
       </nav>
     </details>
   </div>
 </header>
 <style>
-  .hdr { position: relative; z-index: 10; }
-  .hdr-in { height: 96px; display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
+  .hdr { position: relative; z-index: 50; }
+  .hdr-in { position: relative; height: 96px; display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
   .desk > ul { display: flex; gap: clamp(20px, 2.4vw, 36px); list-style: none; margin: 0; padding: 0; }
   .desk a { font-size: 16px; font-weight: 500; text-decoration: none; }
   .desk > ul > li > a { white-space: nowrap; }
@@ -44,10 +58,23 @@ const nav = (await getCaseStudies()).length
   .has-menu { position: relative; }
   .has-menu > a::after { content: ''; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); }
   .menu { position: absolute; top: 100%; left: -20px; min-width: 260px; list-style: none; margin: 0; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 16px 40px rgba(24,33,59,.08); opacity: 0; visibility: hidden; transform: translateY(8px); transition: .15s; }
-  .menu.cols { display: grid; grid-template-columns: repeat(2, minmax(240px, 1fr)); }
   .menu a { display: block; padding: 10px 12px; border-radius: 12px; font-weight: 400; font-size: 15px; }
   .menu a:hover { background: var(--morning); color: var(--ink); }
   .has-menu:hover .menu, .has-menu:focus-within .menu { opacity: 1; visibility: visible; transform: none; }
+
+  /* What we do: one panel, three labelled groups. Industries is the long list, so it takes two columns. */
+  .mega { display: grid; grid-template-columns: minmax(180px, 0.8fr) minmax(440px, 2fr) minmax(200px, 1fr); gap: 8px 24px; width: min(1060px, calc(100vw - 2 * var(--gutter))); padding: 20px; align-items: start; }
+  /* Centred under the whole menu bar rather than under its own link, so it never runs off the page. */
+  .has-menu.wide { position: static; }
+  .mega { left: 50%; transform: translate(-50%, 8px); }
+  .has-menu:hover .mega, .has-menu:focus-within .mega { transform: translate(-50%, 0); }
+  .grp { display: grid; align-content: start; gap: 4px; }
+  .grp + .grp { padding-left: 24px; border-left: 1px solid var(--line); }
+  .menu .grp-h { padding: 4px 12px 8px; font-size: 13px; font-weight: 600; color: var(--sunrise-text); }
+  .grp-l { list-style: none; margin: 0; padding: 0; display: grid; }
+  .grp-l.cols2 { grid-template-columns: 1fr 1fr; column-gap: 8px; }
+  .menu .grp-all { margin-top: 6px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
   .hdr-cta { min-height: 46px; }
   .mob { display: none; }
   @media (max-width: 1240px) {
@@ -58,6 +85,7 @@ const nav = (await getCaseStudies()).length
     .mob summary span { display: block; width: 22px; height: 2px; background: var(--ink); }
     .mob nav { position: absolute; left: 0; right: 0; top: 96px; background: #fff; border-top: 1px solid var(--line); padding: var(--s3) var(--gutter) var(--s4); display: flex; flex-direction: column; gap: var(--s2); box-shadow: 0 16px 40px rgba(24,33,59,.08); }
     .mob nav a:not(.btn) { font-size: 20px; text-decoration: none; padding: 6px 0; }
+    .mob nav a.sub { font-size: 17px; padding: 2px 0 2px 16px; color: var(--slate); }
     .mob nav .btn { margin-top: var(--s2); }
   }
 </style>
