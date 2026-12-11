@@ -64,6 +64,9 @@ const schema = [
           </li>
         ))}
       </ol>
+      <div class="series-cta">
+        <a class="btn btn-ink" href={page.primary.href}>{page.primary.label}</a>
+      </div>
     </div>
   </section>
 
@@ -189,6 +192,7 @@ const schema = [
   .filters button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: #fff; }
   .filters button:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 2px; }
   .series li[hidden] { display: none; }
+  .series-cta { margin-top: var(--s4); }
   .cal-req { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s3); padding-top: var(--s3); border-top: 1px solid rgba(20, 24, 51, .15); }
   .cal-req-text { display: grid; gap: 6px; max-width: 620px; }
   .cal-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--s3); }
