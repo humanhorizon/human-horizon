@@ -217,5 +217,5 @@ export const academy = {
     title: 'Request received, thank you',
     body: 'Thank you for the details. The team will be in touch to plan the session with you.',
   },
-  close: { title: 'Start with one workshop', cta: { label: 'See upcoming workshops', href: '#calendar' } },
+  close: { title: 'Bring the task that eats the week', cta: { label: 'See upcoming workshops', href: '#calendar' }, secondary: { label: 'Request a workshop', href: '#request' } },
 };
