@@ -172,13 +172,13 @@ export const academy = {
   seriesTitle: 'Find the right starting point',
   seriesLead: 'Pick a level to see where to start.',
   // Filter levels (YJ, 12 Dec 2026). A series can sit in more than one level.
-  levels: ['Beginner', 'Intermediate', 'Advanced', 'Leaders'],
+  levels: ['Beginner', 'Intermediate', 'Advanced', 'Leaders and managers'],
   series: [
     { name: 'AI 101', level: 'Beginner', tags: ['Beginner'], line: 'No jargon, no pressure. A first hands-on session for anyone who has barely tried AI, or tried it and given up.' },
     { name: 'AI at work', level: 'Beginner and up', tags: ['Beginner', 'Intermediate'], line: 'Writing, summarising, research and meeting notes, handled with a set of go-to prompts instead of starting from a blank page.' },
     { name: 'Automate a weekly task, no code needed', level: 'Intermediate', tags: ['Intermediate'], line: 'Pick one task that comes round every week and turn it into an AI workflow that runs itself, with a person checking the result.' },
     { name: 'Build a first AI agent', level: 'Advanced', tags: ['Advanced'], line: 'Set up an assistant that takes steps on its own, and decide which steps still need a human sign-off.' },
-    { name: 'The AI playbook for leaders', level: 'Leaders', tags: ['Leaders'], line: 'Where AI fits, what to automate first and how to bring the whole team along.' },
+    { name: 'The AI playbook for leaders', level: 'Leaders and managers', tags: ['Leaders and managers'], line: 'For founders, management teams and people managers: where AI fits, what to automate first and how to bring the whole team along.' },
   ],
   calendar: {
     title: 'Upcoming workshops and events',
