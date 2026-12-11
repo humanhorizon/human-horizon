@@ -170,16 +170,20 @@ export const academy = {
     { title: 'Leave with results, not notes', body: 'Participants bring a task from their own week and work on it in the session, so they go back to work with a result they can use.' },
   ],
   seriesTitle: 'Find the right starting point',
-  seriesLead: 'Each series stands on its own. Start at the beginning, or join where it fits.',
+  seriesLead: 'Each series stands on its own. Pick a level to see where to start.',
+  // Filter levels (YJ, 12 Dec 2026). A series can sit in more than one level.
+  levels: ['Beginner', 'Intermediate', 'Advanced', 'Leaders'],
   series: [
-    { name: 'AI 101 for beginners', level: 'Beginner', line: 'A calm, practical first step for anyone who has barely used AI, or tried it and given up.', endsWith: 'An AI assistant set up and used on one real task, with the basics to keep going.' },
-    { name: 'AI at work', level: 'Beginner to intermediate', line: 'Everyday AI for emails, documents, meetings and research, the tasks that fill a working week.', endsWith: 'A personal set of go-to prompts for the tasks each person repeats every week.' },
-    { name: 'Build a first AI workflow', level: 'Intermediate', line: 'Turn one repeat task into an AI workflow that runs with a person checking, with no coding.', endsWith: 'One working AI workflow, built around a task from the participant’s own work.' },
-    { name: 'AI agents in practice', level: 'Advanced', line: 'See how AI agents take steps on their own, and where a person should stay in charge.', endsWith: 'A simple AI agent for one task, with a person checking the steps that matter.' },
-    { name: 'AI for founders and leaders', level: 'Leaders', line: 'Where AI fits in the business, what to automate first and how to bring the team along.', endsWith: 'A one-page plan for where AI could help the business first.' },
+    { name: 'AI 101 for beginners', level: 'Beginner', tags: ['Beginner'], line: 'A calm, practical first step for anyone who has barely used AI, or tried it and given up.' },
+    { name: 'AI at work', level: 'Beginner to intermediate', tags: ['Beginner', 'Intermediate'], line: 'Everyday AI for emails, documents, meetings and research, the tasks that fill a working week.' },
+    { name: 'Build a first AI workflow', level: 'Intermediate', tags: ['Intermediate'], line: 'Turn one repeat task into an AI workflow that runs with a person checking, with no coding.' },
+    { name: 'AI agents in practice', level: 'Advanced', tags: ['Advanced'], line: 'See how AI agents take steps on their own, and where a person should stay in charge.' },
+    { name: 'AI for founders and leaders', level: 'Leaders', tags: ['Leaders'], line: 'Where AI fits in the business, what to automate first and how to bring the team along.' },
   ],
   calendar: {
     title: 'Upcoming workshops and events',
+    body: 'Follow Human Horizon on Luma to hear about new workshops and events as they are announced.',
+    follow: { label: 'Follow on Luma', href: 'https://luma.com/humanhorizon' },
     src: 'https://luma.com/embed/calendar/cal-IbXNP4t9nqzw0RT/events?lt=light',
   },
   request: {
