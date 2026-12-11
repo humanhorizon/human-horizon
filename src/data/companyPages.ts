@@ -173,7 +173,6 @@ export const academy = {
   seriesLead: 'Pick a level to see where to start.',
   // Filter levels (YJ, 12 Dec 2026). A series can sit in more than one level.
   levels: ['Beginner', 'Intermediate', 'Advanced', 'Leaders'],
-  seriesRequest: 'Request this series',
   series: [
     { name: 'AI 101', level: 'Beginner', tags: ['Beginner'], line: 'No jargon, no pressure. A first hands-on session for anyone who has barely tried AI, or tried it and given up.' },
     { name: 'AI at work', level: 'Beginner and up', tags: ['Beginner', 'Intermediate'], line: 'Writing, summarising, research and meeting notes, handled with a set of go-to prompts instead of starting from a blank page.' },
