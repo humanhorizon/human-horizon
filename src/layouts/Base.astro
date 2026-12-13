@@ -57,6 +57,11 @@ const org = {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={`${site.url}/og.png`} />
     <script type="application/ld+json" set:html={JSON.stringify([org, ...schema])} />
+    <!-- Google Ads tag (AW-18613000894), here only so every page gets exactly one. Uses the dataLayer and gtag() set up at the top of the head. -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=AW-18613000894"></script>
+    <script is:inline>
+      gtag('config', 'AW-18613000894');
+    </script>
   </head>
   <body>
     <Header />
