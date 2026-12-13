@@ -92,7 +92,7 @@ export const privacy = {
   seoTitle: 'Privacy notice | Human Horizon',
   description: 'How Human Horizon collects and uses personal data, in line with Singapore’s Personal Data Protection Act.',
   title: 'Privacy notice',
-  updated: '15 November 2026',
+  updated: '13 December 2026',
   sections: privacySections,
 };
 
