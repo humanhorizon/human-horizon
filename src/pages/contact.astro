@@ -53,23 +53,18 @@ const schema = [
           </div>
           <div class="row2">
             <label class="fld"><span>Company</span><input name="company" required autocomplete="organization" maxlength="160" /></label>
-            <label class="fld"><span>Team size</span>
-              <select name="team-size" required><option value="" disabled selected>Choose one</option>{f.sizes.map((x) => <option>{x}</option>)}</select>
+            <label class="fld"><span>Company size</span>
+              <select name="company-size" required><option value="" disabled selected>Choose one</option>{f.sizes.map((x) => <option>{x}</option>)}</select>
             </label>
           </div>
-          <div class="row2">
-            <label class="fld"><span>Job title</span>
-              <select name="role" required><option value="" disabled selected>Choose one</option>{f.roles.map((x) => <option>{x}</option>)}</select>
-            </label>
-            <label class="fld"><span>Department</span>
-              <select name="department" required><option value="" disabled selected>Choose one</option>{f.departments.map((x) => <option>{x}</option>)}</select>
-            </label>
-          </div>
+          <fieldset class="fld svc">
+            <legend>{f.servicesLabel}</legend>
+            <div class="checks">
+              {f.services.map((x) => <label class="check"><input type="checkbox" name="services" value={x} /> {x}</label>)}
+            </div>
+          </fieldset>
           <label class="fld"><span>{f.messageLabel}</span>
-            <textarea name="message" required minlength="20" maxlength="3000" rows="5" placeholder={f.messageHint}></textarea>
-          </label>
-          <label class="fld"><span>{f.availLabel} <em class="opt-tag">{f.optional}</em></span>
-            <input name="availability" maxlength="300" placeholder={f.availHint} />
+            <textarea name="message" required maxlength="3000" rows="3" placeholder={f.messageHint}></textarea>
           </label>
           <p class="err" role="alert" hidden data-err>{f.linkError}</p>
           <div class="send">
@@ -99,7 +94,12 @@ const schema = [
     form.addEventListener('submit', (e) => {
       const msg = (form.elements.namedItem('message') as HTMLTextAreaElement).value;
       const links = (msg.match(/https?:\/\/|www\./gi) || []).length;
-      if (links > 2) { e.preventDefault(); if (err) err.hidden = false; }
+      if (links > 2) { e.preventDefault(); if (err) err.hidden = false; return; }
+      // Carry name and email to the thank-you page so the booking calendar is filled in. Kept in this tab only.
+      try {
+        const v = (n: string) => (form.elements.namedItem(n) as HTMLInputElement).value.trim();
+        sessionStorage.setItem('hh-contact', JSON.stringify({ name: v('name'), email: v('email') }));
+      } catch {}
     });
   }
 </script>
@@ -119,6 +119,11 @@ const schema = [
   .fld { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
   .fld input, .fld select, .fld textarea { font: 400 16px/1.4 var(--text); color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 12px; width: 100%; }
   .fld textarea { resize: vertical; min-height: 120px; }
+  .svc { border: 0; padding: 0; margin: 0; }
+  .svc legend { padding: 0; margin-bottom: 6px; }
+  .checks { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .check { display: inline-flex; align-items: center; gap: 8px; font-weight: 400; font-size: 15px; cursor: pointer; }
+  .check input { width: 18px; height: 18px; accent-color: var(--ink); }
   .fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--first-light); }
   .opt-tag { font-style: normal; font-weight: 400; color: var(--slate); }
   .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

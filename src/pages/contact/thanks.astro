@@ -1,5 +1,6 @@
 ---
 // Where the contact form lands after a successful send (Netlify Forms posts here). Not indexed.
+// Shows the Cal.com booking calendar so the person can book the discovery session straight away.
 import Base from '../../layouts/Base.astro';
 import { contact } from '../../data/companyPages';
 const t = contact.thanks;
@@ -7,13 +8,32 @@ const t = contact.thanks;
 <Base title={t.seoTitle} description={t.description} noindex>
   <section class="section">
     <div class="wrap thanks">
-      <h1 class="d h2">{t.title}</h1>
-      <p class="lead muted">{t.body}</p>
-      <a class="lnk" href="/">Back to the homepage</a>
+      <div class="head">
+        <h1 class="d h2">{t.title}</h1>
+        <p class="muted">{t.bookBody}</p>
+      </div>
+      <div id="hh-cal" class="cal"></div>
+      <noscript><p><a class="lnk" href="https://cal.com/human-horizon/30min">Open the booking calendar</a></p></noscript>
     </div>
   </section>
 </Base>
 
+<!-- Cal.com inline embed (cal.com/human-horizon/30min). is:inline keeps Astro from bundling it. -->
+<script is:inline>
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", "hh30", { origin: "https://app.cal.com" });
+  var hhPre = {};
+  try { hhPre = JSON.parse(sessionStorage.getItem("hh-contact") || "{}"); } catch (e) {}
+  Cal.ns.hh30("inline", {
+    elementOrSelector: "#hh-cal",
+    calLink: "human-horizon/30min",
+    config: { layout: "month_view", theme: "light", name: hhPre.name || "", email: hhPre.email || "" },
+  });
+  Cal.ns.hh30("ui", { hideEventTypeDetails: false, layout: "month_view" });
+</script>
+
 <style>
-  .thanks { display: grid; gap: var(--s3); max-width: 760px; padding-top: var(--s5); padding-bottom: var(--s5); }
+  .thanks { display: grid; gap: var(--s3); max-width: 1000px; padding-top: var(--s5); padding-bottom: var(--s5); }
+  .head { display: grid; gap: var(--s1); }
+  .cal { width: 100%; min-height: 560px; overflow: auto; background: #fff; border-radius: 16px; }
 </style>
