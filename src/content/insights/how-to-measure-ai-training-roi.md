@@ -70,7 +70,7 @@ If you lead HR, learning and development or operations, bring three things back 
 - One before-and-after figure on a named task.
 - What you would change next time.
 
-Better still, ask any provider before you buy: what will you measure, and when? The answer shows whether they plan to look past the classroom door. If you are still deciding whether to start with a workshop or a custom workflow, see [AI workshop or custom workflow: which comes first?](/insights/build-or-train-ai)
+Better still, ask any provider before you buy: what will you measure, and when? The answer shows whether they plan to look past the classroom door. If you are still deciding whether to start with a workshop or a custom workflow, see [Build AI workflows or train your team first?](/insights/build-or-train-ai)
 
 ## Where to start
 
