@@ -16,6 +16,20 @@ const t = contact.thanks;
       <noscript><p><a class="lnk" href="https://cal.com/human-horizon/30min">Open the booking calendar</a></p></noscript>
     </div>
   </section>
+  <!-- Google Ads conversion: "Submit lead form". Once per message sent, so a refresh is not counted again (contact.astro clears the marker on submit). -->
+  <script is:inline>
+    (function () {
+      try {
+        if (sessionStorage.getItem('hh-lead-sent')) return;
+        sessionStorage.setItem('hh-lead-sent', '1');
+      } catch (e) {}
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18613000894/oilACNPLq8wdEL61r6tF',
+        'value': 1.0,
+        'currency': 'SGD'
+      });
+    })();
+  </script>
 </Base>
 
 <!-- Cal.com inline embed (cal.com/human-horizon/30min). is:inline keeps Astro from bundling it. -->

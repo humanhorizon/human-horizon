@@ -84,6 +84,10 @@ const schema = [
       </ol>
     </div>
   </section>
+  <!-- Google Ads conversion: "Contact Page". Uses the gtag() and Ads tag set up in Base.astro. -->
+  <script is:inline>
+    gtag('event', 'conversion', {'send_to': 'AW-18613000894/N41XCNbLq8wdEL61r6tF'});
+  </script>
 </Base>
 
 <script>
@@ -98,6 +102,7 @@ const schema = [
       // Carry name and email to the thank-you page so the booking calendar is filled in. Kept in this tab only.
       try {
         const v = (n: string) => (form.elements.namedItem(n) as HTMLInputElement).value.trim();
+        sessionStorage.removeItem('hh-lead-sent'); // a new message counts as a new lead on the thank-you page
         sessionStorage.setItem('hh-contact', JSON.stringify({ name: v('name'), email: v('email') }));
       } catch {}
     });
