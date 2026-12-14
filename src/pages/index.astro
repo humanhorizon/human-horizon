@@ -36,7 +36,7 @@ const faqSchema = {
         <span class="kicker">{hero.kicker} </span>
         <span class="sr-only">{hero.title}</span>
         <span class="hl" aria-hidden="true">
-          <span class="hl1">{hero.lead} <span class="nw"><span class="rot" data-rot>{hero.verbs.map((v, i) => <span class:list={['rw', { 'is-on': i === 0 }]}>{v}</span>)}</span> {hero.tail}</span></span>
+          <span class="hl1">{hero.lead} <span class="nw"><span class="rot" data-rot>{hero.verbs.map((v, i) => <span class:list={['rw', { 'is-on': i === 0 }]}>{v}</span>)}</span>{hero.tail}</span></span>
           <span class="hl2">{hero.answer}</span>
         </span>
       </h1>
