@@ -3,17 +3,17 @@ title: The AI skills Singapore employers want
 seoTitle: "The AI skills Singapore employers want: 5 to build"
 description: "The AI skills Singapore employers want, read from IMDA, MOM and SSG data: five skills to build and a simple way to list your own. Start with your tasks."
 date: 2026-11-06
-updated: 2026-11-12
+updated: 2026-12-14
 keyword: AI skills Singapore employers want
 type: blog
 category: AI training
 tags: [Skills]
-audience: [Employees]
+audience: [Employees, Job seekers and graduates]
 notionPage: https://app.notion.com/p/437d0a6f047e83eb873f01a144a7dba1
-publishedVersion: "2026-11-11T15:43:05.271Z"
+publishedVersion: "2026-12-13T16:31:30.546Z"
 ---
 
-The AI skills Singapore employers want come down to five: applying AI to a specific task in your own field, checking what it produces, handling data responsibly, reworking how a task is done, and the core skills of problem-solving and communication. There is no official list; these five are our reading of the published data.
+The AI skills Singapore employers want come down to five: applying AI to a specific task in your own field, checking what it produces, handling data responsibly, reworking how a task is done, and the core skills of problem-solving and communication. There is no official list; these five are Human Horizon's reading of the published data. Building them is how you hand off the tasks that eat your week, and show an employer you can.
 
 ## What is the gap employers describe?
 
@@ -33,11 +33,11 @@ About half of AI-using workers said they frequently fact-check AI outputs ([IMDA
 
 ### 3. Using data responsibly
 
-Singapore's Personal Data Protection Commission published [advisory guidelines on the use of personal data in generative AI](https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-generative-ai) on 20 July 2026. Jobstreet's AI Gauge, as reported by [FutureCIO](https://futurecio.tech/demand-for-ai-skills-in-singapore-more-than-triples/) on 27 October 2026, also found rising demand for AI ethics and governance skills in job ads. These sources show rising attention to data and AI governance; we treat this as a skill in its own right. Knowing what client data may go into which tool is part of it.
+Singapore's Personal Data Protection Commission published [advisory guidelines on the use of personal data in generative AI](https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-generative-ai) on 20 July 2026. Jobstreet's AI Gauge, as reported by [FutureCIO](https://futurecio.tech/demand-for-ai-skills-in-singapore-more-than-triples/) on 27 October 2026, also found rising demand for AI ethics and governance skills in job ads. These sources show rising attention to data and AI governance; Human Horizon treats this as a skill in its own right. Knowing what client data may go into which tool is part of it.
 
 ### 4. Redesigning how a task is done
 
-The Ministry of Manpower's report on AI adoption among firms, published on 30 April 2026, found 18.9% of firms redesigning roles and 13.9% creating new AI-related jobs, and headed its key finding "AI is augmenting but not replacing labour" ([MOM, 30 April 2026](https://mom.gov.sg/newsroom/press-releases/2026/0430-adoption-of-ai-among-firms)). MOM does not name this a skill; it is our inference that someone must rework the task with AI in the middle.
+The Ministry of Manpower's report on AI adoption among firms, published on 30 April 2026, found 18.9% of firms redesigning roles and 13.9% creating new AI-related jobs, and headed its key finding "AI is augmenting but not replacing labour" ([MOM, 30 April 2026](https://mom.gov.sg/newsroom/press-releases/2026/0430-adoption-of-ai-among-firms)). MOM does not name this a skill; Human Horizon infers that someone must rework the task with AI in the middle.
 
 ### 5. The core skills that stay the same
 
@@ -45,22 +45,22 @@ Singapore's skills agency (SSG) said on 27 January 2026 that employers continue 
 
 ## Is this the same as AI skills in tech job ads?
 
-No, and the difference matters if you are not in a technical role. [IMDA reports](https://www.imda.gov.sg/assets/8e4d9951-bc53-4612-80ba-77ee4feaa6da) that the share of tech job postings requiring at least one AI skill rose from 14.0% in 2024 to 16.7% in 2025. Those are specialised skills such as machine learning and natural language processing. The report defines them as skills for the development, deployment and management of AI systems, not for using AI in an operations, HR or sales role. For most people, skills one to five above are the ones to build.
+No, and the difference matters if you are not in a technical role. [IMDA reports](https://www.imda.gov.sg/assets/8e4d9951-bc53-4612-80ba-77ee4feaa6da) that the share of tech job postings requiring at least one AI skill rose from 14.0% in 2024 to 16.7% in 2025. Those are specialised skills such as machine learning and natural language processing. The report defines them as skills for the development, deployment and management of AI systems. Using AI in an operations, HR or sales role calls for a different set. For most people, skills one to five above are the ones to build.
 
 ## A worked example
 
-This is an illustration, not a client story. A recruitment coordinator is asked to use AI for candidate outreach. A general course would teach prompts, which is the general-task level.
+This example is illustrative. A recruitment coordinator is asked to use AI for candidate outreach. A general course would teach prompts, which is the general-task level.
 
 A useful skills list for that role is narrower. Draft outreach from a brief in a few minutes. Check the facts about each candidate before sending. Know which candidate details may not go into a public tool. Suggest one change to how the team handles outreach. Each line is something a manager can observe, so progress can be checked against it.
 
 ## How do you build your own AI skills list?
 
-Start with your tasks, not a skills catalogue. List the five tasks you repeat most. Next to each, mark whether you use AI for it, use it with checks, or have rebuilt the task around it. The gaps are what to learn next. You can share this list with your manager as it stands.
+Start with your tasks before any skills catalogue. List the five tasks you repeat most. Next to each, mark whether you use AI for it, use it with checks, or have rebuilt the task around it. The gaps are what to learn next. You can share this list with your manager as it stands.
 
 ## Where to start
 
-Pick one task and write down what good looks like when AI is applied to that task in your own field. If a course has not changed how you work, [why AI courses fade](/insights/why-ai-courses-fade) explains why and what helps. If you are still comparing courses, our guide to [choosing an AI course in Singapore](/ai-course-singapore) sets them out side by side.
+Pick one task and write down what good looks like when AI is applied to that task in your own field. If a course has not changed how you work, [why AI courses fade](/insights/why-ai-courses-fade) explains why and what helps. If you are still comparing courses, Human Horizon's guide to [choosing an AI course in Singapore](/ai-course-singapore) sets them out side by side.
 
-## What to do next
+## Where Human Horizon fits
 
-A skills list only helps if you can tell whether it is growing, and [how to measure whether AI training worked](/insights/how-to-measure-ai-training-roi) shows how a team checks that. You are not the one who buys training, but Human Horizon runs hands-on training on your team's real tasks. If your manager wants to talk it through, they can [book a 30-minute discovery session](/contact#form).
+The quickest way to build these five skills is practice on your own tasks, with someone to check your work. Human Horizon runs hands-on AI workshops for teams and for individuals, and builds custom AI workflows around work a team already does. Job seekers, graduates and professionals moving into a new role can join Human Horizon's open workshops for individuals. If you lead a team, [how to measure whether AI training worked](/insights/how-to-measure-ai-training-roi) shows how to check that a skills list is growing. [Anri Gifts](/case-studies/anri-gifts) shows skill 4 in practice: with AI workflows built around the work, the same two people list a new product in 8 minutes and have half the sales day back.

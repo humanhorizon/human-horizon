@@ -1,270 +1,310 @@
 {
   "/about": {
-    "hash": "4698496245c9e7ff",
-    "lastUpdated": "2026-11-14"
+    "hash": "dc341e2c5bfcf8f2",
+    "lastUpdated": "2026-12-14"
+  },
+  "/academy": {
+    "hash": "045d06a8a4825fcc",
+    "lastUpdated": "2026-12-14"
+  },
+  "/academy/thanks": {
+    "hash": "9ea21b0b8bdac3af",
+    "lastUpdated": "2026-12-14"
   },
   "/ai-course-singapore": {
-    "hash": "40eec0911cee4bde",
-    "lastUpdated": "2026-11-14"
+    "hash": "57ce60dce060612f",
+    "lastUpdated": "2026-12-14"
   },
   "/case-studies/anri-gifts": {
-    "hash": "5e75555a0c6fa135",
-    "lastUpdated": "2026-11-14"
+    "hash": "2f06684ea043d46c",
+    "lastUpdated": "2026-12-14"
   },
   "/case-studies": {
-    "hash": "58f8fba0f68508ee",
-    "lastUpdated": "2026-11-14"
+    "hash": "2975782a2d719a51",
+    "lastUpdated": "2026-12-14"
+  },
+  "/case-studies/thrive-property-advisory": {
+    "hash": "bff4ac7af229fb0d",
+    "lastUpdated": "2026-12-14"
+  },
+  "/case-studies/xiao-chi-dian-noodle-delight": {
+    "hash": "e1d5292475ca61b2",
+    "lastUpdated": "2026-12-14"
   },
   "/contact": {
-    "hash": "00647619a9313d31",
-    "lastUpdated": "2026-11-14"
+    "hash": "626659f50c9712e7",
+    "lastUpdated": "2026-12-14"
   },
   "/contact/thanks": {
-    "hash": "42f53320a53ca3c8",
-    "lastUpdated": "2026-11-14"
+    "hash": "68aa401191c3b2c0",
+    "lastUpdated": "2026-12-14"
+  },
+  "/how-we-work": {
+    "hash": "7d9e1d064345e5aa",
+    "lastUpdated": "2026-12-14"
   },
   "/": {
-    "hash": "03d32de73b64a679",
-    "lastUpdated": "2026-11-14"
+    "hash": "a10d5806d8d2368b",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/accounting-corporate-secretarial": {
-    "hash": "3413e50a4ca21ff4",
-    "lastUpdated": "2026-11-14"
+    "hash": "d66ce280e77cfe44",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/cleaning-facilities": {
-    "hash": "80d6f1544cef79c5",
-    "lastUpdated": "2026-11-14"
+    "hash": "b6f27a9e2744becf",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/education": {
-    "hash": "92f6f5f743eabc15",
-    "lastUpdated": "2026-11-14"
+    "hash": "0345e0f05bd04448",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/engineering-me": {
-    "hash": "9f7a9dbfdfd3e84a",
-    "lastUpdated": "2026-11-14"
+    "hash": "5864f114bef089cb",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/healthcare": {
-    "hash": "45c6e939e5c1402f",
-    "lastUpdated": "2026-11-14"
+    "hash": "1c7f3ab361cce06e",
+    "lastUpdated": "2026-12-14"
   },
   "/industries": {
-    "hash": "8efee6ff6871997d",
-    "lastUpdated": "2026-11-14"
+    "hash": "85ac4eeecc2965a9",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/interior-design": {
-    "hash": "82fbfbb2937939c1",
-    "lastUpdated": "2026-11-14"
+    "hash": "443875b77365506f",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/it-services": {
-    "hash": "abaea83e49846b87",
-    "lastUpdated": "2026-11-14"
+    "hash": "c31266af90143f0e",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/law-firms": {
-    "hash": "27588f141326b9fa",
-    "lastUpdated": "2026-11-14"
+    "hash": "05590c74a0eed2d0",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/logistics-freight": {
-    "hash": "9149c3855b0c2d4a",
-    "lastUpdated": "2026-11-14"
+    "hash": "1b045daa3225f5af",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/marketing-agencies": {
-    "hash": "e3323838910751eb",
-    "lastUpdated": "2026-11-14"
+    "hash": "dcd2b85d54dc4c1c",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/property-agencies": {
-    "hash": "fc0ed3777796949d",
-    "lastUpdated": "2026-11-14"
+    "hash": "39962149d84985ac",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/recruitment": {
-    "hash": "c076b3e02f177dd6",
-    "lastUpdated": "2026-11-14"
+    "hash": "bde9c2757fa876df",
+    "lastUpdated": "2026-12-14"
   },
   "/industries/trading-distribution": {
-    "hash": "8202a603af985cf8",
-    "lastUpdated": "2026-11-14"
+    "hash": "89a2c5b52bb864b3",
+    "lastUpdated": "2026-12-14"
   },
-  "/insights/ai-course-vs-ai-implementation-partner": {
-    "hash": "1ea8c088b4675c17",
-    "lastUpdated": "2026-11-12"
+  "/insights/ai-automation-examples": {
+    "hash": "d6af1c2a0e7d261c",
+    "lastUpdated": "2026-12-14"
+  },
+  "/insights/ai-certification-singapore": {
+    "hash": "53bf8de985a6995b",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/ai-skills-singapore-employers-want": {
-    "hash": "851e48ae714ff12a",
-    "lastUpdated": "2026-11-12"
+    "hash": "1de0a17dfff0a26a",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/blog": {
-    "hash": "a5b1f7f91a529829",
-    "lastUpdated": "2026-11-14"
+    "hash": "5fac7b63c027ca0e",
+    "lastUpdated": "2026-12-14"
+  },
+  "/insights/build-or-train-ai": {
+    "hash": "c18702192a8c4f65",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-acceptable-use-policy": {
-    "hash": "bde730ba5f5eea11",
-    "lastUpdated": "2026-11-12"
+    "hash": "270fbf93b99fb3a0",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-adoption": {
-    "hash": "29d220144ebd3b55",
-    "lastUpdated": "2026-11-11"
+    "hash": "0f465a590e8591ff",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-agent": {
-    "hash": "51dccda2ba50212f",
-    "lastUpdated": "2026-11-11"
+    "hash": "ed0594c9ebcf51ae",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-assistant": {
-    "hash": "23e385aaa2bc3be8",
-    "lastUpdated": "2026-11-11"
+    "hash": "2a7395d2fcad746b",
+    "lastUpdated": "2026-12-14"
+  },
+  "/insights/glossary/ai-chatbot": {
+    "hash": "fd1cc78d6e43d7c6",
+    "lastUpdated": "2026-11-26"
   },
   "/insights/glossary/ai-governance": {
-    "hash": "d566f342fb3074a4",
-    "lastUpdated": "2026-11-12"
+    "hash": "12fafabfb9a2a3f9",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-literacy": {
-    "hash": "97dc6edc93b05956",
-    "lastUpdated": "2026-11-12"
+    "hash": "faf48e9ffb15302c",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-pilot": {
-    "hash": "866a280c05973c1f",
-    "lastUpdated": "2026-11-12"
+    "hash": "383c80c38feef068",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/ai-training-roi": {
-    "hash": "2562ac7220a1ec6c",
-    "lastUpdated": "2026-11-12"
+    "hash": "2080983e21fee77c",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/artificial-intelligence-ai": {
-    "hash": "e9a11ee8840e133b",
-    "lastUpdated": "2026-11-12"
+    "hash": "c422806201760cdb",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/automation": {
-    "hash": "1eac949cce450f6b",
-    "lastUpdated": "2026-11-12"
+    "hash": "df5c3c5faaecd99c",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/business-process-automation": {
-    "hash": "10f537c3998ffaac",
-    "lastUpdated": "2026-11-12"
+    "hash": "1b4e84ffbd45e7f9",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/change-management": {
-    "hash": "43f7d2446d7088b8",
-    "lastUpdated": "2026-11-11"
+    "hash": "7bd062b6c198066e",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/context-window": {
-    "hash": "357a8db22d86ac03",
-    "lastUpdated": "2026-11-12"
+    "hash": "e83b992aa6a2a565",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/generative-ai": {
-    "hash": "89378144b72fdcb9",
-    "lastUpdated": "2026-11-11"
+    "hash": "4940f0dc02fb3049",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/hallucination": {
-    "hash": "dc3ab55326d9c6d9",
-    "lastUpdated": "2026-11-11"
+    "hash": "1938d40db87db136",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/human-in-the-loop": {
-    "hash": "0d485a8ac27beb0f",
-    "lastUpdated": "2026-11-11"
+    "hash": "fc2bb21bb29fea46",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary": {
-    "hash": "0fedcc44a9de0ee0",
-    "lastUpdated": "2026-11-14"
+    "hash": "2e0c853b8d7647e1",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/large-language-model-llm": {
-    "hash": "bb4be111f1ec5a48",
-    "lastUpdated": "2026-11-11"
+    "hash": "b8f6a1743412194f",
+    "lastUpdated": "2026-12-14"
+  },
+  "/insights/glossary/machine-learning": {
+    "hash": "ad24dbc67decc2b0",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/personal-data-under-the-pdpa": {
-    "hash": "d9aa555e2cdcd662",
-    "lastUpdated": "2026-11-12"
+    "hash": "43cca810d5d31ec1",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/prompt": {
-    "hash": "9e19f672dcafafae",
-    "lastUpdated": "2026-11-12"
+    "hash": "b3820b120224d1d8",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/retrieval-augmented-generation-rag": {
-    "hash": "f353fb405d865ccd",
-    "lastUpdated": "2026-11-11"
+    "hash": "2b72e80683377a43",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/shadow-ai": {
-    "hash": "f1312988fb4678eb",
-    "lastUpdated": "2026-11-11"
+    "hash": "9e25914cd121307a",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/upskilling": {
-    "hash": "41aad2605c57ed44",
-    "lastUpdated": "2026-11-11"
+    "hash": "b0482404c569ebd5",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/glossary/workflow-automation": {
-    "hash": "d04015ac36b836fd",
-    "lastUpdated": "2026-11-11"
+    "hash": "4d1ed43973088a78",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/guides": {
-    "hash": "59405a944870f9f4",
-    "lastUpdated": "2026-11-14"
+    "hash": "09e50583b8fcc623",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/how-does-ai-work": {
-    "hash": "1b4a1a18f865664c",
-    "lastUpdated": "2026-11-13"
+    "hash": "6a68ba22779227e6",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/how-to-learn-ai-for-work": {
-    "hash": "45bc6912db18363b",
-    "lastUpdated": "2026-11-12"
+    "hash": "32a2074b44b91c7a",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/how-to-measure-ai-training-roi": {
-    "hash": "4973efa3c845e520",
-    "lastUpdated": "2026-11-12"
+    "hash": "4a22e7c022f5684a",
+    "lastUpdated": "2026-12-14"
+  },
+  "/insights/how-to-use-ai-at-work": {
+    "hash": "3f0260abaa113d02",
+    "lastUpdated": "2026-12-14"
   },
   "/insights": {
-    "hash": "c93a4adc26046ec1",
-    "lastUpdated": "2026-11-14"
+    "hash": "f764f52cebf4497a",
+    "lastUpdated": "2026-12-14"
   },
   "/insights/why-ai-courses-fade": {
-    "hash": "bc006da0f57dac88",
-    "lastUpdated": "2026-11-12"
+    "hash": "d484df2d70b3823a",
+    "lastUpdated": "2026-12-14"
   },
   "/privacy": {
-    "hash": "c44ad35fd04e52e4",
-    "lastUpdated": "2026-11-14"
+    "hash": "b0b9ccea953fc77b",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/customer-service": {
-    "hash": "0c87d3997bab7ab9",
-    "lastUpdated": "2026-11-14"
+    "hash": "6ba16001d22747aa",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/finance-admin": {
-    "hash": "84e097ede72f0ce1",
-    "lastUpdated": "2026-11-14"
+    "hash": "499bb45b0cdd0be1",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/hr-people": {
-    "hash": "ce124c2990e449ea",
-    "lastUpdated": "2026-11-14"
+    "hash": "33d375f3314823c0",
+    "lastUpdated": "2026-12-14"
   },
   "/teams": {
-    "hash": "87c696de28f94e9f",
-    "lastUpdated": "2026-11-14"
+    "hash": "f4c39a0478830629",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/marketing": {
-    "hash": "6c1b77bf522ae705",
-    "lastUpdated": "2026-11-14"
+    "hash": "c8b7d52dfe69fea6",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/operations": {
-    "hash": "8f21fa2f26b5008d",
-    "lastUpdated": "2026-11-14"
+    "hash": "9c0eb3f02eb0ccc4",
+    "lastUpdated": "2026-12-14"
   },
   "/teams/sales": {
-    "hash": "93327ce197ba998f",
-    "lastUpdated": "2026-11-14"
+    "hash": "e47dfb28080d7b6d",
+    "lastUpdated": "2026-12-14"
   },
   "/terms": {
-    "hash": "be5b756d253a8769",
-    "lastUpdated": "2026-11-14"
+    "hash": "a1b8270e1b77fb3f",
+    "lastUpdated": "2026-12-14"
   },
   "/what-we-do/adopt": {
-    "hash": "8a1e8422f084c736",
-    "lastUpdated": "2026-11-14"
+    "hash": "88ddadb5097e0016",
+    "lastUpdated": "2026-12-14"
   },
   "/what-we-do/implement": {
-    "hash": "127ae673b4a8e90f",
-    "lastUpdated": "2026-11-14"
+    "hash": "4f1c5f18964b8d1c",
+    "lastUpdated": "2026-12-14"
   },
   "/what-we-do": {
-    "hash": "4587e2f1d91eec63",
-    "lastUpdated": "2026-11-14"
+    "hash": "744850dcd78de2e4",
+    "lastUpdated": "2026-12-14"
   },
   "/what-we-do/train": {
-    "hash": "fba681e08074b902",
-    "lastUpdated": "2026-11-14"
+    "hash": "295821ef8809d929",
+    "lastUpdated": "2026-12-14"
   }
 }

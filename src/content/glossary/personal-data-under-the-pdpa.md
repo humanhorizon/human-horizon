@@ -4,14 +4,15 @@ seoTitle: "What is personal data under the PDPA? | Human Horizon"
 description: "Personal data under the PDPA explained in plain English: what counts, what is excluded, and what to watch when your team uses AI on customer or staff data."
 short: "Under Singapore's Personal Data Protection Act 2012 (PDPA), personal data is data about a person who can be identified from it, either on its own or together with other information the organisation has or is likely to have."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "personal data PDPA"
 category: AI governance
 tags: ["PDPA", "Data"]
-audience: ["Founders", "HR and L&D", "AI and ops", "Employees"]
+audience: ["HR and L&D", "Managers"]
 related: ["ai-acceptable-use-policy", "shadow-ai", "ai-governance", "retrieval-augmented-generation-rag"]
 sources: ["https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf", "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Individuals/what-you-need-to-know-about-pdpa-v1-0.pdf", "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf"]
 notionPage: https://app.notion.com/p/276d0a6f047e83f391b7018cc22eab77
-publishedVersion: "2026-11-12T15:02:22.901Z"
+publishedVersion: "2026-12-13T16:32:12.728Z"
 ---
 
 ## How it works
@@ -46,6 +47,6 @@ An HR manager at a retail company wants AI to find themes in exit interview note
 
 ## Where this fits
 
-Knowing what counts as personal data is the first step to deciding what goes into which tool. Human Horizon helps with AI governance and an AI toolkit: clear, written rules your team can follow. To talk it through, [book a 30-minute discovery session](/contact#form).
+Knowing what counts as personal data is the first step to deciding what goes into which tool. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does, with clear, written rules on what data goes where. See the [case studies](/case-studies).
 
 \*This page is general information and not legal advice.

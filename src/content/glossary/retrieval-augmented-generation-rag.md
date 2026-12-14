@@ -4,14 +4,15 @@ seoTitle: "What is retrieval-augmented generation? | Human Horizon"
 description: "Retrieval-augmented generation (RAG) lets an AI tool answer from your own documents. Learn how it works, why document quality matters and how to check."
 short: "Retrieval-augmented generation (RAG) is a way of making an AI tool answer from your own documents. It first finds the most relevant passages in a trusted source, then uses them to write its answer."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is retrieval-augmented generation"
 category: AI basics
 tags: ["Data"]
-audience: ["Founders", "AI and ops"]
+audience: ["AI and ops", "Managers"]
 related: ["large-language-model-llm", "hallucination", "context-window", "workflow-automation"]
 sources: []
 notionPage: https://app.notion.com/p/fead0a6f047e837588688182f0024c00
-publishedVersion: "2026-11-11T15:46:15.092Z"
+publishedVersion: "2026-12-13T16:31:44.333Z"
 ---
 
 ## How it works
@@ -33,6 +34,6 @@ The sales team at an industrial supplies distributor gets daily questions about 
 
 Training or fine-tuning changes the model itself. RAG leaves the model as it is and looks up your documents each time it answers. For most small businesses RAG is easier to keep current: update the document and the answers follow.
 
-## Where this fits
+## Where Human Horizon fits
 
-RAG is often the backbone of a useful internal assistant. To see the model behind it, read [Large language model (LLM)](/insights/glossary/large-language-model-llm). Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+RAG is often the backbone of a useful internal assistant. To see the model behind it, read [Large language model (LLM)](/insights/glossary/large-language-model-llm). Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds [custom AI workflows](/what-we-do/implement) around work a team already does.

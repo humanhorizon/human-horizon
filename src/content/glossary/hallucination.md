@@ -4,14 +4,15 @@ seoTitle: "What is an AI hallucination? | Human Horizon"
 description: "An AI hallucination is a confident answer that is false or made up. Learn why it happens, how to reduce it, and why a person should check output before use."
 short: "A hallucination is when an AI tool gives an answer that sounds confident and correct but is false or made up, such as a wrong figure, an invented source or a policy that does not exist."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is AI hallucination"
 category: AI basics
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops", "Employees"]
+audience: ["Employees"]
 related: ["large-language-model-llm", "human-in-the-loop", "retrieval-augmented-generation-rag", "ai-literacy"]
 sources: []
 notionPage: https://app.notion.com/p/031d0a6f047e82818da8010def2845cf
-publishedVersion: "2026-11-11T15:43:06.220Z"
+publishedVersion: "2026-12-13T16:32:04.224Z"
 ---
 
 ## How it works
@@ -25,9 +26,9 @@ Common forms at work include:
 - a document misread or summarised with a detail added
 - facts from one client or case mixed into another
 
-You can reduce hallucinations. Give the tool the source material instead of asking from memory. Ask it to say "not found" when the answer is not in the material. Ask it to point to where each claim came from. Connect it to your own documents so it answers from them. These steps lower the risk but do not remove it.
+You can reduce hallucinations. Give the tool the source material instead of asking from memory. Ask it to say "not found" when the answer is not in the material. Ask it to point to where each claim came from. Connect it to your own documents so it answers from them, an approach called [retrieval-augmented generation](/insights/glossary/retrieval-augmented-generation-rag). These steps lower the risk but do not remove it.
 
-The dependable safeguard is a person who checks the output against the source before it is used.
+The dependable safeguard is a person who checks the output against the source before it is used, known as [human in the loop](/insights/glossary/human-in-the-loop).
 
 ## An example
 
@@ -35,4 +36,4 @@ A sales coordinator at a trading company asks AI to draft a reply to a customer 
 
 ## Where this fits
 
-A person checking the output is the dependable safeguard against a hallucination. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To see where a check would sit in yours, [book a 30-minute discovery session](/contact#form).
+A person checking the output is the dependable safeguard against a hallucination. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does. See the [case studies](/case-studies).

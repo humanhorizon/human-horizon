@@ -4,14 +4,15 @@ seoTitle: "What is generative AI? | Human Horizon"
 description: "Generative AI explained in plain English: what it is, how it creates text and images, where it helps at work, and why a person should still check what it makes."
 short: "Generative AI is a type of artificial intelligence that creates new content, such as text, images, summaries or code, in response to an instruction. It learns patterns from large amounts of existing material and uses them to produce a fresh answer each time."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is generative AI"
 category: AI basics
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["Employees", "Professionals 40+"]
 related: ["large-language-model-llm", "prompt", "hallucination", "ai-assistant"]
 sources: ["https://aiverifyfoundation.sg/resources/mgf-gen-ai/"]
 notionPage: https://app.notion.com/p/30cd0a6f047e827c89d1018ae7e7e08c
-publishedVersion: "2026-11-11T15:43:06.797Z"
+publishedVersion: "2026-12-13T16:31:34.466Z"
 ---
 
 ## How it works
@@ -32,6 +33,6 @@ A ten-person interior design firm in Singapore sends a written proposal after ev
 
 Traditional AI usually gives you a label, a score or a forecast from structured data. Generative AI gives you a new piece of content. Both are useful. Generative AI is the one most office teams will touch directly, because it works through plain language.
 
-## Where this fits
+## Where Human Horizon fits
 
-If your team already uses generative AI, the next step is applying it to one real task. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+If a team already uses generative AI, the next step is applying it to one real task. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does. See how [Anri Gifts](/case-studies/anri-gifts) got half its sales day back on product listings and quotations.

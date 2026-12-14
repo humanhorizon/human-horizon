@@ -4,14 +4,15 @@ seoTitle: "What is an AI assistant? | Human Horizon"
 description: "An AI assistant is a tool you talk to in plain language for help with daily work. Learn what it does well, why accounts matter, and why staff should check it."
 short: "An AI assistant is a tool you talk to in plain language to get help with everyday work, such as drafting emails, summarising documents, answering questions or analysing a spreadsheet."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is an AI assistant"
 category: AI tools
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops", "Employees"]
+audience: ["Employees", "Managers"]
 related: ["generative-ai", "ai-agent", "prompt", "shadow-ai"]
 sources: ["https://www.microsoft.com/en-us/microsoft-365-copilot/in-apps-for-work", "https://workspace.google.com/solutions/ai/"]
 notionPage: https://app.notion.com/p/4f5d0a6f047e826d89c88138eefe9949
-publishedVersion: "2026-11-11T15:43:07.256Z"
+publishedVersion: "2026-12-13T16:32:03.760Z"
 ---
 
 ## What it looks like at work
@@ -32,7 +33,7 @@ Accounts matter too. The same assistant can come in personal and business versio
 
 ## An example
 
-An account manager at a 15-person marketing agency finishes a client call with a page of rough notes. She asks the company's AI assistant to turn them into a meeting summary with an action list, owners and open questions. She reads the summary against her notes, corrects one action that was assigned to the wrong person and sends it to the client.
+An account manager at a 15-person logistics company finishes a client call with a page of rough notes. She asks the company's AI assistant to turn them into a meeting summary with an action list, owners and open questions. She reads the summary against her notes, corrects one action that was assigned to the wrong person and sends it to the client.
 
 ## AI assistant vs AI agent
 
@@ -40,4 +41,4 @@ An assistant responds to you, one request at a time. An agent works through seve
 
 ## Where this fits
 
-Assistants work best learned on your team's own tasks; see what makes a good [AI course in Singapore](/ai-course-singapore). Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+Assistants work best learned on a team's own tasks; see what makes a good [AI course in Singapore](/ai-course-singapore). Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does, as it did for [Anri Gifts](/case-studies/anri-gifts).

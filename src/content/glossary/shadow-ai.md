@@ -4,14 +4,15 @@ seoTitle: "What is shadow AI? | Human Horizon"
 description: "Shadow AI is staff using AI tools at work without approval, often with client data. Learn why it happens, the risks under Singapore's PDPA, and what to do."
 short: "Shadow AI is the use of AI tools at work without the company's knowledge or approval, such as staff pasting client documents into a personal chatbot account."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is shadow AI"
 category: AI governance
 tags: ["Data"]
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["Managers", "HR and L&D"]
 related: ["ai-acceptable-use-policy", "ai-governance", "personal-data-under-the-pdpa", "ai-assistant"]
 sources: ["https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/important-terms-in-pdpa---ch-3-9-%28270717%29.pdf", "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf"]
 notionPage: https://app.notion.com/p/732d0a6f047e82089a7d01cc2a58d81f
-publishedVersion: "2026-11-11T15:43:07.724Z"
+publishedVersion: "2026-12-13T16:31:52.980Z"
 ---
 
 ## What it looks like at work
@@ -42,6 +43,6 @@ At a corporate services firm, several staff use a free website to transcribe and
 
 Shadow IT is any technology used without approval, such as a personal file-sharing account. Shadow AI is the AI version. It carries an extra risk, because staff often paste whole documents into it.
 
-## Where this fits
+## Where Human Horizon fits
 
-Banning shadow AI only pushes it out of sight, so the fix is approved tools and simple rules. Human Horizon offers AI governance and an AI toolkit: clear, written rules your team can follow. To talk it through, [book a 30-minute discovery session](/contact#form).
+The fix for shadow AI is approved tools and simple rules, written down in an [AI acceptable use policy](/insights/glossary/ai-acceptable-use-policy) and backed by training. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does.

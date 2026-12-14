@@ -2,16 +2,17 @@
 term: "AI training ROI"
 seoTitle: "What is AI training ROI? | Human Horizon"
 description: "AI training ROI is the return from teaching staff to use AI, against its cost. Learn what to count, how to set a baseline, and why checking time counts too."
-short: "AI training ROI is the return a company gets from teaching staff to use AI, compared with what the training cost. It is measured in changes to real work, such as hours saved, faster turnaround or fewer errors, not in attendance or feedback scores."
+short: "AI training ROI is the return a company gets from teaching staff to use AI, compared with what the training cost. It is measured in changes to real work, such as hours saved, faster turnaround or fewer errors."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "AI training ROI"
 category: AI training
 tags: ["ROI"]
-audience: ["Founders", "HR and L&D"]
+audience: ["HR and L&D", "Managers"]
 related: ["upskilling", "ai-adoption", "ai-pilot", "ai-literacy"]
 sources: []
 notionPage: https://app.notion.com/p/b97d0a6f047e83688aa0018678081835
-publishedVersion: "2026-11-12T07:19:31.058Z"
+publishedVersion: "2026-12-13T16:32:13.209Z"
 ---
 
 ## How it works
@@ -43,4 +44,4 @@ A wholesale company trains five sales coordinators to draft quotes with AI. Befo
 
 ## Where this fits
 
-Measuring well starts before the training does. That is what the [ROI Transformation Report](/what-we-do/adopt) is for: it records a baseline on your team's own tasks before hands-on training, then measures the same tasks again to show the result. To talk it through, [book a 30-minute discovery session](/contact#form).
+Measuring well starts before the training does: record a baseline on the team's own tasks, then measure the same tasks again. For a step-by-step method, see [how to measure AI training ROI](/insights/how-to-measure-ai-training-roi). Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does, such as the one that gave [Anri Gifts](/case-studies/anri-gifts) half its sales day back.

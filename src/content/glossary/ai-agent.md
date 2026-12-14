@@ -4,14 +4,15 @@ seoTitle: "What is an AI agent? | Human Horizon"
 description: "An AI agent carries out a series of steps towards a goal, not just one answer. Learn how agents work, how to keep them safe, and where a person should approve."
 short: "An AI agent is an AI system that can carry out a series of steps towards a goal, such as reading a request, looking up information and drafting a response, rather than only answering one question at a time."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is an AI agent"
 category: AI basics
 tags: ["Workflows"]
-audience: ["Founders", "AI and ops"]
+audience: ["AI and ops", "Managers"]
 related: ["ai-assistant", "workflow-automation", "human-in-the-loop", "ai-governance"]
 sources: ["https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2026/01/factsheet-model-ai-governance-framework-for-agentic-ai.pdf"]
 notionPage: https://app.notion.com/p/820d0a6f047e820a8585012704f9355c
-publishedVersion: "2026-11-11T15:43:08.787Z"
+publishedVersion: "2026-12-13T16:32:03.297Z"
 ---
 
 ## How it works
@@ -30,6 +31,6 @@ A property management company receives maintenance requests from tenants by emai
 
 An AI assistant answers you one request at a time, and you decide what happens next. An AI agent works through several steps by itself towards a goal. Many tools now offer a bit of both, so the useful question is how many steps the tool takes before a person looks.
 
-## Where this fits
+## Where Human Horizon fits
 
-An agent works best on one well-understood process with a person approving the result. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+An agent works best on one well-understood process with a person approving the result. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds [custom AI workflows](/what-we-do/implement) around work a team already does. See how [Anri Gifts](/case-studies/anri-gifts) got half its sales day back on product listings and quotations.

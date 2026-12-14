@@ -4,14 +4,15 @@ seoTitle: "What is a prompt in AI? | Human Horizon"
 description: "A prompt is the instruction you give an AI tool. Learn what a good work prompt includes, why it changes the quality of the answer, and how teams reuse them."
 short: "A prompt is the instruction you give an AI tool, such as a question, a request or a task with background attached. The clearer and more complete the prompt, the more useful the answer tends to be."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "what is a prompt in AI"
 category: AI basics
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops", "Employees"]
+audience: ["Employees", "Job seekers and graduates"]
 related: ["large-language-model-llm", "context-window", "ai-literacy", "ai-assistant"]
 sources: []
 notionPage: https://app.notion.com/p/645d0a6f047e839c849b0165ffbeb4b1
-publishedVersion: "2026-11-11T15:39:22.942Z"
+publishedVersion: "2026-12-13T16:32:23.885Z"
 ---
 
 ## What it looks like at work
@@ -36,4 +37,4 @@ An associate at a small accounting firm needs to chase clients for missing docum
 
 ## Where this fits
 
-The prompts worth saving are the ones tied to a task your team already repeats. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+The prompts worth saving are the ones tied to a task a team already repeats. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does. See the [case studies](/case-studies).

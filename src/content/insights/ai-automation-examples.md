@@ -1,20 +1,21 @@
 ---
 title: "AI automation examples for small teams"
 seoTitle: "AI automation examples for small teams | Human Horizon"
-description: "See AI automation examples for recruitment, marketing agency and trading teams, plus how to pick your first task and keep a person checking."
+description: "See AI automation examples from three Singapore small teams and by task, plus how to pick the first task and keep a person checking."
 date: 2026-11-22
+updated: 2026-12-14
 keyword: AI automation examples
 type: blog
 category: AI implementation
 tags: []
-audience: [Founders]
+audience: [Managers, AI and ops]
 notionPage: https://app.notion.com/p/415d0a6f047e819a849cc20ccc6938b2
-publishedVersion: "2026-11-20T10:10:58.364Z"
+publishedVersion: "2026-12-13T16:31:49.922Z"
 ---
 
-The best AI automation examples for small teams are the dull ones. Each takes a task someone already repeats every week, such as sorting messages, reading documents or writing a first draft, and hands the repetitive part to AI while a person checks the result. Below are examples for recruitment teams, marketing agencies, and trading and logistics firms, then a way to choose your first one.
+AI automation helps a small team get back to the work that grows the business. The best examples start with a task someone already repeats every week, such as listing products, writing a report, drawing up a roster or answering the shared inbox. AI takes the repetitive part, and a person checks the result before it goes anywhere. Below are three examples from Singapore teams Human Horizon has worked with, then examples by task and a way to choose the first one.
 
-These are common patterns, not client stories or results. Whether one fits depends on your tools, your data and how your team works today.
+Whether an example fits a team depends on its tools, its data and how the work runs today.
 
 ## What makes a task worth automating?
 
@@ -22,29 +23,35 @@ A task is a good candidate when it annoys the person who does it. It should also
 
 Leaving the task as it is has a cost too: the same hours go into the same copying and sorting every week, and they come out of time your team could spend on work that needs a person. For background, see [workflow automation](/insights/glossary/workflow-automation) and [business process automation](/insights/glossary/business-process-automation).
 
-## What are AI automation examples for recruitment teams?
+## What do AI automation examples look like in real small teams?
 
-- **First-pass CV summaries.** AI reads each CV and writes a short summary against the job brief, so a recruiter scans five lines instead of two pages. The recruiter still decides who moves forward.
-- **Interview scheduling messages.** AI drafts the reply to a candidate with the available slots, and the recruiter approves it.
-- **Job advert drafts.** A hiring manager's notes become a first draft in your house style, ready for editing.
+### Anri Gifts: product listings and quotations
 
-## What are AI automation examples for marketing agencies?
+Anri Gifts is a corporate gifting business with two staff. AI workflows and AI agents now help the team list a new product in 8 minutes instead of 5 working days, and quotations take 5 minutes a day. The same two people have half the sales day back, and staff check everything before it reaches a client. [Read the Anri Gifts case study](/case-studies/anri-gifts).
 
-- **Meeting notes into client updates.** AI turns call notes into a draft recap with action items. The account manager removes anything sensitive and sends it.
-- **First drafts of repeat content.** Monthly reports, social post variations and campaign summaries start from a draft instead of a blank page.
-- **Brief checks.** AI compares an incoming client brief with your usual checklist and lists the questions still open.
+### Thrive Property Advisory: branded market reports
 
-## What are AI automation examples for trading and logistics firms?
+Thrive Property Advisory is a property advisory firm. An AI workflow and two AI agents build branded market reports for all 26 HDB towns in 20 minutes. A report for one estate used to take a working day. [Read the Thrive Property Advisory case study](/case-studies/thrive-property-advisory).
 
-- **Reading supplier documents.** Invoices, packing lists and shipping documents arrive as PDFs or photos. AI pulls the key fields into a sheet, and a person checks anything that looks odd.
+### Xiao Chi Dian Noodle Delight: the weekly staff roster
+
+Xiao Chi Dian Noodle Delight is a Koufu hawker stall. AI automation cut its weekly roster from about 3 hours to 3 minutes, and an AI agent checks leave and shift swaps. [Read the Xiao Chi Dian Noodle Delight case study](/case-studies/xiao-chi-dian-noodle-delight).
+
+## What are AI automation examples by task?
+
+- **Reading documents.** Invoices, packing lists, CVs and supplier documents arrive as PDFs or photos. AI pulls the key fields or a short summary into a sheet, and a person checks anything that looks odd.
 - **Sorting the shared inbox.** AI labels each email as a quote request, delivery query or payment question and routes it to the right person.
-- **Drafting status replies.** When a customer asks where an order is, AI drafts a reply from your tracking record for a team member to review.
+- **Drafting replies.** Status updates, scheduling messages and quote replies start from a draft in the team's usual wording. A person approves each one before it goes out.
+- **Notes into updates.** Meeting or call notes become a draft recap with action items. The person who ran the meeting removes anything sensitive and sends it.
+- **First drafts of repeat documents.** Monthly reports, product descriptions and job adverts start from a draft, ready for editing.
+- **Rosters and schedules.** AI drafts the weekly roster from availability and leave, and a manager checks it before it goes up.
+- **Checking briefs and forms.** AI compares an incoming brief or form with the team's usual checklist and lists the questions still open.
 
 ## What does one of these look like in practice?
 
-Take a five-person trading firm with one inbox for quote requests, delivery questions and supplier emails. Today, whoever sees a message first reads it, decides who should handle it and forwards it.
+Take a five-person team with one inbox for quote requests, delivery questions and supplier emails. Today, whoever sees a message first reads it, decides who should handle it and forwards it.
 
-A simple automation reads each new email, labels its type and assigns it to the usual owner. For quote requests it also drafts a reply in your standard wording. The owner opens an email that is already sorted, reads the draft, edits it and sends it. Nothing goes out until a person presses send.
+A simple automation reads each new email, labels its type and assigns it to the usual owner. For quote requests it also drafts a reply in the team's standard wording. The owner opens an email that is already sorted, reads the draft, edits it and sends it. Nothing goes out until a person presses send.
 
 The people who use the inbox should help choose the labels and the owners. They know which messages are tricky, and they are the ones who will keep it running.
 
@@ -56,8 +63,8 @@ The people who use the inbox should help choose the labels and the owners. They 
 4. Decide where a person must review the output.
 5. Try it on a small batch before it touches real customers.
 
-Start with one task. A single workflow your team actually uses is worth more than five nobody trusts.
+Start with one task. A single workflow the team actually uses is worth more than five nobody trusts. The people who will use it should help choose it, and a hands-on session built on their own tasks is a quick way to find the first candidate.
 
-## What to do next
+## Where Human Horizon fits
 
-Once you have picked the task and written down its steps, the open question is who builds it with you. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one so it stays in use. [Book a 30-minute discovery session](/contact#form).
+Each example above started with one task a team already repeated every week. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds [custom AI workflows](/what-we-do/implement) around work a team already does. See how that worked for a two-person gifting business in the [Anri Gifts case study](/case-studies/anri-gifts), or browse [all case studies](/case-studies).

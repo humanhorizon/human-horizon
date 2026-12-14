@@ -4,14 +4,15 @@ seoTitle: "What is machine learning? | Human Horizon"
 description: "Machine learning explained in plain English: how a computer learns from examples, the common forms at work, and why a person should still check the results."
 short: "Machine learning is a type of artificial intelligence in which a computer learns patterns from examples instead of following rules a person wrote out step by step. It then uses those patterns to make predictions or decisions on new information."
 date: 2026-11-18
+updated: 2026-12-14
 keyword: "what is machine learning"
 category: AI basics
 tags: ["Data"]
-audience: ["Founders"]
+audience: ["Managers", "Professionals 40+"]
 related: ["artificial-intelligence-ai", "large-language-model-llm", "generative-ai", "ai-agent"]
 sources: ["https://csrc.nist.gov/glossary/term/ml"]
 notionPage: https://app.notion.com/p/41ad0a6f047e812faf08f9f3d74a311a
-publishedVersion: "2026-11-20T10:09:08.881Z"
+publishedVersion: "2026-12-13T16:32:25.389Z"
 ---
 
 ## How it works
@@ -37,4 +38,4 @@ Imagine a distribution firm with a small finance team. It trains a model on two 
 
 ## Where this fits
 
-If your team repeats a task that follows a pattern, the useful question is which one to start with. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. [Book a 30-minute discovery session](/contact#form).
+If a team repeats a task that follows a pattern, the useful question is which one to start with. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does, such as the weekly staff roster at [Xiao Chi Dian Noodle Delight](/case-studies/xiao-chi-dian-noodle-delight), now done in 3 minutes.

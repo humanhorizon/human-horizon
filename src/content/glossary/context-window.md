@@ -4,14 +4,15 @@ seoTitle: "What is a context window in AI? | Human Horizon"
 description: "A context window is how much text an AI tool can work with at once. Learn what counts towards it, why tools seem to forget, and habits for long documents."
 short: "A context window is the amount of text an AI model can take in and work with at one time, including your instructions, any documents you add and the conversation so far."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "what is a context window in AI"
 category: AI basics
 tags: []
-audience: ["HR and L&D", "AI and ops", "Employees"]
+audience: ["Employees"]
 related: ["large-language-model-llm", "prompt", "retrieval-augmented-generation-rag"]
 sources: []
 notionPage: https://app.notion.com/p/8c3d0a6f047e839ab34801f2b9f977f7
-publishedVersion: "2026-11-11T15:39:46.708Z"
+publishedVersion: "2026-12-13T16:32:06.046Z"
 ---
 
 ## How it works
@@ -39,6 +40,6 @@ An HR executive at an F&B group with several outlets wants to compare the employ
 
 The context window is the working space for one conversation. Some tools also offer a memory feature that carries notes from one chat to the next. That is a separate setting, and it is worth knowing what it keeps.
 
-## Where this fits
+## Where Human Horizon fits
 
-Most context window problems come down to what you paste in and when, so practise on documents you really use. Human Horizon automates workflows with custom AI agents around the tools you already use, with a person checking the result. To talk it through, [book a 30-minute discovery session](/contact#form).
+Most context window problems come down to what you paste in and when, so practise on documents you really use. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does.

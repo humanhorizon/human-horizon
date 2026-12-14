@@ -4,14 +4,15 @@ seoTitle: "What is human in the loop in AI? | Human Horizon"
 description: "Human in the loop means a person reviews or approves AI output before it is acted on. Learn where the checkpoints belong and how to keep the checks real."
 short: "Human in the loop means a person reviews, corrects or approves an AI system's output before it is acted on. The AI does the first pass, and a person keeps the final say."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is human in the loop"
 category: AI implementation
 tags: ["Workflows"]
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["AI and ops", "Managers"]
 related: ["workflow-automation", "ai-agent", "hallucination", "ai-governance"]
 sources: ["https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/AI/Primer-for-2nd-edition-of-AI-Gov-Framework.pdf", "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2026/01/factsheet-model-ai-governance-framework-for-agentic-ai.pdf"]
 notionPage: https://app.notion.com/p/d23d0a6f047e829ba7d101aef9c816bb
-publishedVersion: "2026-11-11T15:43:09.918Z"
+publishedVersion: "2026-12-13T16:31:43.929Z"
 ---
 
 ## How it works
@@ -34,6 +35,6 @@ A recruitment agency uses AI to compare incoming CVs with a client's job require
 
 Singapore's [primer on the Model AI Governance Framework](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/AI/Primer-for-2nd-edition-of-AI-Gov-Framework.pdf), from IMDA and PDPC, sets out three levels. In human-in-the-loop, the person makes the final decision with input from AI. In human-over-the-loop, the person supervises and can take over when the AI meets something unexpected. In human-out-of-the-loop, the AI decides without a person, which the primer links to low-harm uses such as product recommendations. The higher the possible harm, the more human involvement it suggests.
 
-## Where this fits
+## Where Human Horizon fits
 
-Deciding where a person checks the output is the first design choice in any workflow. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+Deciding where a person checks the output is the first design choice in any workflow. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds [custom AI workflows](/what-we-do/implement) around work a team already does. For a live example, see the [Anri Gifts case study](/case-studies/anri-gifts) on product listings and quotations.

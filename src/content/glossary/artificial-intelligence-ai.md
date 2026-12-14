@@ -4,6 +4,7 @@ seoTitle: "What is AI? A plain-English definition | Human Horizon"
 description: "What is AI? Artificial intelligence is software that works out useful outputs from data instead of following fixed steps. Plain definition and examples."
 short: "Artificial intelligence (AI) is software that works out a useful output, such as a prediction, a piece of writing or a recommendation, from the input it is given, instead of following a fixed list of steps."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "what is AI"
 category: AI basics
 tags: []
@@ -11,7 +12,7 @@ audience: ["Everyone"]
 related: []
 sources: []
 notionPage: https://app.notion.com/p/415d0a6f047e81aaa320ea758b79bbfc
-publishedVersion: "2026-11-11T15:40:38.892Z"
+publishedVersion: "2026-12-13T16:31:57.919Z"
 ---
 
 The OECD [describes an AI system](https://oecd.ai/en/wonk/definition) as a machine-based system that infers, from the input it receives, how to generate outputs such as predictions, content, recommendations or decisions, and notes that systems vary in how autonomous and adaptive they are.
@@ -26,8 +27,8 @@ Automation does the same steps the same way every time. AI can handle input that
 
 ## Why check what AI produces?
 
-Many AI tools, including those that write text, predict what is likely to fit. That is not the same as knowing what is true, so a person should check anything that matters. For how it works in more detail, read [How does AI work?](/insights/how-does-ai-work).
+Many AI tools, including those that write text, predict what is likely to fit. A likely answer can still be wrong, so a person should check anything that matters. For how it works in more detail, read [How AI works, in plain English](/insights/how-does-ai-work).
 
-## Where this fits
+## Where Human Horizon fits
 
-AI predicts what is likely to fit, so the next useful step is understanding how it works. Read [How does AI work?](/insights/how-does-ai-work). Human Horizon automates workflows with custom AI and trains teams hands-on, around the work they already do. To talk it through, [book a 30-minute discovery session](/contact#form).
+AI is most useful once people know how to check what it produces. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does.

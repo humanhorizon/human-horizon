@@ -4,14 +4,15 @@ seoTitle: "What is workflow automation with AI? | Human Horizon"
 description: "Workflow automation uses software to handle the repeat steps of a process. Learn how AI extends it to messy inputs, and where a person should still check."
 short: "Workflow automation is using software to carry out the repeatable steps of a business process, such as moving information between systems, sending updates or preparing documents, so people do not have to do them by hand."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is workflow automation"
 category: AI implementation
 tags: ["Workflows"]
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["AI and ops", "Managers"]
 related: ["ai-agent", "human-in-the-loop", "ai-pilot", "ai-adoption"]
 sources: []
 notionPage: https://app.notion.com/p/7e8d0a6f047e8247abcf81847b9d61f8
-publishedVersion: "2026-11-11T15:43:08.317Z"
+publishedVersion: "2026-12-13T16:31:34.896Z"
 ---
 
 ## How it works
@@ -36,6 +37,6 @@ A corporate secretarial firm onboards new clients by email. Documents arrive in 
 
 Workflow automation follows a set path that someone designed. An AI agent decides some of its own steps as it goes. Many good workflows combine both: a fixed path, with AI handling specific steps and a person checking at the key points.
 
-## Where this fits
+## Where Human Horizon fits
 
-Start by mapping one recurring task as it really runs, then decide where a person checks. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+Start by mapping one recurring task as it really runs, then decide where a person checks. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds [custom AI workflows](/what-we-do/implement) around work a team already does. For a worked example, see how [Anri Gifts](/case-studies/anri-gifts) got half its sales day back on product listings and quotations.

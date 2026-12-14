@@ -4,14 +4,15 @@ seoTitle: "What is automation? Meaning and examples | Human Horizon"
 description: "What is automation? Automation means a task runs by itself, following set steps, with little or no manual effort. Meaning, examples and limits."
 short: "Automation is setting up a task so it runs by itself, following steps you have defined, instead of a person doing each step by hand."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "what is automation"
 category: AI basics
 tags: []
-audience: ["Founders"]
+audience: ["Managers", "Employees"]
 related: []
 sources: []
 notionPage: https://app.notion.com/p/415d0a6f047e81f4af9cc602e78094b0
-publishedVersion: "2026-11-11T15:39:56.357Z"
+publishedVersion: "2026-12-13T16:32:05.557Z"
 ---
 
 ## What are examples of automation?
@@ -24,8 +25,8 @@ Because the steps are fixed, plain automation struggles with messy input. An ema
 
 ## Where should a business start with automation?
 
-With a task that repeats and that you can describe step by step. Our guide on [AI automation: where to start](/insights/ai-automation) shows how to choose one. When a whole sequence of tasks is automated end to end, it is called [business process automation](/insights/glossary/business-process-automation).
+With a task that repeats and that you can describe step by step. For real examples, see [AI automation examples for small teams](/insights/ai-automation-examples). Automation usually covers one task. When a whole sequence of tasks is automated end to end, it is called [business process automation](/insights/glossary/business-process-automation).
 
-## Where this fits
+## Where Human Horizon fits
 
-A task that repeats and can be described step by step is a good start. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To pick one, [book a 30-minute discovery session](/contact#form).
+A task that repeats and can be described step by step is a good start. Human Horizon runs hands-on AI workshops for teams and for individuals, and builds custom AI workflows around work a team already does. In the [Xiao Chi Dian Noodle Delight case study](/case-studies/xiao-chi-dian-noodle-delight), AI automation cut a hawker stall's weekly roster from about 3 hours to 3 minutes.

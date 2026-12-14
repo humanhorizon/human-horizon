@@ -4,14 +4,15 @@ seoTitle: "What is an AI pilot? | Human Horizon"
 description: "An AI pilot is a small trial of an AI tool or workflow on real work. Learn how to set one up, what to measure first, and how to avoid pilots that never end."
 short: "An AI pilot is a small, limited trial of an AI tool or workflow on real work, with a few people, to test whether it helps before it is rolled out more widely."
 date: 2026-11-12
+updated: 2026-12-14
 keyword: "what is an AI pilot"
 category: AI implementation
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["AI and ops", "Managers"]
 related: ["workflow-automation", "ai-adoption", "ai-training-roi", "human-in-the-loop"]
 sources: ["https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2026/01/factsheet-model-ai-governance-framework-for-agentic-ai.pdf"]
 notionPage: https://app.notion.com/p/413d0a6f047e8362b44701a1b24a9288
-publishedVersion: "2026-11-12T15:05:04.023Z"
+publishedVersion: "2026-12-13T16:32:24.829Z"
 ---
 
 ## What it looks like at work
@@ -26,7 +27,7 @@ A useful pilot is narrow and honest. It usually follows these steps:
 
 Gradual rollout is also what Singapore's guidance recommends for AI agents. IMDA's [factsheet on the Model AI Governance Framework for Agentic AI](https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2026/01/factsheet-model-ai-governance-framework-for-agentic-ai.pdf) recommends rolling agents out by limiting them to certain users or features first, with continuous monitoring and testing.
 
-In our view, the common failure is the pilot that never ends. It runs, people like it, and then nothing changes. This tends to happen when nobody owns the decision, success was never defined, or the pilot used made-up tasks instead of real ones.
+The common failure is the pilot that never ends. It runs, people like it, and then nothing changes. This tends to happen when nobody owns the decision, success was never defined, or the pilot used made-up tasks instead of real ones.
 
 ## An example
 
@@ -38,4 +39,4 @@ A proof of concept tests whether something can work at all, often on sample data
 
 ## Where this fits
 
-A trial only helps if someone owns the decision to scale, change or stop it. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+A trial only helps if someone owns the decision to scale, change or stop it. Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does, as it did for [Thrive Property Advisory](/case-studies/thrive-property-advisory): 26 branded market reports in 20 minutes, where one estate used to take a working day.

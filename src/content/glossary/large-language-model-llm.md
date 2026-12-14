@@ -4,14 +4,15 @@ seoTitle: "What is a large language model (LLM)? | Human Horizon"
 description: "A large language model (LLM) is the engine behind most AI chat tools. Learn how it works, why it can be wrong, and what it means for your team in plain English."
 short: "A large language model (LLM) is a type of generative AI trained on vast amounts of text, so it can read, write and summarise in everyday language. It is the engine inside most AI chat assistants and writing tools."
 date: 2026-11-11
+updated: 2026-12-14
 keyword: "what is a large language model"
 category: AI basics
 tags: []
-audience: ["Founders", "HR and L&D", "AI and ops"]
+audience: ["Employees", "Professionals 40+"]
 related: ["generative-ai", "prompt", "hallucination", "context-window"]
 sources: []
 notionPage: https://app.notion.com/p/ae6d0a6f047e8247b5cc0197fd989560
-publishedVersion: "2026-11-11T15:43:09.350Z"
+publishedVersion: "2026-12-13T16:31:43.515Z"
 ---
 
 ## How it works
@@ -30,6 +31,6 @@ A freight forwarder in Singapore receives booking requests by email, each in a d
 
 Generative AI is the wider family of tools that create text, images, audio or video. An LLM is the kind of generative AI that works mainly with language. Most AI assistants used in offices today are built on LLMs.
 
-## Where this fits
+## Where Human Horizon fits
 
-An LLM helps most when it is pointed at a task your team already does. Human Horizon starts by automating one workflow your team already runs, with the team involved from day one. To talk it through, [book a 30-minute discovery session](/contact#form).
+An LLM helps most when it is pointed at a task a team already does, with a clear [prompt](/insights/glossary/prompt) and a person checking for [hallucinations](/insights/glossary/hallucination). Human Horizon runs [hands-on AI workshops](/what-we-do/train) for teams and for individuals, and builds custom AI workflows around work a team already does.
