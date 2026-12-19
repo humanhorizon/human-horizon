@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 // Read the Insights and glossary frontmatter so the sitemap leaves out pages that are noindex
 // (an empty hub, a type listing below its minimum, an empty glossary) and carries a real lastmod.
@@ -21,6 +21,7 @@ const hidden = new Set([
   ...(articles.filter((a) => a.type === 'guide').length >= MIN_TYPE_ITEMS ? [] : ['/insights/guides']),
   ...(terms.length ? [] : ['/insights/glossary']),
   '/contact/thanks',
+  '/academy/thanks',
 ]);
 const lastmod = new Map([
   ...articles.map((a) => [`/insights/${a.slug}`, a.lastmod]),
@@ -58,8 +59,37 @@ function unlinkUnpublished() {
   return walk;
 }
 
+// Pages are served with a trailing slash and Netlify redirects the address without it, so every link written as
+// /contact would cost a redirect. After the build, add the slash to internal links and to the addresses in the
+// structured data, only where that page was really built. Source files can keep writing /contact.
+const SITE = 'https://humanhorizon.io';
+function trailingSlashLinks() {
+  return {
+    name: 'trailing-slash-links',
+    hooks: {
+      'astro:build:done': ({ dir }) => {
+        const slash = (url) => {
+          const [, origin, pathname, rest] = url.match(/^(https:\/\/humanhorizon\.io)?(\/[^?#]*)?(.*)$/);
+          if (!pathname || pathname.startsWith('//') || pathname.endsWith('/')) return url;
+          return existsSync(new URL(`.${pathname}/index.html`, dir)) ? `${origin ?? ''}${pathname}/${rest}` : url;
+        };
+        for (const f of readdirSync(dir, { recursive: true })) {
+          if (!f.endsWith('.html')) continue;
+          const file = new URL(f, dir);
+          const html = readFileSync(file, 'utf8');
+          const out = html
+            .replace(/(<a\b[^>]*?\shref=")([^"]+)(")/g, (_, a, url, b) => a + slash(url) + b)
+            .replace(/(<script type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g, (_, a, json, b) =>
+              a + json.replace(/"(https:\/\/humanhorizon\.io\/[^"\s]*)"/g, (_m, url) => `"${slash(url)}"`) + b);
+          if (out !== html) writeFileSync(file, out);
+        }
+      },
+    },
+  };
+}
+
 export default defineConfig({
-  site: 'https://humanhorizon.io',
+  site: SITE,
   markdown: { rehypePlugins: [unlinkUnpublished] },
   integrations: [sitemap({
     filter: (page) => !hidden.has(path(page)),
@@ -67,5 +97,5 @@ export default defineConfig({
       const d = lastmod.get(path(item.url));
       return d ? { ...item, lastmod: new Date(d).toISOString() } : item;
     },
-  })],
+  }), trailingSlashLinks()],
 });

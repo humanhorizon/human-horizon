@@ -25,12 +25,12 @@
 # Retitled 14 Dec 2026 (Jaye): the guide moved to a build-or-train address.
 [[redirects]]
   from = "/insights/ai-course-vs-ai-implementation-partner"
-  to = "/insights/build-or-train-ai"
+  to = "/insights/build-or-train-ai/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/insights/ai-course-vs-ai-implementation-partner/"
-  to = "/insights/build-or-train-ai"
+  to = "/insights/build-or-train-ai/"
   status = 301
   force = true
