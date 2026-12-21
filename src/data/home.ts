@@ -1,20 +1,20 @@
 import { ctas } from './site';
 // Homepage copy. Goes through the hh-marketing-content-editor gate before it is shown to YJ.
-// Since 14 Dec 2026 the hero leads with outcomes (YJ): "[Send more proposals] with AI automations", founder work first, then one result per department.
-// Before that: "No time to [verb] AI? We do." The sub line still carries the no-time pain and who does the work.
+// Since 14 Dec 2026 the hero leads with outcomes (YJ): "[Send more proposals] with AI & automations", founder work first, then one result per department.
+// Before that: "No time to [verb] AI? We do." The sub line says who we help and the payoff (YJ, 22 Dec 2026).
 // The hero is the one place "you/your" is allowed. People first (the PACT) is the method: one short block plus a link to /how-we-work.
 
 export const hero = {
-  kicker: 'Custom AI implementation & training consultancy',
+  kicker: 'AI consultancy for custom implementation & training',
   lead: '',
   // First three: the founder's own time-consuming work (proposals, follow-ups, numbers). Then one per department:
   // marketing, operations, finance, HR, customer service. Keep each short enough for one line on a 360px phone.
   verbs: ['Send more proposals', 'Follow up every lead', 'Know your numbers', 'Post consistently', 'Track every job', 'Invoice sooner', 'Simplify payroll', 'Reply faster'],
   tail: '',
-  answer: 'with AI automations',
+  answer: 'with AI & automations',
   // Read by screen readers and search engines in place of the animation.
-  title: 'Send more proposals, follow up every lead, know your numbers, post consistently, track every job, invoice sooner, simplify payroll and reply faster with AI automations',
-  sub: 'You know where AI fits. We bring the hours to automate the workflows in the tools you already use, and train your team without pulling them off the day job.',
+  title: 'Send more proposals, follow up every lead, know your numbers, post consistently, track every job, invoice sooner, simplify payroll and reply faster with AI & automations',
+  sub: 'We help business owners make more and save more, with AI and automations built around how the business runs.',
   credibility: 'Founded by leaders who have built at Gojek, Alibaba and Meta.',
 };
 

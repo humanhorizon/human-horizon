@@ -169,7 +169,9 @@ const faqSchema = {
   .kicker { display: block; margin-bottom: var(--s3); font: 600 15px/1.4 var(--body); letter-spacing: 0; color: var(--sunrise-text); }
   /* Hierarchy: the four-word headline carries the hero; kicker, lead, buttons and proof step down from it. */
   .hero-h { font-size: clamp(40px, 5vw, 80px); line-height: 1.04; letter-spacing: -0.03em; }
-  /* "No time to [verb] AI? / We do": the verb slot scrolls through what Human Horizon takes on. */
+  /* Small phones: keep "with AI & automations" and the longest rolling line on one line each. */
+  @media (max-width: 400px) { .hero-h { font-size: 10vw; } }
+  /* "[Send more proposals] / with AI & automations": the top line scrolls through the outcomes. */
   .hl { display: block; }
   .hl1, .hl2 { display: block; }
   .nw { white-space: nowrap; }
